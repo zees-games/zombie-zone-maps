@@ -4,6 +4,26 @@ The maps for [game-zombie-zone](https://github.com/zees-games/game-zombie-zone),
 
 A map is a JSON document, not a scene. The server reads the documents in its map directory and sends the current map to every client, so players need no map files. To add a map, drop one file in the directory. The format is in [maps/README.md](maps/README.md).
 
+## Download / Getting started
+
+This is a content pack for a GameSpice game, not a standalone download. Install [Godot 4.7](https://godotengine.org/download), then let [gs-bootstrap](https://github.com/gamespice-platform/bootstrap) clone the game and link this pack into it:
+
+```bash
+git clone https://github.com/gamespice-platform/bootstrap.git
+cd gs-bootstrap
+./bootstrap.sh
+```
+
+The large content files are not in git: `./fetch-content.sh` here (or bootstrap) fetches them as pinned in `content.lock.json`.
+
+A ready-to-play bundle is not available yet; it is planned with the games' next release.
+
+## What's in it
+
+| What | Count | Which |
+| --- | --- | --- |
+| Maps (`provides.json`) | 53 |  |
+
 ## Using it
 
 [gs-bootstrap](https://github.com/gamespice-platform/bootstrap) clones this repository next to game-zombie-zone and links it in as `maps/`. Run `./game.sh` in game-zombie-zone and these maps are there. On a server they are a separate pack, and the server owner names it in the map config.
