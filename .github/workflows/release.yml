@@ -29,7 +29,7 @@ jobs:
 
     release:
         needs: check
-        uses: gamespice-platform/ci/.github/workflows/release.yml@v1.3.14
+        uses: gamespice-platform/ci/.github/workflows/release.yml@v1.4.9
         permissions:
             contents: write
         with:
@@ -48,7 +48,7 @@ jobs:
     # release job, which creates the release.
     worlds:
         needs: release
-        uses: gamespice-platform/ci/.github/workflows/release-maps.yml@v1.2.6
+        uses: gamespice-platform/ci/.github/workflows/release-maps.yml@v1.4.9
         permissions:
             contents: write
         with:
