@@ -138538,7 +138538,7 @@
    "yaw": 205.0
   },
   {
-   "id": "cars_sedan",
+   "id": "furniture_cardboard_box_closed",
    "at": [
     39.7,
     2.44,
@@ -138547,7 +138547,7 @@
    "yaw": 15.0
   },
   {
-   "id": "cars_sedan",
+   "id": "furniture_cardboard_box_closed",
    "at": [
     39.7,
     2.44,
@@ -138556,7 +138556,7 @@
    "yaw": 85.0
   },
   {
-   "id": "cars_sedan",
+   "id": "survival_box-open",
    "at": [
     39.7,
     2.44,
@@ -138565,7 +138565,7 @@
    "yaw": 270.0
   },
   {
-   "id": "cars_sedan",
+   "id": "furniture_cardboard_box_closed",
    "at": [
     39.776,
     2.44,
@@ -138574,7 +138574,7 @@
    "yaw": 285.0
   },
   {
-   "id": "cars_sedan",
+   "id": "furniture_cardboard_box_closed",
    "at": [
     39.7,
     2.44,
@@ -138628,15 +138628,6 @@
    "yaw": 263.0
   },
   {
-   "id": "nature_tree_default",
-   "at": [
-    -37.3,
-    -1.19,
-    -14.478
-   ],
-   "yaw": 120.0
-  },
-  {
    "id": "urban_pallet",
    "at": [
     49.263,
@@ -138682,7 +138673,7 @@
    "yaw": 270.0
   },
   {
-   "id": "cars_sedan",
+   "id": "furniture_cardboard_box_closed",
    "at": [
     15.195,
     1.22,
@@ -138709,7 +138700,7 @@
    "yaw": 270.0
   },
   {
-   "id": "cars_sedan",
+   "id": "furniture_cardboard_box_closed",
    "at": [
     -1.638,
     1.22,
@@ -138880,7 +138871,7 @@
    "yaw": 15.0
   },
   {
-   "id": "cars_sedan",
+   "id": "furniture_cardboard_box_closed",
    "at": [
     -43.434,
     1.22,
@@ -138907,60 +138898,6 @@
    "yaw": 0.0
   },
   {
-   "id": "cars_sedan",
-   "at": [
-    -41.758,
-    0.58,
-    -28.956
-   ],
-   "yaw": 240.0
-  },
-  {
-   "id": "cars_sedan",
-   "at": [
-    -41.758,
-    0.62,
-    -29.108
-   ],
-   "yaw": 0.0
-  },
-  {
-   "id": "cars_sedan",
-   "at": [
-    -40.691,
-    0.69,
-    -30.48
-   ],
-   "yaw": 35.0
-  },
-  {
-   "id": "cars_sedan",
-   "at": [
-    -40.691,
-    0.69,
-    -30.175
-   ],
-   "yaw": 90.0
-  },
-  {
-   "id": "cars_sedan",
-   "at": [
-    -42.062,
-    0.65,
-    -29.87
-   ],
-   "yaw": 0.0
-  },
-  {
-   "id": "cars_truck",
-   "at": [
-    -35.204,
-    -0.02,
-    -37.186
-   ],
-   "yaw": 0.0
-  },
-  {
    "id": "urban_pallet",
    "at": [
     -35.204,
@@ -138968,15 +138905,6 @@
     -36.576
    ],
    "yaw": 15.0
-  },
-  {
-   "id": "cars_truck",
-   "at": [
-    -35.204,
-    -0.09,
-    -36.576
-   ],
-   "yaw": 0.0
   },
   {
    "id": "furniture_bench",
@@ -138997,7 +138925,7 @@
    "yaw": 280.0
   },
   {
-   "id": "cars_sedan",
+   "id": "survival_box-open",
    "at": [
     -15.164,
     -0.61,
@@ -139015,7 +138943,7 @@
    "yaw": 45.0
   },
   {
-   "id": "cars_sedan",
+   "id": "furniture_cardboard_box_closed",
    "at": [
     -1.753,
     1.22,
@@ -139031,15 +138959,6 @@
     -74.905
    ],
    "yaw": 270.0
-  },
-  {
-   "id": "cars_sedan",
-   "at": [
-    -3.962,
-    1.22,
-    -51.74
-   ],
-   "yaw": 30.0
   },
   {
    "id": "survival_box",
@@ -139260,24 +139179,6 @@
   {
    "id": "cars_sedan",
    "at": [
-    -26.67,
-    1.11,
-    -50.864
-   ],
-   "yaw": 270.0
-  },
-  {
-   "id": "nature_tree_default",
-   "at": [
-    12.797,
-    1.21,
-    -50.696
-   ],
-   "yaw": 224.5
-  },
-  {
-   "id": "cars_sedan",
-   "at": [
     3.181,
     1.26,
     -57.722
@@ -139375,7 +139276,7 @@
    "yaw": 151.5
   },
   {
-   "id": "cars_sedan",
+   "id": "survival_box-open",
    "at": [
     2.229,
     -8.02,
@@ -139384,22 +139285,13 @@
    "yaw": 198.0
   },
   {
-   "id": "cars_sedan",
+   "id": "survival_box-open",
    "at": [
     49.968,
     1.22,
     -80.924
    ],
    "yaw": 113.0
-  },
-  {
-   "id": "cars_truck",
-   "at": [
-    46.539,
-    2.44,
-    -71.266
-   ],
-   "yaw": 259.5
   }
  ],
  "solid_props": [
