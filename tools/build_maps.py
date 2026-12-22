@@ -1327,6 +1327,10 @@ def mall():
                  (-108.0, 58.0), (-54.0, 59.0), (0.0, 59.0), (54.0, 59.0), (108.0, 58.0),
                  (-109.0, 0.0), (109.0, 0.0)):
         m.hint(x, z)
+    # Signs, awnings and parking lines keep their tint over a real surface, not flat colour.
+    for box in m.boxes:
+        if box["mat"] in ("flat", "line"):
+            box["surface"] = "plaster" if box["mat"] == "flat" else "concrete_clean"
     m.path((0.0, 0.0))
     return m
 
