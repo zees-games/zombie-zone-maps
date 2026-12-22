@@ -25,16 +25,7 @@
   "range": 7.0,
   "energy": 0.9
  },
- "prop_models": {
-  "models/props/cs_office/table_coffee.mdl": "furniture_table",
-  "models/props/cs_office/sofa_chair.mdl": "furniture_chair",
-  "models/props/cs_office/bookshelf3.mdl": "furniture_bookcase_closed",
-  "models/props_c17/fence03a.mdl": "survival_fence",
-  "models/props_c17/fence02b.mdl": "survival_fence",
-  "models/props/cs_office/bookshelf1.mdl": "furniture_bookcase_closed",
-  "models/props_c17/oildrum001_explosive.mdl": "survival_barrel",
-  "models/props/cs_office/file_box.mdl": "survival_box"
- },
+ "prop_models": {},
  "generated": true,
  "survive_seconds": 600,
  "posts": 6,
