@@ -1,23 +1,15 @@
 {
 	"format": 1,
 	"mirrors": [],
-	"origin": "https://dev.dotgames.org/content",
+	"origin": "https://content.gamespice.net/content",
 	"packs": [
 		{
 			"id": "gamemann/zombie-zone-maps",
 			"into": "",
 			"kind": "pack",
-			"manifest_sha256": "7493a18e1666de5c3fc3ef2c84ead544ba15c1d651dfe78f36236dcfd49282a3",
+			"manifest_sha256": "fe52bb278c779958baf2e81093792540d62daeee4ce481e3f777ac4e550b4f5a",
 			"optional": false,
-			"version": "0.1.17"
-		},
-		{
-			"id": "gamemann/zz-maps",
-			"into": "",
-			"kind": "pack",
-			"manifest_sha256": "3cde2bc1eb2b668bb812b657271826d2d3d65317f3741a4f178e3062e376f8b9",
-			"optional": true,
-			"version": "1.0.0"
+			"version": "0.1.18"
 		}
 	]
 }
