@@ -53,5 +53,16 @@
   1.5
  ],
  "min_coverage": 0.3,
- "min_coverage_why": "an island: 42% of the drawn area is displacement terrain carried by the heightfield, and the open sea and distant scenery are not boxes; walk_check lost 0.0000"
+ "min_coverage_why": "an island: 42% of the drawn area is displacement terrain carried by the heightfield, and the open sea and distant scenery are not boxes; walk_check lost 0.0000",
+ "zombie_start": [
+  [-153.0, 12.31, -31.0],
+  [35.5, 16.71, -33.0],
+  [-64.5, 11.06, -137.5],
+  [-58.0, 7.71, 51.0],
+  [9.5, 10.66, -109.0],
+  [-131.0, 9.96, -103.0],
+  [-26.5, 9.46, -8.0],
+  [-111.5, 6.31, 16.5]
+ ],
+ "zombie_start_why": "the importer fallback takes the farthest graph points, which here are on the seabed; these are dry ground 45-95 m from the team"
 }
