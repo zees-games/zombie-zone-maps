@@ -7,6 +7,7 @@
   "licence": "none stated (Steam Workshop)",
   "blurb": "Hold the mall against the horde.",
   "ambient": {"mood": "indoor_hall", "indoor": "indoor_hall", "extra": "city_ruins"},
+  "items_auto": true,
   "mode": "survival",
   "survivors": 8,
   "survive_seconds": 600,

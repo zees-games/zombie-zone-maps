@@ -9,6 +9,7 @@
   "licence": "CC BY-NC-ND 4.0",
   "blurb": "Run for it: an escape map converted from Butterknife's ze_jurassicpark_v2. Hold on while each door opens, and get to the end.",
   "ambient": {"mood": "swamp", "indoor": "indoor_hall"},
+  "items_auto": true,
   "mode": "exodus",
   "survivors": 8,
   "survivor_class": "info_player_counterterrorist",
