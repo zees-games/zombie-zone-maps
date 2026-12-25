@@ -1,0 +1,4 @@
+# Texture name glob	kind	water: this game's surface-property rows, the same columns as the converter's own rules/materials.tsv.
+# gm_fork ships its water materials beside the map, so the colours are written here ($fogcolor 54 52 48 and $color 41 40 36).
+FORK/WATER		#363430
+FORK/WATER_FOG		#292824

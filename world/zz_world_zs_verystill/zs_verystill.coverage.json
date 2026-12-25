@@ -5,14 +5,14 @@
  "sha256": "4620433b055df1b3fcdd666a8dc4c39e7fe75d31776f2a46bece8ad79ab4df87",
  "textures": {
   "looked_up": 264,
-  "drawn": 450,
+  "drawn": 449,
   "by_tier": {
    "addon": 237,
    "default": 27
   },
   "free_by_tier": {
-   "addon": 412,
-   "default": 33
+   "addon": 409,
+   "default": 35
   },
   "nearest_photo": [
    "baum01a",
@@ -28,9 +28,7 @@
    "forest/blend_cliff_grass_nodet",
    "forest/blend_dirt_grass_short",
    "forest/blend_dirt_grass_short_nodet",
-   "forest/blend_grass_002_mud_001",
    "forest/blend_gravel02_cliff",
-   "forest/blendconc_grass_01",
    "hospital_seat",
    "hospital_seat_red",
    "models/boreas/books/books",
@@ -291,10 +289,10 @@
   "gameplay_lost": 4
  },
  "prop_fit": {
-  "rescaled": 1213,
-  "fits": 986,
-  "boxed": 200,
-  "unmeasured": 67,
+  "rescaled": 1273,
+  "fits": 1002,
+  "boxed": 157,
+  "unmeasured": 76,
   "fitted_in": 49,
   "rescaled_upright": 1
  }

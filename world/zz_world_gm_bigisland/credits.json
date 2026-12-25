@@ -97,10 +97,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones025",
+   "name": "pbr_Rock026",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones025",
+   "url": "https://ambientcg.com/view?id=Rock026",
    "source": "ambientCG",
    "attribution": false,
    "uses": 116
@@ -177,16 +177,6 @@
   },
   {
    "kind": "model",
-   "name": "bush",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 2761
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_driftwood2",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -207,13 +197,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_rockcluster3",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/industrial.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 107
+  },
+  {
+   "kind": "model",
    "name": "lib/fxbaretreewide",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 209
+   "uses": 2384
   },
   {
    "kind": "model",
@@ -224,6 +224,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_fern_02",
+   "author": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/fern_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 124
   },
   {
    "kind": "model",
@@ -247,13 +257,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_jacaranda_tree",
+   "author": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/jacaranda_tree",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 34
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_namaqualand_boulder_03",
    "author": "Jenelle van Heerden, Dario Barresi",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/namaqualand_boulder_03",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 6
+   "uses": 4
   },
   {
    "kind": "model",
@@ -267,13 +287,43 @@
   },
   {
    "kind": "model",
-   "name": "lib/sf_free_pothos_potted_plant_money_plant_e9832f",
-   "author": "AllQuad",
+   "name": "lib/sf_coconut_tree_d14194",
+   "author": "sujirour",
    "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-e9832f38484f4f85b3f9081b51fa3799",
+   "url": "https://sketchfab.com/3d-models/none-d141941578044b0f861ca83b36d4c411",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 14
+   "uses": 158
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_jungle_tree_46f83e",
+   "author": "kobaltsecond6c7d6150917a4267",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-46f83ec5f6c04abf9d509c1070f67d1e",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 51
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_leaf_tree_ps1_low_poly_d799c0",
+   "author": "Wersaus33",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-d799c08100974e1ba352fcd646cb0694",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 67
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_oak_tree_6468dd",
+   "author": "evolveduk",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-6468dd4d3eb240ef902b9057d9913606",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 165
   },
   {
    "kind": "model",
@@ -283,7 +333,7 @@
    "url": "https://sketchfab.com/3d-models/none-9d9ce79d3ae040619e96d5b22c7de1a6",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 110
+   "uses": 3
   }
  ]
 }

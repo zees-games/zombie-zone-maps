@@ -1,12 +1,10 @@
 # ws15 (2026-11-13): stand-ins for the models gm_boreas and gm_fork use and no default row names. Nearest-shape only; no author asset is shipped.
-(^|/)(pushbroom|cleaver|ladel|welding_helmet|labpart|plotter|flare)\.mdl$	bucket	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+(^|/)welding_helmet\.mdl$	bucket	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
 (^|/)(hospital_ivstand01|hospital_surgerylight01)\.mdl$	signpost	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
-(^|/)(silo_server_[a-d]|crematorcase|crystalbulk|teleportbulkeli|miniteleport|magnusson_teleporter_off|crane_controlbox|antlion_detector|soupprep|inner_pod_rotator)\.mdl$	cabinet	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
-(^|/)(fuel_cask|gaspump001a)\.mdl$	barrel	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
-(^|/)(radome|end_parliament_dome)\.mdl$	rock	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
-(^|/)(canal_dock0[23]a|silo_tower01)\.mdl$	crate_large	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
-(^|/)(mount_connection001a|trainstation_ornament00[12])\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
-(^|/)flatcar\.mdl$	vehicles/truck	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+(^|/)(silo_server_[a-d]|magnusson_teleporter_off|crane_controlbox|antlion_detector)\.mdl$	cabinet	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+(^|/)fuel_cask\.mdl$	barrel	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+(^|/)radome\.mdl$	rock	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
+(^|/)silo_tower01\.mdl$	crate_large	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
 # ws15: rp_asheville Valve/Source-engine props -> Kenney stand-ins (author-made vanderagsn/* models stay unmapped)
 (^|/)props_cemetery/grave_0[1-8]\.mdl$	rock	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0
 (^|/)props/de_nuke/hr_nuke/curbs_001/curb_straight_001_\d+\.mdl$	crate	Kenney Survival Kit	https://kenney.nl/assets/survival-kit	Kenney	CC0-1.0

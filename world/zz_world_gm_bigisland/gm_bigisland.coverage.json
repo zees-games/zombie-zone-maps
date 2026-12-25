@@ -7,8 +7,8 @@
   "looked_up": 31,
   "drawn": 54,
   "by_tier": {
-   "addon": 2,
-   "default": 29
+   "addon": 5,
+   "default": 26
   },
   "free_by_tier": {
    "addon": 43,
@@ -27,10 +27,7 @@
    "island/blend_grassleaves",
    "island/blend_sandgrass",
    "island/blend_sandwatersand",
-   "island/cave_cavewallgrass",
-   "island/cave_cavewallsand",
    "island/give_her_the_dick",
-   "island/islandcavewall",
    "island/islandgrass",
    "models/cave/islandcavewall_model",
    "models/cliffs/ferns01",
@@ -115,10 +112,9 @@
   "gameplay_lost": 0
  },
  "prop_fit": {
-  "fits": 3079,
-  "rescaled": 16,
-  "fitted_in": 8,
-  "rescaled_upright": 1,
-  "unmeasured": 205
+  "fits": 5972,
+  "rescaled": 82,
+  "fitted_in": 15,
+  "rescaled_upright": 1
  }
 }
