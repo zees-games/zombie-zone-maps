@@ -7,12 +7,12 @@
   "looked_up": 91,
   "drawn": 92,
   "by_tier": {
-   "addon": 82,
-   "default": 9
+   "addon": 81,
+   "default": 10
   },
   "free_by_tier": {
-   "addon": 84,
-   "default": 8
+   "addon": 78,
+   "default": 10
   },
   "nearest_photo": [
    "nature/blendgrassgravel001b",
@@ -20,10 +20,11 @@
   ]
  },
  "models": {
-  "looked_up": 115,
+  "looked_up": 118,
   "by_tier": {
-   "category": 6,
-   "default": 109
+   "category": 7,
+   "default": 109,
+   "detail": 2
   }
  },
  "sounds": {
@@ -46,6 +47,23 @@
  "links": {
   "total": 173,
   "unresolved": 10
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1,
+   "input_unimplemented": 2,
+   "target_dangling": 12
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "target_dangling": "source"
+  },
+  "classes": {
+   "approximated": 2,
+   "ignored": 4,
+   "implemented": 34
+  }
  },
  "lists": {
   "textures_unmapped": [],
@@ -73,7 +91,6 @@
   "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:func_buyzone (ignored)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "input_unimplemented:prop_dynamic.Break",
    "input_unimplemented:prop_dynamic.SetBodyGroup"
   ]
@@ -88,23 +105,14 @@
   "links_unresolved": 10,
   "inputs_unimplemented": 2,
   "surfaces_opaque": 0,
-  "gameplay_lost": 4
+  "gameplay_lost": 3
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 2,
-   "input_unimplemented": 2,
-   "target_dangling": 12
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
-   "target_dangling": "source"
-  },
-  "classes": {
-   "approximated": 5,
-   "ignored": 6,
-   "implemented": 29
-  }
+ "prop_fit": {
+  "rescaled": 465,
+  "unmeasured": 109,
+  "fits": 408,
+  "boxed": 70,
+  "fitted_in": 28,
+  "rescaled_upright": 1
  }
 }

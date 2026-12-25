@@ -1,0 +1,428 @@
+{
+ "gm_balkans": {
+  "wrong": [
+   "concrete/blend_sidewalk_01",
+   "lg/blend/battlefield/blend_herbe01_4_roche02",
+   "lg/blend/battlefield/blend_roche02_roche01",
+   "lg/blend/battlefield/blend_roche02_roche03",
+   "lg/blend/battlefield/blend_roche03_roche01",
+   "lg/blend/battlefield/blend_terre04_4_roche02",
+   "lg/blend/battlefield/blend_terre05_4_roche03",
+   "lg/metal/conteneur_bleu1",
+   "lg/metal/conteneur_bleu2",
+   "lg/metal/conteneur_gris1",
+   "lg/metal/conteneur_jaune1",
+   "lg/metal/conteneur_jaune2",
+   "lg/metal/conteneur_rouge2",
+   "lg/metal/conteneur_vert1",
+   "lg/metal/conteneur_vert2"
+  ]
+ },
+ "gm_bigisland": {
+  "wrong": [
+   "island/blend_sandwatersand"
+  ]
+ },
+ "gm_boreas": {
+  "flat": [
+   "boreas/effects/blackfade01"
+  ],
+  "opaque": [
+   "boreas/props/funicularmonitor_additive",
+   "boreas/props/mainelevatormonitor_additive",
+   "boreas/props/siloelevatormonitor_additive",
+   "boreas/vehicle/metaltrainglass001a"
+  ],
+  "wrong": [
+   "boreas/nature/blendsnowconcrete01",
+   "boreas/nature/blendsnowroad01",
+   "boreas/nature/blendsnowrock02",
+   "boreas/nature/blendsnowrock02_indoor",
+   "boreas/nature/blendsnowrock02_skybox_far",
+   "boreas/nature/blendsnowrock02_skybox_near",
+   "concrete/concretewall076f",
+   "props/carpetfloor008a",
+   "wood/woodwall014a"
+  ]
+ },
+ "gm_fork": {
+  "wrong": [
+   "building_template/building_template006b"
+  ]
+ },
+ "gm_mallparking": {
+  "wrong": [
+   "concrete/concretewall002b",
+   "parking_lot/concretewall064a_painted"
+  ]
+ },
+ "gm_shambles": {
+  "wrong": [
+   "metal/citadel_tilefloor016a",
+   "shamtextures/pavement_sham"
+  ]
+ },
+ "gm_valley": {
+  "wrong": [
+   "stone/stonewall004a"
+  ]
+ },
+ "gm_vyten": {},
+ "rp_asheville": {
+  "wrong": [
+   "ceiling/casuceilingtile_ivy",
+   "concrete/concretewall002b",
+   "concrete/concretewall075g",
+   "concrete/hr_c/hr_concrete_wall_009",
+   "concrete/hr_c/hr_concrete_wall_painted_001_blue",
+   "concrete/hr_c/hr_concrete_wall_painted_002",
+   "concrete/hr_c/hr_concrete_wall_painted_002_blue",
+   "metal/hr_metal/hr_metal_corrugated_001b_blue"
+  ]
+ },
+ "rp_deadcity": {
+  "unmapped": [
+   "models/props/05",
+   "models/props/crete_walls_02",
+   "models/props/crete_walls_gr13",
+   "models/props/mtl_stena_ch_04",
+   "models/props_urban/fountain001",
+   "models/z-o-m-b-i-e/stalker/mtl/mtl_pod_green"
+  ]
+ },
+ "rp_southside": {
+  "flat": [
+   "unioncity2/miscellaneous/scoreboard",
+   "unioncity2/miscellaneous/worldcorp_ledboard"
+  ],
+  "unmapped": [
+   "light02",
+   "models/maps/dm_cargoship/dm_cargoship_scrane01",
+   "models/props/generated_prop/neonsign_18",
+   "models/props_unioncity/bankvault_d",
+   "models/props_vents/prop_ventstandard",
+   "models/props_vents/prop_ventsystem",
+   "models/uc2/propper/alleywall05a",
+   "models/uc2/propper/am_ho10_genericaboveshop",
+   "models/uc2/propper/assault_handrails01",
+   "models/uc2/propper/bankpillar",
+   "models/uc2/propper/clubcounter",
+   "models/uc2/propper/concstairs",
+   "models/uc2/propper/concurb",
+   "models/uc2/propper/concwall02a",
+   "models/uc2/propper/contagions_fluorescentcool001a_diff",
+   "models/uc2/propper/containersd_01",
+   "models/uc2/propper/counterbase02",
+   "models/uc2/propper/counterbase03",
+   "models/uc2/propper/cz_trim03",
+   "models/uc2/propper/fancystairs",
+   "models/uc2/propper/fire_escape",
+   "models/uc2/propper/fridge_grill",
+   "models/uc2/propper/graf7",
+   "models/uc2/propper/grandehotelsign",
+   "models/uc2/propper/groceryfridge01",
+   "models/uc2/propper/handrail01",
+   "models/uc2/propper/hazardlight",
+   "models/uc2/propper/hedgerow",
+   "models/uc2/propper/housebase",
+   "models/uc2/propper/mh_dumbshutter_resize",
+   "models/uc2/propper/neonsign_14",
+   "models/uc2/propper/os_ml_whsteps_0001",
+   "models/uc2/propper/picrate1",
+   "models/uc2/propper/pierpillar",
+   "models/uc2/propper/piertire",
+   "models/uc2/propper/pipes01",
+   "models/uc2/propper/porchpillar",
+   "models/uc2/propper/ps_lift_wall_a",
+   "models/uc2/propper/redawning",
+   "models/uc2/propper/selfstoragesign",
+   "models/uc2/propper/shutter02",
+   "models/uc2/propper/stainlesstrims",
+   "models/uc2/propper/stairs01",
+   "models/uc2/propper/stairs03",
+   "models/uc2/propper/townhouse_exterior01",
+   "models/uc2/propper/white_housewall2",
+   "models/uc2/propper/whitepillar",
+   "models/uc2/props_stores/grocery_food03",
+   "models/uc2/props_street/trafficsigns",
+   "models/uc2/props_unioncity/pawnshop_sign",
+   "models/uc2/props_unioncity/vipchand_d"
+  ],
+  "wrong": [
+   "bc/de_highland_wall02",
+   "clubzombo/ceiling/cz_ledceiling",
+   "clubzombo/floor/cz_carpet01",
+   "clubzombo/floor/cz_carpet02",
+   "clubzombo/floor/cz_dancefloor01",
+   "clubzombo/wall/cz_wall02",
+   "clubzombo/wall/cz_walltile01",
+   "embassy_carpet_03_blue",
+   "embassy_carpet_03_neut",
+   "rld/hotel_carpet",
+   "rld/roofdoors01",
+   "rooftar01",
+   "unioncity/church/church_ceiling_wood_01",
+   "unioncity/church/kp_roof01",
+   "unioncity/club/club_wallpaper_01",
+   "unioncity/club/lightbox",
+   "unioncity/club/tiletrim02",
+   "unioncity/wall/wallpaper_greencross",
+   "unioncity2/ceilings/bankceiling",
+   "unioncity2/ceilings/barceiling",
+   "unioncity2/floors/carpet03",
+   "unioncity2/floors/carpet04",
+   "unioncity2/floors/carpet04_red",
+   "unioncity2/floors/carpet04b",
+   "unioncity2/floors/carpet04b_red",
+   "unioncity2/floors/carpet05",
+   "unioncity2/floors/carpet06",
+   "unioncity2/floors/carpet07",
+   "unioncity2/floors/carpet09",
+   "unioncity2/miscellaneous/carpet03",
+   "unioncity2/miscellaneous/carpet04",
+   "unioncity2/miscellaneous/carpets01",
+   "unioncity2/miscellaneous/carpets02",
+   "unioncity2/miscellaneous/curtains_red",
+   "unioncity2/miscellaneous/roof_trim_a",
+   "unioncity2/miscellaneous/shutter01",
+   "unioncity2/roof/roof02a",
+   "unioncity2/roof/roof02b",
+   "unioncity2/roof/roof03a",
+   "unioncity2/roof/roof04a",
+   "unioncity2/roof/roof06",
+   "unioncity2/roof/roof07",
+   "unioncity2/roof/roof09",
+   "unioncity2/stairs/dirtystairs",
+   "unioncity2/walls/abstractwall",
+   "unioncity2/walls/alleywall04a_tunnel",
+   "unioncity2/walls/bar_wall",
+   "unioncity2/walls/barwall",
+   "unioncity2/walls/wallpaper01",
+   "unioncity2/walls/wallpaper02",
+   "wood/wall02_top"
+  ]
+ },
+ "sunken_resort": {
+  "opaque": [
+   "effects/tp_refract"
+  ],
+  "unmapped": [
+   "models/propper/islands/plastic/plasticwall002a",
+   "models/props/elevator_caps/elevator_caps",
+   "models/props/elevatorshaft_wall/elevatorshaft_wall",
+   "models/props/glados_pillar/glados_pillar",
+   "models/props/round_elevator_sheet_1",
+   "models/props/server_wall/server_wall"
+  ],
+  "wrong": [
+   "props/carpetfloor008a"
+  ]
+ },
+ "ze_biohazard_manor": {
+  "wrong": [
+   "aeris/aerisss",
+   "cs_havana/pictb",
+   "de_cbble/outwall04b",
+   "de_chateau/brcka",
+   "wood/wooddoor014b"
+  ]
+ },
+ "ze_blackmesa_escape": {
+  "wrong": [
+   "metal/metalwall013d"
+  ]
+ },
+ "ze_boat_escape": {
+  "wrong": [
+   "de_dust/rockwall01",
+   "nature/grassfloor003a"
+  ]
+ },
+ "ze_death_star_escape": {
+  "wrong": [
+   "senne/space/ck-solar1",
+   "starwars/doomgiver/deathconlight",
+   "starwars/imp_mine/ceiling_light",
+   "starwars/impdetention/lpanel6tu",
+   "starwars/impdetention/lpanel6tuw",
+   "starwars/nar_streets/ll_general"
+  ]
+ },
+ "ze_jurassicpark": {
+  "wrong": [
+   "de_dust/rockwall01"
+  ]
+ },
+ "ze_nuke_beta": {},
+ "ze_potc": {
+  "wrong": [
+   "de_dust/rockwall01",
+   "stone/stonewall002a"
+  ]
+ },
+ "ze_runforyourlife_1_v4": {
+  "wrong": [
+   "de_dust/rockwall01"
+  ]
+ },
+ "zm_16chambres": {
+  "wrong": [
+   "concrete/concretewall013a"
+  ]
+ },
+ "zm_4way_tunnel": {
+  "wrong": [
+   "concrete/concretefloor002b",
+   "concrete/concretewall002b"
+  ]
+ },
+ "zm_abandoned_mall": {
+  "flat": [
+   "custom/fg_black"
+  ],
+  "wrong": [
+   "custom/applecomingsoon",
+   "custom/bestbuy",
+   "custom/bestbuyxmas2",
+   "custom/bf3_gamestop",
+   "custom/bww",
+   "custom/bww4",
+   "custom/d1",
+   "custom/d2",
+   "custom/d3",
+   "custom/fifa12",
+   "custom/gs",
+   "custom/iapad",
+   "custom/iapple",
+   "custom/l4d",
+   "custom/mallad",
+   "custom/quicksilver",
+   "custom/sprint1",
+   "custom/sprint2",
+   "custom/srcheese",
+   "custom/srcoca",
+   "custom/srfroot",
+   "custom/srlogo",
+   "custom/srmilk",
+   "custom/sroj",
+   "custom/srpharm",
+   "custom/sryo",
+   "custom/tacbobellmenu",
+   "custom/teamworkreminder",
+   "customtext/gc textures/carpet/red_carpet01",
+   "zs_lodge/adverthere"
+  ]
+ },
+ "zm_antarctic_hospital": {},
+ "zm_atix_helicopter": {
+  "wrong": [
+   "aaatix/aaatix_credit",
+   "aaatix/atix_har",
+   "aaatix/atix_lol",
+   "aaatix/atix_shop_1",
+   "aaatix/atix_stores_1",
+   "aaatix/atix_stores_2",
+   "aaatix/atix_stores_3",
+   "aaatix/atix_stores_4",
+   "aaatix/atix_stores_5",
+   "building_template/building_template010b",
+   "concrete/concretewall008b",
+   "mcdonalds/drivethrusign"
+  ]
+ },
+ "zm_blockfort": {
+  "wrong": [
+   "blockfort/qblock",
+   "concrete/concretewall013a",
+   "marioflashback/mushroom_red"
+  ]
+ },
+ "zm_chaos_city": {
+  "wrong": [
+   "concrete/concretewall002b",
+   "concrete/concretewall013a",
+   "development/redtile",
+   "props/carpetfloor008a",
+   "wood/woodwall014a",
+   "ze_legofun/greenbottom",
+   "ze_legofun/greenfb",
+   "ze_legofun/greenside6432",
+   "ze_legofun/greentop3232",
+   "ze_legofun/redside6432",
+   "ze_legofun/redtop3232"
+  ]
+ },
+ "zm_day_lego": {},
+ "zm_hellarch": {
+  "opaque": [
+   "forrest_fog"
+  ]
+ },
+ "zm_house_outbreak": {
+  "wrong": [
+   "de_dust/rockwall01",
+   "nature/blendcliffgrass001a",
+   "plaster/plasterwall008a"
+  ]
+ },
+ "zm_krusty_krab": {
+  "wrong": [
+   "cs_havana/white",
+   "cs_italy/white",
+   "nature/blendrocksand008d"
+  ]
+ },
+ "zm_lila_panic": {},
+ "zm_mansion_css": {
+  "wrong": [
+   "de_dust/rockwall01",
+   "nature/grassfloor003a"
+  ]
+ },
+ "zm_officeattack": {
+  "wrong": [
+   "building_template/building_template006b",
+   "props/carpetfloor008a"
+  ]
+ },
+ "zm_pathogen": {
+  "wrong": [
+   "building_template/building_template010b",
+   "building_template/building_template010c"
+  ]
+ },
+ "zm_roy_highway": {
+  "wrong": [
+   "stone/stonewall002a"
+  ]
+ },
+ "zm_roy_the_ship": {},
+ "zs_erosion": {
+  "opaque": [
+   "wood/woodwall019a"
+  ]
+ },
+ "zs_goth_house": {
+  "wrong": [
+   "goth_house/goth_painting06",
+   "wood/wooddoor014b"
+  ]
+ },
+ "zs_krusty_krab_large": {
+  "wrong": [
+   "spongebob/credit",
+   "spongebob/krusty_krab/rock_formations"
+  ]
+ },
+ "zs_lens": {},
+ "zs_ravenstreet": {},
+ "zs_slugde": {},
+ "zs_verystill": {
+  "wrong": [
+   "concrete/concretewall008b",
+   "plaster/plasterwall05a_green_mossy",
+   "plaster/plasterwall05a_green_mossy_logo",
+   "skybox/roofing/roof_05"
+  ]
+ }
+}

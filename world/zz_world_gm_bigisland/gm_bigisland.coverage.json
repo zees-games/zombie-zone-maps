@@ -5,14 +5,14 @@
  "sha256": "06015717fb26edbf90b3660ec37ce8d8d28823c04f8b3d2f27ffe1b9585ed84c",
  "textures": {
   "looked_up": 31,
-  "drawn": 38,
+  "drawn": 54,
   "by_tier": {
-   "addon": 3,
-   "default": 28
+   "addon": 2,
+   "default": 29
   },
   "free_by_tier": {
-   "addon": 30,
-   "default": 8
+   "addon": 43,
+   "default": 10
   },
   "nearest_photo": [
    "concrete/concrete_rough001a",
@@ -29,19 +29,34 @@
    "island/blend_sandwatersand",
    "island/cave_cavewallgrass",
    "island/cave_cavewallsand",
-   "island/credits_modern",
-   "island/credits_modern_2",
    "island/give_her_the_dick",
    "island/islandcavewall",
    "island/islandgrass",
+   "models/cave/islandcavewall_model",
+   "models/cliffs/ferns01",
+   "models/foliage/bark_palm_green",
+   "models/foliage/bark_palm_weaved",
+   "models/foliage/bark_tree",
+   "models/foliage/bark_tree_big",
+   "models/foliage/branch",
+   "models/foliage/epictree_bark",
+   "models/foliage/forestwall_backplane",
+   "models/foliage/leaf_bananapalm",
+   "models/foliage/leaf_cocospalm",
+   "models/foliage/leaf_fan",
+   "models/props_critters/seagull_group",
+   "models/props_forest/fern01",
+   "models/volumetrics/vol_sunlight",
    "nature/blendrockgrass004a"
   ]
  },
  "models": {
-  "looked_up": 41,
+  "looked_up": 45,
   "by_tier": {
-   "category": 11,
-   "default": 30
+   "category": 9,
+   "default": 32,
+   "detail": 2,
+   "dropped": 2
   }
  },
  "sounds": {
@@ -63,6 +78,15 @@
  "links": {
   "total": 20,
   "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {},
+  "severity": {},
+  "classes": {
+   "ignored": 1,
+   "implemented": 24,
+   "unknown": 1
+  }
  },
  "lists": {
   "textures_unmapped": [],
@@ -90,14 +114,11 @@
   "surfaces_opaque": 0,
   "gameplay_lost": 0
  },
- "gameplay": {
-  "findings": {},
-  "severity": {},
-  "classes": {
-   "approximated": 1,
-   "ignored": 1,
-   "implemented": 23,
-   "unknown": 1
-  }
+ "prop_fit": {
+  "fits": 3079,
+  "rescaled": 16,
+  "fitted_in": 8,
+  "rescaled_upright": 1,
+  "unmeasured": 205
  }
 }

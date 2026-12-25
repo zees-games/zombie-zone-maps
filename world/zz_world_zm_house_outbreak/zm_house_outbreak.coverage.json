@@ -5,18 +5,16 @@
  "sha256": "21fcc249d9d39c63f87944931e1bcbc417a17121d4879c0ef72d0edfbda4aa11",
  "textures": {
   "looked_up": 102,
-  "drawn": 102,
+  "drawn": 101,
   "by_tier": {
    "addon": 95,
    "default": 7
   },
   "free_by_tier": {
-   "addon": 95,
-   "default": 7
+   "addon": 91,
+   "default": 9
   },
-  "nearest_photo": [
-   "nature/blendcliffgrass001a"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 80,
@@ -46,6 +44,20 @@
   "total": 9,
   "unresolved": 1
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 2,
+   "target_dangling": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "target_dangling": "source"
+  },
+  "classes": {
+   "ignored": 3,
+   "implemented": 30
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -63,9 +75,7 @@
    "logic_relay.OnTrigger->fal"
   ],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "models/props_combine/citadel_cable_b"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:func_buyzone (ignored)",
    "class_unsupported:func_hostage_rescue (ignored)"
@@ -80,22 +90,15 @@
   "keys_unmapped": 0,
   "links_unresolved": 1,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 2
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 2,
-   "target_dangling": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "target_dangling": "source"
-  },
-  "classes": {
-   "approximated": 2,
-   "ignored": 4,
-   "implemented": 27
-  }
+ "prop_fit": {
+  "rescaled": 141,
+  "fits": 198,
+  "fitted_in": 8,
+  "rescaled_upright": 1,
+  "boxed": 5,
+  "unmeasured": 1
  }
 }

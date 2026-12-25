@@ -7,21 +7,21 @@
   "looked_up": 67,
   "drawn": 66,
   "by_tier": {
-   "addon": 58,
-   "default": 9
+   "addon": 57,
+   "default": 10
   },
   "free_by_tier": {
-   "addon": 56,
-   "default": 10
+   "addon": 54,
+   "default": 11
   },
   "nearest_photo": []
  },
  "models": {
-  "looked_up": 60,
+  "looked_up": 62,
   "by_tier": {
-   "category": 2,
+   "category": 4,
    "default": 57,
-   "skybox": 1
+   "detail": 1
   }
  },
  "sounds": {
@@ -45,6 +45,21 @@
  "links": {
   "total": 70,
   "unresolved": 2
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 4,
+   "target_dangling": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "target_dangling": "source"
+  },
+  "classes": {
+   "approximated": 1,
+   "ignored": 3,
+   "implemented": 25
+  }
  },
  "lists": {
   "textures_unmapped": [],
@@ -80,19 +95,11 @@
   "surfaces_opaque": 0,
   "gameplay_lost": 4
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 4,
-   "target_dangling": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "target_dangling": "source"
-  },
-  "classes": {
-   "approximated": 3,
-   "ignored": 3,
-   "implemented": 23
-  }
+ "prop_fit": {
+  "rescaled": 217,
+  "fits": 312,
+  "fitted_in": 16,
+  "unmeasured": 48,
+  "boxed": 14
  }
 }

@@ -5,23 +5,25 @@
  "sha256": "c356151472e31a5ece9c404ecf292426853dce9f9d0ace21348676b412bc05a1",
  "textures": {
   "looked_up": 61,
-  "drawn": 60,
+  "drawn": 61,
   "by_tier": {
    "addon": 53,
    "default": 8
   },
   "free_by_tier": {
    "addon": 52,
-   "default": 8
+   "default": 9
   },
   "nearest_photo": [
+   "models/goth_house/goth_jackolantern",
    "nature/blenddirtgrass001b"
   ]
  },
  "models": {
-  "looked_up": 62,
+  "looked_up": 63,
   "by_tier": {
-   "default": 62
+   "default": 62,
+   "detail": 1
   }
  },
  "sounds": {
@@ -66,6 +68,15 @@
   "total": 10,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {},
+  "severity": {},
+  "classes": {
+   "approximated": 1,
+   "ignored": 1,
+   "implemented": 20
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -101,13 +112,9 @@
   "surfaces_opaque": 0,
   "gameplay_lost": 0
  },
- "gameplay": {
-  "findings": {},
-  "severity": {},
-  "classes": {
-   "approximated": 3,
-   "ignored": 1,
-   "implemented": 18
-  }
+ "prop_fit": {
+  "rescaled": 165,
+  "fits": 224,
+  "unmeasured": 2
  }
 }

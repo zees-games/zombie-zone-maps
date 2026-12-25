@@ -7,23 +7,13 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_Ground014",
+   "name": "pbr_Metal046B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
+   "url": "https://ambientcg.com/view?id=Metal046B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 58
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_rusted_shutter",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rusted_shutter",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 21
+   "uses": 40
   },
   {
    "kind": "texture",
@@ -57,20 +47,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalWalkway005",
+   "name": "pbr_Metal011",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway005",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 19
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal055B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal055B",
+   "url": "https://ambientcg.com/view?id=Metal011",
    "source": "ambientCG",
    "attribution": false,
    "uses": 13
@@ -107,23 +87,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_DiamondPlate008D",
+   "name": "pbr_Metal038",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=DiamondPlate008D",
+   "url": "https://ambientcg.com/view?id=Metal038",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 24
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_MetalWalkway007",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway007",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
+   "uses": 8
   },
   {
    "kind": "texture",
@@ -133,7 +103,7 @@
    "url": "https://ambientcg.com/view?id=PaintedMetal009",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 15
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -157,13 +127,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_DiamondPlate004",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_caution_yellow",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=DiamondPlate004",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 13
+   "uses": 10
   },
   {
    "kind": "texture",
@@ -173,7 +143,27 @@
    "url": "https://ambientcg.com/view?id=Metal033",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 17
+   "uses": 15
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_DiamondPlate004",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=DiamondPlate004",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 9
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_DiamondPlate008D",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=DiamondPlate008D",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 12
   },
   {
    "kind": "texture",
@@ -358,12 +348,12 @@
   {
    "kind": "model",
    "name": "lib/dm_cablespool",
-   "author": "Gamespice (modelled for map)",
+   "author": "TMC (modelled for gs-map)",
    "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/industrial.py",
-   "source": "Gamespice map Blender model",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/models/industrial.py",
+   "source": "gs-map Blender model",
    "attribution": false,
-   "uses": 5
+   "uses": 3
   },
   {
    "kind": "model",
@@ -374,6 +364,16 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 24
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_conduitswitch",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -397,13 +397,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_lighttroffer",
+   "name": "lib/dm_milcrate",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/building_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 163
+   "uses": 151
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_pipeclustertall",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/industrial.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -418,10 +428,10 @@
   {
    "kind": "model",
    "name": "lib/dm_roofdish",
-   "author": "Gamespice (modelled for map)",
+   "author": "TMC (modelled for gs-map)",
    "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/scenery.py",
-   "source": "Gamespice map Blender model",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/models/scenery.py",
+   "source": "gs-map Blender model",
    "attribution": false,
    "uses": 1
   },
@@ -434,6 +444,26 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/fxfluorotray",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 15
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_car-kit_wheel-tractor-dark-front",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/car-kit",
+   "source": "Kenney Car Kit",
+   "attribution": false,
+   "uses": 9
   },
   {
    "kind": "model",
@@ -454,16 +484,6 @@
    "source": "Kenney Retro Urban Kit",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/own_box_102x42x140_8a9aa8",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "TMC generated model",
-   "attribution": false,
-   "uses": 3
   },
   {
    "kind": "model",
@@ -517,16 +537,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_cardboard_box_01",
-   "author": "Rahul Chaudhary",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/cardboard_box_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_covered_car",
    "author": "MP",
    "licence": "CC0-1.0",
@@ -537,23 +547,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_fire_hydrant",
-   "author": "Gon\u00e7alo Fel\u00edcio",
+   "name": "lib/ph_hanging_industrial_lamp",
+   "author": "Kuutti Siitonen",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/fire_hydrant",
+   "url": "https://polyhaven.com/a/hanging_industrial_lamp",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 3
+   "uses": 17
   },
   {
    "kind": "model",
-   "name": "lib/ph_industrial_pipe_lamp",
-   "author": "Mateusz Sadek",
+   "name": "lib/ph_industrial_wall_lamp",
+   "author": "Kuutti Siitonen",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/industrial_pipe_lamp",
+   "url": "https://polyhaven.com/a/industrial_wall_lamp",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 34
+   "uses": 17
   },
   {
    "kind": "model",
@@ -563,7 +573,7 @@
    "url": "https://polyhaven.com/a/ladder_sectioned_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 6
+   "uses": 3
   },
   {
    "kind": "model",
@@ -577,16 +587,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_old_tyre",
-   "author": "MP",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/old_tyre",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 9
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_plastic_jerrycan",
    "author": "Ulan Cabanilla",
    "licence": "CC0-1.0",
@@ -594,6 +594,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_portable_generator",
+   "author": "James Ray Cock",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/portable_generator",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -644,6 +654,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_wooden_ladder",
+   "author": "Miroslav Turura",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/wooden_ladder",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",

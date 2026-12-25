@@ -5,28 +5,64 @@
  "sha256": "f021a5f805b6c2793c1459b80f73a627a565626af557cea42ee2d620085f9feb",
  "textures": {
   "looked_up": 155,
-  "drawn": 156,
+  "drawn": 197,
   "by_tier": {
-   "addon": 89,
-   "default": 66
+   "addon": 96,
+   "default": 59
   },
   "free_by_tier": {
-   "addon": 145,
-   "default": 11
+   "addon": 179,
+   "default": 16
   },
   "nearest_photo": [
    "concrete/concrete_floor_10",
-   "concrete/concretewall065b",
-   "dev/dev_measurecolorscale01",
+   "concrete/concretefloor026a",
+   "concrete/concretewall061a",
+   "concrete/concretewall061b",
    "lights/storefrontlight1",
    "metal/metaldoor011a",
-   "metal/metaldoor032a",
    "metal/metalpipe006a",
-   "metal/metalpipe008a",
-   "metal/metalwall032a",
-   "metal/metalwall032b",
    "metal/metalwall032c",
-   "nature/dirtfloor001a",
+   "models/mallparking/boxstackmat",
+   "models/mallparking/checkoutmat",
+   "models/mallparking/plastic_strip",
+   "models/mallparking/securitysystems1mat",
+   "models/mallparking/signmat",
+   "models/misc_vehicles/boxtruck",
+   "models/postapoc_vehicles/econoline1",
+   "models/props/cs_assault/handtruck",
+   "models/props/cs_assault/washer_box",
+   "models/props/cs_militia/food_stack",
+   "models/props/cs_militia/food_stack2",
+   "models/props/cs_militia/food_stack3",
+   "models/props/cs_militia/microwave01",
+   "models/props/cs_militia/paintbucket01",
+   "models/props/cs_office/ladder_office",
+   "models/props/cs_office/microwave",
+   "models/props/de_vertigo/insulationroll01",
+   "models/props/de_vertigo/insulationroll_pallet_plastic01",
+   "models/props/props_utilities/electric_cables01",
+   "models/props_equipment/firehosebox01",
+   "models/props_equipment/snack_machine",
+   "models/props_industrial/warehouse_shelves",
+   "models/props_interiors/cashregister01",
+   "models/props_interiors/copymachine01",
+   "models/props_interiors/hotel_cart",
+   "models/props_interiors/kitchen_props_industrial01",
+   "models/props_interiors/paper_towel_dispenser",
+   "models/props_interiors/printer",
+   "models/props_interiors/refrigerator02",
+   "models/props_interiors/shelvingstore_grocery01",
+   "models/props_interiors/trashcankitchen01",
+   "models/props_junk/physics_trash",
+   "models/props_junk/physics_trash_hospital",
+   "models/props_junk/trashclusters01",
+   "models/props_street/electrical_boxes",
+   "models/props_unique/atm",
+   "models/props_unique/grocerystorechiller01",
+   "models/props_unique/mop01",
+   "models/props_unique/mopbucket01",
+   "models/props_urban/plastic_table_set001",
    "parking_lot/abasralsa",
    "parking_lot/ac_indoor",
    "parking_lot/apologize",
@@ -37,35 +73,34 @@
    "parking_lot/ceilingtilea_light",
    "parking_lot/concrete_pillar_parking",
    "parking_lot/escallatorplate",
-   "parking_lot/escallatorstep",
    "parking_lot/extingusher",
-   "parking_lot/hekerwall",
-   "parking_lot/interiorboards",
+   "parking_lot/puddlefloor",
    "parking_lot/salebanner",
    "parking_lot/storebillboard2",
+   "parking_lot/storechiller",
    "parking_lot/vending",
+   "parking_lot/vending2",
    "parking_lot/warehousedoor",
    "parking_lot/whiteboat",
    "plaster/ceiling_insulation05",
+   "plaster/plasterwall037e",
    "plaster/sheetrock02",
    "plaster/urban_plasterwall_00a",
    "plaster/urban_plasterwall_01a",
    "props/metallockers004a",
-   "props/metalpanel003a",
    "props/metalpanel016a",
    "props/metalpanel016b",
    "props/plasticexitsign001b",
-   "props/woodcrate003b",
    "storefront_template/storefront_template001b",
-   "wood/wooddoor010a",
-   "wood/wooddoor011a"
+   "wood/wooddoor010a"
   ]
  },
  "models": {
-  "looked_up": 163,
+  "looked_up": 180,
   "by_tier": {
-   "category": 19,
-   "default": 143,
+   "category": 20,
+   "default": 147,
+   "detail": 12,
    "game": 1
   }
  },
@@ -90,6 +125,19 @@
   "total": 13,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "approximated": 1,
+   "ignored": 2,
+   "implemented": 23
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -99,11 +147,7 @@
   "keys_unmapped": [],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "building_template/building_trainstation_window001a",
-   "parking_lot/warehousedoor",
-   "storefront_template/storefront_template001d"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:path_track (approximated)"
   ]
@@ -117,20 +161,14 @@
   "keys_unmapped": 0,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 3,
+  "surfaces_opaque": 0,
   "gameplay_lost": 1
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported"
-  },
-  "classes": {
-   "approximated": 1,
-   "ignored": 2,
-   "implemented": 23
-  }
+ "prop_fit": {
+  "rescaled": 1383,
+  "fits": 766,
+  "boxed": 236,
+  "fitted_in": 97,
+  "unmeasured": 269
  }
 }

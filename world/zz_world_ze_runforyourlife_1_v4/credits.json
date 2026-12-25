@@ -7,20 +7,20 @@
  "works": [
   {
    "kind": "texture",
-   "name": "pbr_slate_floor_03",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Rock026",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/slate_floor_03",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Rock026",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 212
+   "uses": 197
   },
   {
    "kind": "texture",
-   "name": "pbr_climbing_wall_02",
-   "author": "Dimitrios Savva",
+   "name": "pbr_concrete_slab_wall_02",
+   "author": "Amal Kumar",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/climbing_wall_02",
+   "url": "https://polyhaven.com/a/concrete_slab_wall_02",
    "source": "polyhaven",
    "attribution": false,
    "uses": 151
@@ -87,13 +87,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_MetalWalkway014",
+   "name": "pbr_Metal047B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=MetalWalkway014",
+   "url": "https://ambientcg.com/view?id=Metal047B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
+   "uses": 9
   },
   {
    "kind": "texture",
@@ -107,23 +107,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal039",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_aerial_ground_rock",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal039",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/aerial_ground_rock",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal047B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal047B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 8
+   "uses": 15
   },
   {
    "kind": "texture",
@@ -167,10 +157,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Grate001",
+   "name": "pbr_MetalWalkway003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grate001",
+   "url": "https://ambientcg.com/view?id=MetalWalkway003",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -183,7 +173,7 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/vehicles.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 10
+   "uses": 7
   },
   {
    "kind": "model",
@@ -213,7 +203,17 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/clutter.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 8
+   "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_driftwood3",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/clutter.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -222,6 +222,16 @@
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
    "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_lever",
+   "author": "TMC (modelled for gs-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/models/harbour_rooftop.py",
+   "source": "gs-map Blender model",
    "attribution": false,
    "uses": 1
   },
@@ -248,12 +258,22 @@
   {
    "kind": "model",
    "name": "lib/dm_rockcluster1",
-   "author": "Gamespice (modelled for map)",
+   "author": "TMC (modelled for gs-map)",
    "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/industrial.py",
-   "source": "Gamespice map Blender model",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/models/industrial.py",
+   "source": "gs-map Blender model",
    "attribution": false,
-   "uses": 4
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_rockcluster2",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/industrial.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -287,16 +307,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_furniture-kit_cabinetTelevisionDoors",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/kenney_nature-kit_rock_tallC",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -304,6 +314,16 @@
    "source": "Kenney Nature Kit",
    "attribution": false,
    "uses": 3
+  },
+  {
+   "kind": "model",
+   "name": "lib/own_set_21x46x90_8a8a86_computercasef5ec8e",
+   "author": "Gamespice (generated for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Gamespice generated model",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -357,10 +377,50 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_chinese_console_table",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/chinese_console_table",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_covered_car",
+   "author": "MP",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/covered_car",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_drawer_cabinet",
    "author": "Ulan Cabanilla",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/drawer_cabinet",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_island_tree_01",
+   "author": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/island_tree_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_namaqualand_boulder_03",
+   "author": "Jenelle van Heerden, Dario Barresi",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/namaqualand_boulder_03",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
@@ -397,6 +457,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_portable_welding_cart",
+   "author": "Georgii Gorbunov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/portable_welding_cart",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_potted_plant_02",
    "author": "Rico Cilliers",
    "licence": "CC0-1.0",
@@ -414,16 +484,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_rock_moss_set_01",
-   "author": "Kless Gyzen",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rock_moss_set_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "model",
@@ -463,7 +523,7 @@
    "url": "https://polyhaven.com/a/wooden_table_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 8
+   "uses": 7
   },
   {
    "kind": "model",
@@ -504,26 +564,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 17
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_d45218",
-   "author": "evolveduk",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d45218a3fab349e5b1de040f29e7b6f9",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_psx_shopping_cart_96534b",
-   "author": "Brainsick Games",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-96534b56f0d9487db08f00f1f9301fa1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
   },
   {
    "kind": "model",

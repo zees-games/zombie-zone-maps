@@ -24,8 +24,14 @@ jobs:
             - uses: actions/setup-python@v5
               with:
                   python-version: '3.12'
+            # gsbsp (texture_gate, check_store) imports numpy
+            - run: python3 -m pip install numpy
             - run: python3 tools/build_maps.py --check
             - run: python3 tools/build_provides.py --check
+              env:
+                  GS_MAP_CONVERT_PATH: gs-map-convert-src
+            # the texture ratchet over the committed world manifests: a regen may only shrink tools/texture_gate_known.json
+            - run: python3 -P tools/texture_gate.py
               env:
                   GS_MAP_CONVERT_PATH: gs-map-convert-src
 
@@ -42,6 +48,8 @@ jobs:
             - uses: actions/setup-python@v5
               with:
                   python-version: '3.12'
+            # gsbsp (texture_gate, check_store) imports numpy
+            - run: python3 -m pip install numpy
             - run: tools/check_store.sh
               env:
                   GSBSP_PATH: gs-map-convert-src

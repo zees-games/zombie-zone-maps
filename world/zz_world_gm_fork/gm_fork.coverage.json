@@ -5,62 +5,55 @@
  "sha256": "a2e3dadf59e4c2aa62d38785a0f542b6eb612524ff0f6e6d70d34d61b51af52a",
  "textures": {
   "looked_up": 257,
-  "drawn": 259,
+  "drawn": 273,
   "by_tier": {
-   "addon": 120,
-   "default": 135,
+   "addon": 141,
+   "default": 114,
    "game": 2
   },
   "free_by_tier": {
-   "addon": 239,
-   "default": 20
+   "addon": 244,
+   "default": 25,
+   "nearest": 3
   },
   "nearest_photo": [
-   "brick/brickwall031b",
-   "brick/brickwall031d",
-   "brick/brickwall040b",
-   "brick/brickwall045a",
-   "brick/brickwall045c",
-   "brick/brickwall048a",
-   "brick/brickwall048d",
-   "brick/brickwall048i",
+   "barricade_composite01",
    "brick/brickwall052c",
    "building_template/building_template001a",
    "building_template/building_template001k",
+   "building_template/building_template002b",
+   "building_template/building_template002e",
    "building_template/building_template002j",
-   "building_template/building_template003a",
-   "building_template/building_template003b",
-   "building_template/building_template005c",
+   "building_template/building_template003e",
    "building_template/building_template005d",
    "building_template/building_template011b",
    "building_template/building_template011c",
    "building_template/building_template011d",
    "building_template/building_template012d",
-   "building_template/building_template012i",
+   "building_template/building_template012f",
    "building_template/building_template012l",
    "building_template/building_template027b",
-   "building_template/building_template027i",
    "building_template/building_trainstation_template002i",
-   "building_template/building_trainstation_template002j",
-   "building_template/courtyard_template005c",
+   "car001b_01",
    "composite/buildingset040a",
    "concrete/blendroad_broken01",
    "concrete/concreteceiling_bunker01a",
+   "concrete/concretefloor005a",
    "concrete/concretefloor_bunker02a",
    "concrete/concretewall001c",
    "concrete/concretewall023c",
-   "concrete/concretewall026e",
+   "concrete/concretewall026f",
    "concrete/concretewall026g",
-   "concrete/concretewall026h",
-   "concrete/concretewall071b",
-   "concrete/concretewall075b",
    "concrete/concretewall_bunker06c",
-   "concrete/concretewall_bunker06d",
+   "concrete/concretewall_inn01a",
+   "concrete/ep2_concretewall01e",
+   "display_cooler01a",
    "fork/blendgravelsand001a",
    "fork/cliff04c",
    "fork/cliff04c_skybox",
    "fork/cliff04c_wvt_patch",
    "fork/gravelfloor002b_noenvmap",
+   "lab_objects02",
    "metal/bunker_metaldoor01",
    "metal/forest_metal01a",
    "metal/forest_metal01c",
@@ -69,11 +62,12 @@
    "metal/forest_metal_04c",
    "metal/forest_metal_06b",
    "metal/forest_metal_07",
-   "metal/metaltruss017c",
    "metal/metaltruss027b",
-   "metal/metalwall006b",
+   "metal/metalwall001f",
+   "metal/metalwall041a",
    "metal/metalwall070b",
    "metal/metalwall070e",
+   "metal/metalwall074c",
    "nature/blendgrassdirt01",
    "nature/blendgrassdirt01_wvt_patch",
    "nature/blendgrassgravel003a",
@@ -83,37 +77,41 @@
    "nature/blendgravelgravel02b",
    "nature/blendgravelgravel02b_wvt_patch",
    "nature/blendrubbledirt001a",
+   "nature/canal_reeds",
    "nature/cliff03b",
    "nature/cliff04a",
    "nature/cliff_path01a",
    "nature/forest_grass_01",
    "nature/gravelfloor001a",
-   "plaster/plasterceiling003a",
-   "plaster/plasterwall003b",
+   "plaster/plasterwall007a",
    "plaster/plasterwall008",
-   "plaster/plasterwall013b",
    "plaster/plasterwall013g",
    "plaster/plasterwall047b",
-   "plaster/wallpaper003a",
-   "props/hazardstrip001a",
+   "prison_yard001",
    "props/metalsign001h",
    "props/papermap002a",
    "props/papermap003a",
    "props/sign_change01a",
    "props/sign_trainsation_1a",
    "props/sign_trainschedule01a",
+   "props/signbillboard002a",
    "props/signcaution002b",
    "props/signcomputer001a",
    "props/woodcrate005a",
    "props/woodspool001a",
    "stone/stonefloor_inn01",
-   "stone/stonewall010",
    "stone/stonewall013",
    "stone/stonewall_inn01d",
    "storefront_template/storefront_template001b",
    "tile/tilefloor010c",
-   "tile/tilewall007e",
-   "wood/shingles001",
+   "tile/tilefloor019a",
+   "tile/tileroof003b",
+   "tree_deciduous_01a_branches",
+   "tree_deciduous_01a_leaves",
+   "tree_deciduous_01a_trunk",
+   "truck001c_01",
+   "truck001c_02",
+   "truck002a_01",
    "wood/shingles001a",
    "wood/shingles005",
    "wood/wooddoor011a",
@@ -121,18 +119,19 @@
    "wood/woodwall027b",
    "wood/woodwall039a",
    "wood/woodwall045a",
-   "wood/woodwall045c",
    "wood/woodwall048_roof"
   ]
  },
  "models": {
-  "looked_up": 306,
+  "looked_up": 342,
   "by_tier": {
-   "category": 25,
-   "default": 254,
+   "category": 29,
+   "default": 266,
+   "detail": 26,
+   "dropped": 3,
    "game": 11,
    "parts": 3,
-   "skybox": 13
+   "skybox": 4
   }
  },
  "sounds": {
@@ -156,6 +155,19 @@
   "total": 30,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "approximated": 1,
+   "ignored": 2,
+   "implemented": 33
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -164,13 +176,10 @@
   "classes_unmapped": [],
   "keys_unmapped": [],
   "links_unresolved": [],
-  "inputs_unimplemented": [
-   "lua_run.RunCode"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:func_clip_vphysics (ignored)",
-   "input_unimplemented:lua_run.RunCode"
+   "class_unsupported:func_clip_vphysics (ignored)"
   ]
  },
  "counts": {
@@ -181,23 +190,16 @@
   "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 0,
-  "inputs_unimplemented": 1,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 2
+  "gameplay_lost": 1
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 1,
-   "input_unimplemented": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported"
-  },
-  "classes": {
-   "approximated": 4,
-   "ignored": 4,
-   "implemented": 28
-  }
+ "prop_fit": {
+  "rescaled": 2344,
+  "boxed": 216,
+  "fitted_in": 344,
+  "fits": 3026,
+  "unmeasured": 366,
+  "rescaled_upright": 577
  }
 }

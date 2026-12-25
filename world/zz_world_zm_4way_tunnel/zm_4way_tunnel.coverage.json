@@ -7,18 +7,19 @@
   "looked_up": 79,
   "drawn": 77,
   "by_tier": {
-   "addon": 72,
-   "default": 7
+   "addon": 71,
+   "default": 8
   },
   "free_by_tier": {
-   "addon": 71,
-   "default": 6
+   "addon": 69,
+   "default": 8
   },
   "nearest_photo": []
  },
  "models": {
-  "looked_up": 9,
+  "looked_up": 10,
   "by_tier": {
+   "category": 1,
    "default": 9
   }
  },
@@ -65,6 +66,23 @@
   "total": 113,
   "unresolved": 1
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 2,
+   "target_dangling": 1,
+   "volume_parented": 2
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "target_dangling": "source",
+   "volume_parented": "unsupported"
+  },
+  "classes": {
+   "approximated": 1,
+   "ignored": 1,
+   "implemented": 35
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -83,15 +101,11 @@
   "links_unresolved": [
    "logic_auto.OnMapSpawn->phys_prp"
   ],
-  "inputs_unimplemented": [
-   "env_entity_maker.ForceSpawn"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:env_entity_maker (approximated)",
    "class_unsupported:func_buyzone (ignored)",
    "class_unsupported:path_track (approximated)",
-   "input_unimplemented:env_entity_maker.ForceSpawn",
    "volume_parented:trigger_hurt#256 -> Upper_Trap01_cli2",
    "volume_parented:trigger_hurt#257 -> Upper_Trap02_cli2"
   ]
@@ -104,27 +118,12 @@
   "classes_unmapped": 0,
   "keys_unmapped": 7,
   "links_unresolved": 1,
-  "inputs_unimplemented": 1,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 6
+  "gameplay_lost": 4
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 3,
-   "input_unimplemented": 1,
-   "target_dangling": 1,
-   "volume_parented": 2
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
-   "target_dangling": "source",
-   "volume_parented": "unsupported"
-  },
-  "classes": {
-   "approximated": 6,
-   "ignored": 2,
-   "implemented": 29
-  }
+ "prop_fit": {
+  "rescaled": 34,
+  "fits": 47
  }
 }

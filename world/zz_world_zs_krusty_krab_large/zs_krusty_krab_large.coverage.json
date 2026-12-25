@@ -5,25 +5,50 @@
  "sha256": "48d2a8ba912701bd39e73a6aba7d7d6f0077263dd350cfeb619176b43fd1d631",
  "textures": {
   "looked_up": 76,
-  "drawn": 79,
+  "drawn": 102,
   "by_tier": {
    "addon": 64,
    "default": 12
   },
   "free_by_tier": {
-   "addon": 61,
-   "default": 18
+   "addon": 73,
+   "default": 22
   },
   "nearest_photo": [
+   "models/firewavezzmodels/chair/cxbarrela",
+   "models/firewavezzmodels/jellyfish2/qualle",
+   "models/firewavezzmodels/jellyfish2/quallenhaut",
+   "models/firewavezzmodels/pattiescrate48_2/box",
+   "models/firewavezzmodels/pattiescrate48_2/box_patties",
+   "models/ill_hanger/props/dmpst1a",
+   "models/ill_hanger/props/dmpstr2b",
+   "models/player/zh/zombie_classic_sheet",
+   "models/props/nature/rd_jngl_lodsheet",
+   "models/props/nature/rd_palmleaves01",
+   "models/props/nature/rd_palmtrunk01a",
+   "models/shiroko/frondout4",
+   "models/shiroko/ot_stump02",
+   "models/spongebob/bun",
+   "models/spongebob/bun2",
+   "models/spongebob/cheese",
+   "models/spongebob/green",
+   "models/spongebob/lettuce",
+   "models/spongebob/meat_side",
+   "models/spongebob/red",
+   "models/spongebob/sign_post",
+   "models/spongebob/yellow",
    "nature/blendrocksand008d",
-   "spongebob/grass_sand_blend"
+   "spongebob/grass_sand_blend",
+   "spongebob/grass_sand_blend_wvt_patch"
   ]
  },
  "models": {
-  "looked_up": 94,
+  "looked_up": 98,
   "by_tier": {
-   "category": 2,
-   "default": 92
+   "category": 4,
+   "default": 92,
+   "detail": 1,
+   "dropped": 1
   }
  },
  "sounds": {
@@ -69,6 +94,23 @@
   "total": 19,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1,
+   "parent_dangling": 3,
+   "player_input": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "parent_dangling": "source",
+   "player_input": "unsupported"
+  },
+  "classes": {
+   "approximated": 1,
+   "ignored": 7,
+   "implemented": 40
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -106,21 +148,11 @@
   "surfaces_opaque": 0,
   "gameplay_lost": 2
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 1,
-   "parent_dangling": 3,
-   "player_input": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "parent_dangling": "source",
-   "player_input": "unsupported"
-  },
-  "classes": {
-   "approximated": 4,
-   "ignored": 7,
-   "implemented": 37
-  }
+ "prop_fit": {
+  "rescaled": 416,
+  "unmeasured": 13,
+  "boxed": 35,
+  "fits": 549,
+  "fitted_in": 18
  }
 }

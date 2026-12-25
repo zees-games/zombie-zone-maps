@@ -10,15 +10,17 @@
    "addon": 18
   },
   "free_by_tier": {
-   "addon": 18
+   "addon": 17,
+   "default": 1
   },
   "nearest_photo": []
  },
  "models": {
-  "looked_up": 65,
+  "looked_up": 68,
   "by_tier": {
-   "category": 2,
-   "default": 63
+   "category": 3,
+   "default": 63,
+   "detail": 2
   }
  },
  "sounds": {
@@ -65,6 +67,27 @@
   "total": 37,
   "unresolved": 4
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 2,
+   "filter_dangling": 1,
+   "target_dangling": 4,
+   "volume_follows": 2,
+   "volume_parented": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "filter_dangling": "source",
+   "target_dangling": "source",
+   "volume_follows": "handled",
+   "volume_parented": "unsupported"
+  },
+  "classes": {
+   "approximated": 1,
+   "ignored": 1,
+   "implemented": 30
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -87,16 +110,11 @@
    "trigger_multiple.OnStartTouch->municionInf2",
    "trigger_multiple.OnStartTouch->rock10"
   ],
-  "inputs_unimplemented": [
-   "point_servercommand.Command"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:func_buyzone (ignored)",
    "class_unsupported:weapon_deagle (approximated)",
-   "input_unimplemented:point_servercommand.Command",
-   "volume_parented:trigger_hurt#79 -> Button 4",
-   "volume_parented:trigger_hurt#80 -> Button 4",
    "volume_parented:trigger_multiple#272 -> deagleInfinita"
   ]
  },
@@ -108,29 +126,15 @@
   "classes_unmapped": 0,
   "keys_unmapped": 8,
   "links_unresolved": 4,
-  "inputs_unimplemented": 1,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 6
+  "gameplay_lost": 3
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 2,
-   "filter_dangling": 1,
-   "input_unimplemented": 1,
-   "target_dangling": 4,
-   "volume_parented": 3
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "filter_dangling": "source",
-   "input_unimplemented": "unsupported",
-   "target_dangling": "source",
-   "volume_parented": "unsupported"
-  },
-  "classes": {
-   "approximated": 2,
-   "ignored": 1,
-   "implemented": 29
-  }
+ "prop_fit": {
+  "rescaled": 337,
+  "fits": 348,
+  "fitted_in": 19,
+  "unmeasured": 19,
+  "boxed": 18
  }
 }

@@ -4,68 +4,73 @@
  "map": "gm_vyten",
  "sha256": "8df8a52760f49b48458acf5268bf5d4aa73f77fd80b9a9e98d080944ce4f4974",
  "textures": {
-  "looked_up": 134,
-  "drawn": 133,
+  "looked_up": 135,
+  "drawn": 155,
   "by_tier": {
-   "addon": 81,
-   "default": 53
+   "addon": 93,
+   "default": 42
   },
   "free_by_tier": {
-   "addon": 125,
-   "default": 8
+   "addon": 136,
+   "default": 18
   },
   "nearest_photo": [
    "brick/brickwall031d",
-   "brick/brickwall053d",
-   "concrete/concretewall013f",
-   "concrete/concretewall065b",
-   "dev/dev_measuregeneric17",
-   "dev/dev_measuregeneric35",
-   "dev/dev_measuregeneric46",
-   "dev/dev_measuregeneric47",
-   "gm_vyten/fog_gradient",
    "gm_vyten/vyten_snow003a",
    "gm_vyten/vyten_snow003a_skybox",
    "gm_vyten/vyten_stair001a",
    "gm_vyten/vyten_stair002a",
    "gm_vyten/vyten_stair002a_wvt_patch",
    "metal/metalfloor006a",
-   "metal/metalwall001c",
-   "metal/metalwall002a",
-   "metal/metalwall006b",
    "metal/metalwall018c",
-   "metal/metalwall021f",
    "metal/metalwall065f",
    "metal/metalwall068a",
+   "models/foliage/pine_branch",
+   "models/foliage/pine_leaf",
+   "models/foliage/pine_leaf_3dsky",
+   "models/foliage/pine_leaf_fresh",
+   "models/foliage/pine_leaf_twiggy",
+   "models/foliage/pine_trunk_01",
+   "models/foliage/pine_trunk_01_3dsky",
+   "models/props/cs_militia/boxes_frontroom",
+   "models/props/cs_militia/bunkbed",
+   "models/props/cs_militia/footlocker01_closed",
+   "models/props/cs_militia/footlocker01_open",
+   "models/props/cs_militia/showers",
+   "models/props_custom_zacko/details/icicle/icicle_map",
+   "models/props_custom_zacko/electronics/heater/heater_map",
+   "models/props_custom_zacko/electronics/heater/heater_mapoff",
+   "models/props_custom_zacko/electronics/heater/translucent_map",
+   "models/props_custom_zacko/electronics/radio_map",
+   "models/props_custom_zacko/flag_map",
+   "models/props_custom_zacko/structures/metalroof/frame_map",
+   "models/props_custom_zacko/structures/pipeline01/pipeline01_map",
+   "models/props_foliage/hedge_128",
+   "models/props_radiostation/radio_antenna01",
+   "models/props_radiostation/radio_antenna01_alpha",
    "nature/snowfloor002a",
    "plaster/plasterwall007d",
+   "plaster/plasterwall021a",
    "plaster/plasterwall041a",
    "plaster/plasterwall047b",
-   "props/metalcrate001e",
-   "props/metalcrate001f",
    "props/metalcrate001g",
-   "props/metalcrate001h",
    "props/metalcrate001i",
    "props/metalcrate001j",
-   "props/metalcrate001k",
    "props/metalcrate001l",
+   "props/metalcrate001n",
    "props/metalcrate001o",
+   "props/metalcrate001p",
    "props/metallockers005a",
-   "props/woodcrate003b",
-   "stone/stonewall013a",
    "tile/tilefloor003a",
-   "tile/tilefloor009b",
-   "tile/tilestair002a",
-   "tools/toolsblack",
-   "wood/woodfloor002",
-   "wood/woodwall016b"
+   "wood/woodfloor002"
   ]
  },
  "models": {
-  "looked_up": 113,
+  "looked_up": 117,
   "by_tier": {
    "category": 8,
-   "default": 104,
+   "default": 107,
+   "detail": 1,
    "parts": 1
   }
  },
@@ -95,6 +100,24 @@
   "total": 403,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "input_unimplemented": 1,
+   "player_input": 1,
+   "teleport_target_dynamic": 2
+  },
+  "severity": {
+   "input_unimplemented": "unsupported",
+   "player_input": "unsupported",
+   "teleport_target_dynamic": "handled"
+  },
+  "classes": {
+   "approximated": 1,
+   "ignored": 5,
+   "implemented": 37,
+   "unknown": 1
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -108,13 +131,11 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [
-   "env_tonemap_controller.SetTonemapRate",
-   "lua_run.RunCode"
+   "env_tonemap_controller.SetTonemapRate"
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
    "input_unimplemented:env_tonemap_controller.SetTonemapRate",
-   "input_unimplemented:lua_run.RunCode",
    "player_input:setfogcontroller x7"
   ]
  },
@@ -126,26 +147,15 @@
   "classes_unmapped": 1,
   "keys_unmapped": 1,
   "links_unresolved": 0,
-  "inputs_unimplemented": 2,
+  "inputs_unimplemented": 1,
   "surfaces_opaque": 0,
-  "gameplay_lost": 3
+  "gameplay_lost": 2
  },
- "gameplay": {
-  "findings": {
-   "input_unimplemented": 2,
-   "player_input": 1,
-   "teleport_target_dynamic": 2
-  },
-  "severity": {
-   "input_unimplemented": "unsupported",
-   "player_input": "unsupported",
-   "teleport_target_dynamic": "handled"
-  },
-  "classes": {
-   "approximated": 3,
-   "ignored": 5,
-   "implemented": 35,
-   "unknown": 1
-  }
+ "prop_fit": {
+  "rescaled": 1528,
+  "fits": 2392,
+  "unmeasured": 46,
+  "boxed": 129,
+  "fitted_in": 102
  }
 }

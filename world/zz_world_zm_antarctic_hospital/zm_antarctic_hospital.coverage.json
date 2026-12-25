@@ -11,8 +11,8 @@
    "default": 7
   },
   "free_by_tier": {
-   "addon": 41,
-   "default": 7
+   "addon": 38,
+   "default": 10
   },
   "nearest_photo": []
  },
@@ -42,6 +42,21 @@
  "links": {
   "total": 7,
   "unresolved": 0
+ },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 3,
+   "input_unimplemented": 5
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported"
+  },
+  "classes": {
+   "approximated": 5,
+   "ignored": 5,
+   "implemented": 29
+  }
  },
  "lists": {
   "textures_unmapped": [],
@@ -82,19 +97,12 @@
   "surfaces_opaque": 0,
   "gameplay_lost": 8
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 3,
-   "input_unimplemented": 5
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported"
-  },
-  "classes": {
-   "approximated": 7,
-   "ignored": 5,
-   "implemented": 27
-  }
+ "prop_fit": {
+  "rescaled": 225,
+  "fits": 262,
+  "unmeasured": 13,
+  "boxed": 23,
+  "rescaled_upright": 4,
+  "fitted_in": 5
  }
 }

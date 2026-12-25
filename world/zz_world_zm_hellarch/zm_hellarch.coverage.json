@@ -5,14 +5,14 @@
  "sha256": "c7b76e402189fd459b68a7977726465979ac8770e0c27714cb5996e0453f3734",
  "textures": {
   "looked_up": 91,
-  "drawn": 90,
+  "drawn": 92,
   "by_tier": {
-   "addon": 82,
-   "default": 9
+   "addon": 83,
+   "default": 8
   },
   "free_by_tier": {
-   "addon": 82,
-   "default": 8
+   "addon": 81,
+   "default": 9
   },
   "nearest_photo": [
    "nature/blendmilground004_2",
@@ -20,10 +20,11 @@
   ]
  },
  "models": {
-  "looked_up": 69,
+  "looked_up": 71,
   "by_tier": {
-   "category": 1,
-   "default": 68
+   "category": 2,
+   "default": 68,
+   "detail": 1
   }
  },
  "sounds": {
@@ -45,6 +46,18 @@
   "total": 2,
   "unresolved": 1
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "ignored": 2,
+   "implemented": 28
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -56,7 +69,9 @@
    "weapon_awp.OnPlayerPickup->equip_awp"
   ],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [],
+  "surfaces_opaque": [
+   "forrest_fog"
+  ],
   "gameplay_lost": [
    "class_unsupported:func_buyzone (ignored)"
   ]
@@ -70,19 +85,15 @@
   "keys_unmapped": 0,
   "links_unresolved": 1,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 0,
+  "surfaces_opaque": 1,
   "gameplay_lost": 1
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported"
-  },
-  "classes": {
-   "ignored": 2,
-   "implemented": 28
-  }
+ "prop_fit": {
+  "rescaled": 116,
+  "boxed": 6,
+  "fits": 138,
+  "unmeasured": 14,
+  "fitted_in": 7,
+  "rescaled_upright": 4
  }
 }

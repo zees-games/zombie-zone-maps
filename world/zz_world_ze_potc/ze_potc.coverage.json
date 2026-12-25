@@ -5,29 +5,50 @@
  "sha256": "567d9b5fc1e251ab0aa0aae0d4f62256d71a147b8d583419ccc900c7cfb18e5e",
  "textures": {
   "looked_up": 80,
-  "drawn": 83,
+  "drawn": 105,
   "by_tier": {
    "addon": 62,
    "default": 18
   },
   "free_by_tier": {
-   "addon": 67,
-   "default": 16
+   "addon": 87,
+   "default": 15
   },
   "nearest_photo": [
+   "de_tides/tides_grass_a",
+   "models/de_dust/objects/palm_tree_branches",
+   "models/de_dust/objects/palm_tree_trunk",
+   "models/parrot/parrotskin",
+   "models/props/piratehat",
+   "models/senne/palms/palm_top",
+   "models/senne/palms/palmtrunk",
+   "models/shiroko/frondout4",
+   "models/shiroko/ot_branches1",
+   "models/shiroko/ot_cliff05a",
+   "models/shiroko/ot_cliff05b",
+   "models/shiroko/ot_eucbark01",
+   "models/shiroko/ot_eucbark01a",
+   "models/shiroko/ot_eucbark03",
+   "models/shiroko/ot_eucbark03a",
+   "models/shiroko/ot_fern01",
+   "models/shiroko/ot_frond05",
+   "models/shiroko/ot_frond06",
+   "models/shiroko/ot_stump02",
+   "models/weapons/skirmpistoluvw",
    "nature/blenddirtgrass008a",
    "nature/blendgrassgravel001a",
    "nature/blendgrassgravel003a",
    "nature/blendrockgrass004a",
    "nature/blendrocksand004a",
-   "nature/blendsandgrass008a",
-   "nature/milground002"
+   "nature/blendsandgrass008a"
   ]
  },
  "models": {
-  "looked_up": 55,
+  "looked_up": 61,
   "by_tier": {
-   "default": 55
+   "default": 55,
+   "detail": 5,
+   "dropped": 1
   }
  },
  "sounds": {
@@ -60,6 +81,25 @@
   "total": 162,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 3,
+   "filter_dangling": 1,
+   "input_unimplemented": 3,
+   "volume_parented": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "filter_dangling": "source",
+   "input_unimplemented": "unsupported",
+   "volume_parented": "unsupported"
+  },
+  "classes": {
+   "approximated": 3,
+   "ignored": 3,
+   "implemented": 50
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -78,19 +118,15 @@
   "inputs_unimplemented": [
    "env_splash.Splash",
    "player_speedmod.ModifySpeed",
-   "point_servercommand.Command",
    "prop_dynamic.Break"
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:env_fire (approximated)",
    "class_unsupported:func_buyzone (ignored)",
    "class_unsupported:path_track (approximated)",
    "class_unsupported:player_speedmod (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "input_unimplemented:env_splash.Splash",
    "input_unimplemented:player_speedmod.ModifySpeed",
-   "input_unimplemented:point_servercommand.Command",
    "input_unimplemented:prop_dynamic.Break",
    "volume_parented:trigger_push#96 -> jackpistol"
   ]
@@ -103,27 +139,16 @@
   "classes_unmapped": 0,
   "keys_unmapped": 3,
   "links_unresolved": 0,
-  "inputs_unimplemented": 4,
+  "inputs_unimplemented": 3,
   "surfaces_opaque": 0,
-  "gameplay_lost": 10
+  "gameplay_lost": 7
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 5,
-   "filter_dangling": 1,
-   "input_unimplemented": 4,
-   "volume_parented": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "filter_dangling": "source",
-   "input_unimplemented": "unsupported",
-   "volume_parented": "unsupported"
-  },
-  "classes": {
-   "approximated": 8,
-   "ignored": 4,
-   "implemented": 44
-  }
+ "prop_fit": {
+  "unmeasured": 72,
+  "rescaled": 162,
+  "fits": 754,
+  "boxed": 4,
+  "fitted_in": 12,
+  "rescaled_upright": 23
  }
 }

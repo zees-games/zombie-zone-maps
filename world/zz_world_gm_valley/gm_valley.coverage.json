@@ -7,68 +7,49 @@
   "looked_up": 217,
   "drawn": 220,
   "by_tier": {
-   "addon": 143,
-   "default": 74
+   "addon": 170,
+   "default": 47
   },
   "free_by_tier": {
-   "addon": 199,
-   "default": 21
+   "addon": 189,
+   "default": 27,
+   "nearest": 1
   },
   "nearest_photo": [
    "blends/dirtcliff_wvt_patch",
-   "brick/brickwall031a",
-   "brick/brickwall031d",
-   "brick/brickwall034a",
-   "brick/brickwall048d",
-   "brick/brickwall053a",
-   "brick/brickwall053d",
-   "concrete/concretefloor028a",
-   "concrete/concretefloor028a_c17",
-   "concrete/concretefloor034a",
-   "concrete/concretefloor039a_cheap",
-   "concrete/concretestair003a",
+   "concrete/concretefloor018a",
+   "concrete/concretewall009a",
    "concrete/concretewall013d",
-   "concrete/concretewall032d",
+   "concrete/concretewall028a",
    "concrete/concretewall053a",
-   "concrete/concretewall064b",
-   "concrete/concretewall065b",
-   "concrete/concretewall073b",
-   "dev/reflectivity_30b",
-   "dev/reflectivity_60b",
-   "metal/citadel_metalwall063a_cheap",
-   "metal/metalwall029a",
+   "metal/metalwall018f",
    "nature/blenddirtgrass008b",
+   "nature/blendgrassgrass001a",
    "nature/blendgrassgravel002a",
    "nature/blendrocksand004a",
    "nature/blendsandgrass008a",
    "nature/blendsandrock004a",
-   "nature/blendsandrock004a_wvt_patch",
    "nature/custom/blendcliffsnow01",
-   "nature/dirtfloor001a",
    "nature/dirtfloor008a",
    "nature/gravelfloor001a",
    "nature/gravelfloor002a_lowfriction",
    "nature/gravelfloor005a",
    "plaster/plasterwall044b",
    "plaster/wallpaper005a",
-   "props/hazardstrip001a",
    "props/sign_obersvation",
    "props/signstreet001a",
-   "props/signstreet004a",
-   "stone/stonewall004a",
-   "stone/stonewall005a",
-   "stone/stonewall006a",
-   "stone/stonewall006b",
+   "props/signwarning001b",
+   "props/signwarning001c",
    "stone/stonewall006c",
-   "tile/tileroof004a_c17",
-   "wood/woodbeam002a"
+   "tile/tileroof004a_c17"
   ]
  },
  "models": {
-  "looked_up": 110,
+  "looked_up": 119,
   "by_tier": {
-   "category": 21,
+   "category": 24,
    "default": 88,
+   "detail": 6,
    "game": 1
   }
  },
@@ -91,6 +72,15 @@
   "total": 0,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {},
+  "severity": {},
+  "classes": {
+   "approximated": 1,
+   "ignored": 1,
+   "implemented": 16
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -100,9 +90,7 @@
   "keys_unmapped": [],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "props/sign_obersvation"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": []
  },
  "counts": {
@@ -114,16 +102,15 @@
   "keys_unmapped": 0,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 0
  },
- "gameplay": {
-  "findings": {},
-  "severity": {},
-  "classes": {
-   "approximated": 1,
-   "ignored": 1,
-   "implemented": 16
-  }
+ "prop_fit": {
+  "unmeasured": 38,
+  "rescaled": 690,
+  "fitted_in": 68,
+  "boxed": 38,
+  "fits": 722,
+  "rescaled_upright": 104
  }
 }
