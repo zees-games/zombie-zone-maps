@@ -17,11 +17,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_curly_teddy_checkered",
-   "author": "colormass, Rico Cilliers",
+   "name": "pbr_Ground022",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/curly_teddy_checkered",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Ground022",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 76
   },
@@ -43,7 +43,7 @@
    "url": "https://ambientcg.com/view?id=CorrugatedSteel008C",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 22
+   "uses": 18
   },
   {
    "kind": "texture",
@@ -63,17 +63,7 @@
    "url": "https://ambientcg.com/view?id=Concrete011",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 10
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Tiles019",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles019",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 10
+   "uses": 20
   },
   {
    "kind": "texture",
@@ -137,10 +127,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PaintedPlaster006",
+   "name": "pbr_Plaster007",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
+   "url": "https://ambientcg.com/view?id=Plaster007",
    "source": "ambientCG",
    "attribution": false,
    "uses": 6
@@ -153,7 +143,7 @@
    "url": "https://ambientcg.com/view?id=MetalPlates003",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 5
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -167,10 +157,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo013",
+   "name": "pbr_Concrete009",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo013",
+   "url": "https://ambientcg.com/view?id=Concrete009",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -237,31 +227,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Asphalt003",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_caution_yellow",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Asphalt003",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_DiamondPlate006B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=DiamondPlate006B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_PaintedMetal009",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PaintedMetal009",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/hazard_textures.py",
+   "source": "GameSpice",
    "attribution": false,
    "uses": 1
   },
@@ -387,6 +357,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/own_set_45x55x40_8a8c8a_tracksign10233816",
+   "author": "Gamespice (generated for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Gamespice generated model",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_ArmChair_01",
    "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
@@ -477,16 +457,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_wooden_display_shelves_01",
-   "author": "James Ray Cock",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wooden_display_shelves_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_wooden_military_crate",
    "author": "Prabhjinder Singh",
    "licence": "CC0-1.0",
@@ -524,16 +494,6 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 61
-  },
-  {
-   "kind": "model",
-   "name": "vehicles/sedan",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/car-kit",
-   "source": "Kenney Car Kit",
-   "attribution": false,
-   "uses": 2
   }
  ]
 }

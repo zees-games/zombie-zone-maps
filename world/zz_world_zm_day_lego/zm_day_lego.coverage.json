@@ -11,8 +11,8 @@
    "default": 9
   },
   "free_by_tier": {
-   "addon": 34,
-   "default": 11
+   "addon": 32,
+   "default": 13
   },
   "nearest_photo": []
  },
@@ -44,6 +44,21 @@
   "total": 27,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 3,
+   "input_unimplemented": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported"
+  },
+  "classes": {
+   "approximated": 1,
+   "ignored": 2,
+   "implemented": 40
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -55,7 +70,6 @@
   "keys_unmapped": [],
   "links_unresolved": [],
   "inputs_unimplemented": [
-   "point_servercommand.Command",
    "prop_ragdoll.EnableMotion"
   ],
   "surfaces_opaque": [],
@@ -63,7 +77,6 @@
    "class_unsupported:func_buyzone (ignored)",
    "class_unsupported:path_track (ignored)",
    "class_unsupported:prop_ragdoll (approximated)",
-   "input_unimplemented:point_servercommand.Command",
    "input_unimplemented:prop_ragdoll.EnableMotion"
   ]
  },
@@ -75,23 +88,15 @@
   "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 0,
-  "inputs_unimplemented": 2,
+  "inputs_unimplemented": 1,
   "surfaces_opaque": 0,
-  "gameplay_lost": 5
+  "gameplay_lost": 4
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 3,
-   "input_unimplemented": 2
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported"
-  },
-  "classes": {
-   "approximated": 3,
-   "ignored": 3,
-   "implemented": 37
-  }
+ "prop_fit": {
+  "rescaled": 139,
+  "fitted_in": 7,
+  "fits": 256,
+  "boxed": 5,
+  "unmeasured": 1
  }
 }
