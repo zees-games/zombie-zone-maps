@@ -5,16 +5,28 @@
  "sha256": "f3537730df38f4ec9ab4285b9da12078f81dfbddf2e8cc01018220411c599cdd",
  "textures": {
   "looked_up": 284,
-  "drawn": 286,
+  "drawn": 299,
   "by_tier": {
-   "addon": 269,
-   "default": 15
+   "addon": 268,
+   "default": 16
   },
   "free_by_tier": {
-   "addon": 269,
-   "default": 17
+   "addon": 273,
+   "default": 25
   },
   "nearest_photo": [
+   "industrialbell01",
+   "industrialbellbottomon01",
+   "models/props_combine/cit_corebright",
+   "models/props_combine/citadelcard",
+   "models/props_combine/combine_innerwall001",
+   "models/props_combine/combine_innerwall001_skin2",
+   "models/props_mining/oiltank01",
+   "models/props_silo/de_train_handrails_01",
+   "models/props_silo/electricalbox02",
+   "models/props_silo/industriallight01",
+   "models/props_silo/industriallight01_off",
+   "models/props_silo/prodwlla",
    "nature/blendconcretedirt001a",
    "nature/blenddirtgrass008b",
    "nature/blendrocksand008c",
@@ -22,11 +34,13 @@
   ]
  },
  "models": {
-  "looked_up": 247,
+  "looked_up": 267,
   "by_tier": {
-   "category": 9,
-   "default": 225,
-   "skybox": 13
+   "category": 11,
+   "default": 231,
+   "detail": 19,
+   "dropped": 2,
+   "skybox": 4
   }
  },
  "sounds": {
@@ -55,6 +69,23 @@
   "total": 149,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 5,
+   "input_unimplemented": 4,
+   "volume_follows": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "volume_follows": "handled"
+  },
+  "classes": {
+   "approximated": 9,
+   "ignored": 4,
+   "implemented": 59
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -72,7 +103,6 @@
    "env_headcrabcanister.FireCanister",
    "env_physexplosion.Explode",
    "env_shooter.Shoot",
-   "func_button.Press",
    "phys_thruster.Activate"
   ],
   "surfaces_opaque": [],
@@ -85,9 +115,7 @@
    "input_unimplemented:env_headcrabcanister.FireCanister",
    "input_unimplemented:env_physexplosion.Explode",
    "input_unimplemented:env_shooter.Shoot",
-   "input_unimplemented:func_button.Press",
-   "input_unimplemented:phys_thruster.Activate",
-   "volume_parented:trigger_hurt#421 -> train"
+   "input_unimplemented:phys_thruster.Activate"
   ]
  },
  "counts": {
@@ -98,25 +126,16 @@
   "classes_unmapped": 0,
   "keys_unmapped": 1,
   "links_unresolved": 0,
-  "inputs_unimplemented": 5,
+  "inputs_unimplemented": 4,
   "surfaces_opaque": 0,
-  "gameplay_lost": 11
+  "gameplay_lost": 9
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 5,
-   "input_unimplemented": 5,
-   "volume_parented": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
-   "volume_parented": "unsupported"
-  },
-  "classes": {
-   "approximated": 16,
-   "ignored": 6,
-   "implemented": 50
-  }
+ "prop_fit": {
+  "rescaled": 633,
+  "fitted_in": 34,
+  "unmeasured": 169,
+  "fits": 591,
+  "boxed": 98,
+  "rescaled_upright": 2
  }
 }

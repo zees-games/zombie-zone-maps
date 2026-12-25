@@ -5,22 +5,38 @@
  "sha256": "e609895b1272c2f4acc0f5fe2a17bafbf43f5720c67132f62fe3ae5493387ff7",
  "textures": {
   "looked_up": 231,
-  "drawn": 231,
+  "drawn": 245,
   "by_tier": {
-   "addon": 227,
-   "default": 4
-  },
-  "free_by_tier": {
    "addon": 226,
    "default": 5
   },
-  "nearest_photo": []
+  "free_by_tier": {
+   "addon": 208,
+   "default": 18
+  },
+  "nearest_photo": [
+   "jaanus/iphonelo",
+   "models/johny-srka/defender",
+   "models/johny-srka/galaxians",
+   "models/johny-srka/invaders",
+   "models/johny-srka/pacman",
+   "models/ps3/ps3uv",
+   "models/spongebob/bun",
+   "models/spongebob/bun2",
+   "models/spongebob/cheese",
+   "models/spongebob/lettuce",
+   "models/spongebob/meat_side",
+   "models/xboxblack/xbox",
+   "models/xboxwhite/xbox",
+   "models/zs_youareavirus/bone/bone"
+  ]
  },
  "models": {
-  "looked_up": 157,
+  "looked_up": 158,
   "by_tier": {
    "category": 1,
-   "default": 156
+   "default": 156,
+   "detail": 1
   }
  },
  "sounds": {
@@ -53,6 +69,18 @@
   "total": 8,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "filter_dangling": 1
+  },
+  "severity": {
+   "filter_dangling": "source"
+  },
+  "classes": {
+   "ignored": 2,
+   "implemented": 37
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -67,9 +95,7 @@
   ],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "zs_plaza/forlease"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": []
  },
  "counts": {
@@ -81,20 +107,14 @@
   "keys_unmapped": 4,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 0
  },
- "gameplay": {
-  "findings": {
-   "filter_dangling": 1
-  },
-  "severity": {
-   "filter_dangling": "source"
-  },
-  "classes": {
-   "approximated": 1,
-   "ignored": 2,
-   "implemented": 36
-  }
+ "prop_fit": {
+  "rescaled": 1234,
+  "fits": 1202,
+  "boxed": 42,
+  "fitted_in": 10,
+  "unmeasured": 55
  }
 }

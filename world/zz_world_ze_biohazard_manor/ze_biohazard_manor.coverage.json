@@ -5,29 +5,144 @@
  "sha256": "3eb4fc1d36a72c37b9366710273119b3b49f419821a4023078b6e67b2f723944",
  "textures": {
   "looked_up": 399,
-  "drawn": 398,
+  "drawn": 535,
   "by_tier": {
-   "addon": 362,
-   "default": 37
+   "addon": 364,
+   "default": 35
   },
   "free_by_tier": {
-   "addon": 360,
-   "default": 38
+   "addon": 485,
+   "default": 48
   },
   "nearest_photo": [
-   "bigrug7",
+   "apple_display_broken",
+   "apple_display_filth",
+   "apple_display_off",
+   "de_tides/tides_dirt",
+   "leather_chair_orange",
+   "leather_chair_teracotta",
+   "macbook_broken",
+   "madebycn/l12_statue",
+   "mandrac/energy_cell/medium_cell",
+   "mandrac/hw_tank/hw_tank_large",
+   "mandrac/hw_tank/hw_tank_small",
+   "mandrac/hydrogen_tank/hydro_tank_large",
+   "mandrac/ore_container/ore_large",
+   "mandrac/ore_container/ore_medium",
+   "mandrac/resource_cache/cargo_cache",
+   "mandrac/resource_cache/hangar_container",
+   "mandrac/resource_cache/small_cache",
+   "models/bf2/helicopters/mh-53j pave low iiie/mh-53j pave low iiie",
+   "models/bf2/helicopters/mh-53j pave low iiie/mh-53j pave low iiie_cockpit",
+   "models/bf2/helicopters/mh-53j pave low iiie/mh-53j pave low iiie_interior",
+   "models/blueherb/herb#00_14",
+   "models/bookcase/bookshelf#00_14",
+   "models/bookcase/bookshelf#02_14",
+   "models/canister/canister#00_14",
+   "models/chest/chest#00_14",
+   "models/crank/crank#00_14",
+   "models/dt/fackel2_textur",
+   "models/firstaid/spray#00_14",
+   "models/goldshield/goldshield#00_14",
+   "models/gothic2/itmeleeblades",
+   "models/gothic2/itmeleerest",
+   "models/gothic2/pal-helm",
+   "models/gothic2/paladin",
+   "models/greenherb/herbly#00_14",
+   "models/haxxer/me2_props/bedmedical01_diff",
+   "models/haxxer/me2_props/cermedicalarm01_diff",
+   "models/haxxer/me2_props/chairillusiveman01_diff",
+   "models/haxxer/me2_props/datapad01_backscreen",
+   "models/haxxer/me2_props/datapad01_diff",
+   "models/haxxer/me2_props/datapad01_screen",
+   "models/haxxer/me2_props/kitchen09_clean_diff",
+   "models/haxxer/me2_props/medcrate01_diff",
+   "models/haxxer/me2_props/microscope01_diff",
+   "models/haxxer/me2_props/paperpile_set_diff",
+   "models/haxxer/me2_props/showerhead01_diff",
+   "models/haxxer/me2_props/sink01_diff",
+   "models/haxxer/me2_props/tablelarge01_clean_diff",
+   "models/haxxer/me2_props/techtool01_diff",
+   "models/haxxer/normandy/chairutility01_diff",
+   "models/haxxer/normandy/kitchen05_clean_diff",
+   "models/haxxer/normandy/mainframe01_diff",
+   "models/herbicide/herbicide#00_14",
+   "models/ill_hanger/props/copier",
+   "models/ill_hanger/props/crtbev",
+   "models/ill_hanger/props/meddevi",
+   "models/inkribbon/inkribbon#00_14",
+   "models/killerarmour/killerarmour#00_14",
+   "models/killerarmour/killerarmour#02_14",
+   "models/killerarmour/killerarmour#04_14",
+   "models/knight/knight1#00_14",
+   "models/knight/knight1#02_14",
+   "models/knight/knight1#04_14",
+   "models/knight/knight2#00_14",
+   "models/knight/knight2#02_14",
+   "models/knight/knight2#04_14",
+   "models/knight/knight3#00_14",
+   "models/knight/knight3#02_14",
+   "models/knight/knight3#04_14",
+   "models/knight/knight4#00_14",
+   "models/knight/knight4#02_14",
+   "models/knight/knight4#04_14",
+   "models/madebycn/urn",
+   "models/madebycn/urnbase",
+   "models/madebycn/wolfking_throne",
+   "models/modisc/modisc#00_14",
+   "models/pcmod/eeepc/eeepc",
+   "models/razor/chemicals",
+   "models/razor/gepevo01",
+   "models/razor/gepevo02",
+   "models/razor/gepevo_lictva01",
+   "models/razor/gepevo_lictva02",
+   "models/razor/gepevo_lictva03",
+   "models/razor/gepevo_lictva04",
+   "models/razor/kyctuk01",
+   "models/razor/kyctuk_lictva01",
+   "models/razor/kyctuk_lictva02",
+   "models/razor/kyctuk_lictva03",
+   "models/shieldarmour/shieldarmour#00_14",
+   "models/shieldarmour/shieldarmour#02_14",
+   "models/shieldarmour/shieldarmour#04_14",
+   "models/statue/statue#00_14",
+   "models/suncrest/suncrest#00_14",
+   "models/testmodels/apple_display_vanilla",
+   "models/testmodels/drinking_fountain",
+   "models/testmodels/keyboard",
+   "models/testmodels/leather_chair_blue",
+   "models/testmodels/macbook_vanilla",
+   "models/testmodels/plasmascreen_skin",
+   "models/testmodels/sofa_skin_black",
+   "models/testmodels/work_cubiclebeige",
+   "models/testmodels/work_cubiclegrey",
+   "models/tyrant/em0b00",
+   "models/tyrant/em0b01",
+   "models/tyrant/em0b02",
+   "models/tyrant/em0b03",
+   "models/tyrant/em0b04",
+   "models/tyrant/em0b05",
+   "models/viruscaps_auv",
+   "models/virushelid_auv",
+   "models/virushelix_auv",
+   "models/windcrest/windcrest#00_14",
+   "models/wolf/obj_city_gallow_01",
+   "models/wolf/wol_body_v0",
    "nature/blendmilground008_2",
    "nature/blendmilground008_2_plants",
    "nature/blendmilground008_4",
    "nature/blendmilground008_8b",
-   "wall7flor"
+   "nature/milground008",
+   "radiator01c",
+   "tiger#00_14"
   ]
  },
  "models": {
-  "looked_up": 340,
+  "looked_up": 383,
   "by_tier": {
-   "category": 8,
-   "default": 332
+   "category": 11,
+   "default": 336,
+   "detail": 36
   }
  },
  "sounds": {
@@ -51,6 +166,27 @@
   "total": 347,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 3,
+   "input_unimplemented": 2,
+   "player_input": 1,
+   "volume_key_unread": 1,
+   "volume_parented": 2
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "player_input": "unsupported",
+   "volume_key_unread": "unsupported",
+   "volume_parented": "unsupported"
+  },
+  "classes": {
+   "approximated": 3,
+   "ignored": 2,
+   "implemented": 49
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -61,25 +197,15 @@
   "links_unresolved": [],
   "inputs_unimplemented": [
    "func_water_analog.Open",
-   "path_track.EnablePath",
-   "point_servercommand.Command",
-   "point_spotlight.LightOn"
+   "path_track.EnablePath"
   ],
-  "surfaces_opaque": [
-   "aeris/aerisss",
-   "de_chateau/curtain01a",
-   "de_chateau/curtain01b",
-   "metal/mildoor001",
-   "wood/wooddoor048b"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:func_buyzone (ignored)",
    "class_unsupported:info_teleport_destination (approximated)",
    "class_unsupported:path_track (approximated)",
    "input_unimplemented:func_water_analog.Open",
    "input_unimplemented:path_track.EnablePath",
-   "input_unimplemented:point_servercommand.Command",
-   "input_unimplemented:point_spotlight.LightOn",
    "player_input:ignitelifetime x1",
    "volume_key_unread:func_water_analog.movedistance=249",
    "volume_parented:trigger_hurt#1395 -> firegun",
@@ -94,29 +220,16 @@
   "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 0,
-  "inputs_unimplemented": 4,
-  "surfaces_opaque": 5,
-  "gameplay_lost": 11
+  "inputs_unimplemented": 2,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 9
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 3,
-   "input_unimplemented": 4,
-   "player_input": 1,
-   "volume_key_unread": 1,
-   "volume_parented": 2
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
-   "player_input": "unsupported",
-   "volume_key_unread": "unsupported",
-   "volume_parented": "unsupported"
-  },
-  "classes": {
-   "approximated": 12,
-   "ignored": 2,
-   "implemented": 40
-  }
+ "prop_fit": {
+  "rescaled": 1237,
+  "boxed": 92,
+  "fits": 1481,
+  "unmeasured": 109,
+  "fitted_in": 153,
+  "rescaled_upright": 43
  }
 }

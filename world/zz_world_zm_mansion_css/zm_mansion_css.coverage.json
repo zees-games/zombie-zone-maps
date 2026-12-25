@@ -5,21 +5,21 @@
  "sha256": "645b59018005b760ff88cbfff7c2cf6a25cbf35c8b6dc51cf06eaa264738a271",
  "textures": {
   "looked_up": 60,
-  "drawn": 58,
+  "drawn": 59,
   "by_tier": {
-   "addon": 52,
-   "default": 8
+   "addon": 53,
+   "default": 7
   },
   "free_by_tier": {
-   "addon": 52,
-   "default": 6
+   "addon": 47,
+   "default": 11
   },
   "nearest_photo": []
  },
  "models": {
-  "looked_up": 22,
+  "looked_up": 23,
   "by_tier": {
-   "default": 22
+   "default": 23
   }
  },
  "sounds": {
@@ -62,6 +62,29 @@
   "total": 180,
   "unresolved": 11
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 6,
+   "filter_dangling": 6,
+   "input_unimplemented": 6,
+   "player_input": 4,
+   "target_dangling": 32,
+   "volume_parented": 9
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "filter_dangling": "source",
+   "input_unimplemented": "unsupported",
+   "player_input": "unsupported",
+   "target_dangling": "source",
+   "volume_parented": "unsupported"
+  },
+  "classes": {
+   "approximated": 7,
+   "ignored": 3,
+   "implemented": 63
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -91,35 +114,25 @@
   ],
   "inputs_unimplemented": [
    "env_ar2explosion.Explode",
-   "env_entity_maker.ForceSpawn",
    "env_texturetoggle.SetTextureIndex",
    "phys_thruster.Activate",
    "point_camera.SetOnAndTurnOthersOff",
    "point_hurt.Hurt",
-   "point_spotlight.LightOff",
-   "point_spotlight.LightOn",
    "trigger_multiple.TouchTest"
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:env_ar2explosion (approximated)",
-   "class_unsupported:env_entity_maker (approximated)",
-   "class_unsupported:env_laser (approximated)",
    "class_unsupported:func_buyzone (ignored)",
-   "class_unsupported:phys_constraint (approximated)",
    "class_unsupported:phys_constraintsystem (approximated)",
    "class_unsupported:phys_thruster (approximated)",
    "class_unsupported:point_hurt (approximated)",
-   "class_unsupported:point_tesla (approximated)",
    "class_unsupported:weapon_deagle (approximated)",
    "input_unimplemented:env_ar2explosion.Explode",
-   "input_unimplemented:env_entity_maker.ForceSpawn",
    "input_unimplemented:env_texturetoggle.SetTextureIndex",
    "input_unimplemented:phys_thruster.Activate",
    "input_unimplemented:point_camera.SetOnAndTurnOthersOff",
    "input_unimplemented:point_hurt.Hurt",
-   "input_unimplemented:point_spotlight.LightOff",
-   "input_unimplemented:point_spotlight.LightOn",
    "input_unimplemented:trigger_multiple.TouchTest",
    "player_input:addoutput health x1",
    "player_input:addoutput targetname x1",
@@ -144,31 +157,15 @@
   "classes_unmapped": 0,
   "keys_unmapped": 6,
   "links_unresolved": 11,
-  "inputs_unimplemented": 9,
+  "inputs_unimplemented": 6,
   "surfaces_opaque": 0,
-  "gameplay_lost": 32
+  "gameplay_lost": 25
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 10,
-   "filter_dangling": 6,
-   "input_unimplemented": 9,
-   "player_input": 4,
-   "target_dangling": 32,
-   "volume_parented": 9
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "filter_dangling": "source",
-   "input_unimplemented": "unsupported",
-   "player_input": "unsupported",
-   "target_dangling": "source",
-   "volume_parented": "unsupported"
-  },
-  "classes": {
-   "approximated": 20,
-   "ignored": 3,
-   "implemented": 50
-  }
+ "prop_fit": {
+  "fits": 116,
+  "rescaled": 83,
+  "boxed": 29,
+  "fitted_in": 12,
+  "unmeasured": 7
  }
 }

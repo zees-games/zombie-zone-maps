@@ -5,25 +5,29 @@
  "sha256": "b6d81387f37ce22c949749b38791ae37ecd4e1debc45bd64134dba4d4223252e",
  "textures": {
   "looked_up": 77,
-  "drawn": 76,
+  "drawn": 79,
   "by_tier": {
-   "addon": 65,
-   "default": 12
+   "addon": 64,
+   "default": 13
   },
   "free_by_tier": {
-   "addon": 65,
-   "default": 11
+   "addon": 62,
+   "default": 13
   },
   "nearest_photo": [
+   "cm9380/rex",
+   "deinonychus/deinon",
    "nature/blendcliffdirt001a",
-   "nature/blendgrassgrass001a"
+   "nature/blendgrassgrass001a",
+   "stegosaurus/stego"
   ]
  },
  "models": {
-  "looked_up": 53,
+  "looked_up": 61,
   "by_tier": {
-   "category": 1,
-   "default": 52
+   "category": 3,
+   "default": 52,
+   "detail": 6
   }
  },
  "sounds": {
@@ -48,6 +52,23 @@
   "total": 62,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 4,
+   "input_unimplemented": 1,
+   "volume_follows": 4
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "volume_follows": "handled"
+  },
+  "classes": {
+   "approximated": 4,
+   "ignored": 3,
+   "implemented": 35
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -62,8 +83,7 @@
   "keys_unmapped": [],
   "links_unresolved": [],
   "inputs_unimplemented": [
-   "env_blood.EmitBlood",
-   "point_servercommand.Command"
+   "env_blood.EmitBlood"
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
@@ -71,12 +91,7 @@
    "class_unsupported:env_firesource (ignored)",
    "class_unsupported:func_buyzone (ignored)",
    "class_unsupported:path_track (approximated)",
-   "input_unimplemented:env_blood.EmitBlood",
-   "input_unimplemented:point_servercommand.Command",
-   "volume_parented:trigger_hurt#162 -> electric_door",
-   "volume_parented:trigger_hurt#325 -> tyrannosaur",
-   "volume_parented:trigger_hurt#328 -> stegosaur",
-   "volume_parented:trigger_multiple#384 -> tyrannosaur"
+   "input_unimplemented:env_blood.EmitBlood"
   ]
  },
  "counts": {
@@ -87,25 +102,16 @@
   "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 0,
-  "inputs_unimplemented": 2,
+  "inputs_unimplemented": 1,
   "surfaces_opaque": 0,
-  "gameplay_lost": 10
+  "gameplay_lost": 5
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 4,
-   "input_unimplemented": 2,
-   "volume_parented": 4
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
-   "volume_parented": "unsupported"
-  },
-  "classes": {
-   "approximated": 6,
-   "ignored": 4,
-   "implemented": 32
-  }
+ "prop_fit": {
+  "rescaled": 154,
+  "fits": 219,
+  "rescaled_upright": 25,
+  "fitted_in": 24,
+  "boxed": 5,
+  "unmeasured": 4
  }
 }

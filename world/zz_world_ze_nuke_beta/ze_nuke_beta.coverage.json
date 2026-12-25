@@ -5,22 +5,23 @@
  "sha256": "9259d93c04fa1af266dff41a648bd590c5db3a7b7da8bc1edc2f284823474e15",
  "textures": {
   "looked_up": 91,
-  "drawn": 91,
+  "drawn": 90,
   "by_tier": {
    "addon": 82,
    "default": 9
   },
   "free_by_tier": {
-   "addon": 82,
-   "default": 9
+   "addon": 73,
+   "default": 12
   },
   "nearest_photo": []
  },
  "models": {
-  "looked_up": 32,
+  "looked_up": 36,
   "by_tier": {
    "category": 2,
-   "default": 30
+   "default": 31,
+   "detail": 3
   }
  },
  "sounds": {
@@ -44,6 +45,18 @@
   "total": 0,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "ignored": 1,
+   "implemented": 30
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -53,10 +66,7 @@
   "keys_unmapped": [],
   "links_unresolved": [],
   "inputs_unimplemented": [],
-  "surfaces_opaque": [
-   "building_template/building_trainstation_window001a",
-   "de_nuke/nuknotice"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:func_buyzone (ignored)"
   ]
@@ -70,19 +80,14 @@
   "keys_unmapped": 0,
   "links_unresolved": 0,
   "inputs_unimplemented": 0,
-  "surfaces_opaque": 2,
+  "surfaces_opaque": 0,
   "gameplay_lost": 1
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported"
-  },
-  "classes": {
-   "ignored": 1,
-   "implemented": 30
-  }
+ "prop_fit": {
+  "fits": 440,
+  "rescaled": 427,
+  "boxed": 4,
+  "fitted_in": 20,
+  "unmeasured": 1
  }
 }

@@ -5,14 +5,14 @@
  "sha256": "10712a929fb156433c57b4827cc1c64901e303cbc99b376a126019d3fbb04a09",
  "textures": {
   "looked_up": 182,
-  "drawn": 183,
+  "drawn": 182,
   "by_tier": {
    "addon": 170,
    "default": 12
   },
   "free_by_tier": {
-   "addon": 167,
-   "default": 16
+   "addon": 159,
+   "default": 22
   },
   "nearest_photo": []
  },
@@ -51,6 +51,25 @@
   "total": 136,
   "unresolved": 1
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 2,
+   "input_unimplemented": 2,
+   "parent_dangling": 1,
+   "target_dangling": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "parent_dangling": "source",
+   "target_dangling": "source"
+  },
+  "classes": {
+   "approximated": 2,
+   "ignored": 2,
+   "implemented": 50
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -68,20 +87,13 @@
    "trigger_once.OnTrigger->walls_trigger_hurt"
   ],
   "inputs_unimplemented": [
-   "env_hudhint.ShowHudHint",
    "path_track.Lock",
    "path_track.Unlock"
   ],
-  "surfaces_opaque": [
-   "de_tides/tiddecclosed",
-   "wood/wooddoor007b",
-   "wood/wooddoor048b"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:func_buyzone (ignored)",
    "class_unsupported:path_track (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
-   "input_unimplemented:env_hudhint.ShowHudHint",
    "input_unimplemented:path_track.Lock",
    "input_unimplemented:path_track.Unlock"
   ]
@@ -94,27 +106,15 @@
   "classes_unmapped": 0,
   "keys_unmapped": 2,
   "links_unresolved": 1,
-  "inputs_unimplemented": 3,
-  "surfaces_opaque": 3,
-  "gameplay_lost": 6
+  "inputs_unimplemented": 2,
+  "surfaces_opaque": 0,
+  "gameplay_lost": 4
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 3,
-   "input_unimplemented": 3,
-   "parent_dangling": 1,
-   "target_dangling": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
-   "parent_dangling": "source",
-   "target_dangling": "source"
-  },
-  "classes": {
-   "approximated": 5,
-   "ignored": 5,
-   "implemented": 44
-  }
+ "prop_fit": {
+  "rescaled": 117,
+  "fits": 156,
+  "boxed": 14,
+  "fitted_in": 12,
+  "unmeasured": 8
  }
 }

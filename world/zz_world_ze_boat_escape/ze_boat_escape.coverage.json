@@ -7,19 +7,20 @@
   "looked_up": 46,
   "drawn": 42,
   "by_tier": {
-   "addon": 38,
-   "default": 8
+   "addon": 37,
+   "default": 9
   },
   "free_by_tier": {
-   "addon": 38,
-   "default": 4
+   "addon": 34,
+   "default": 5
   },
   "nearest_photo": []
  },
  "models": {
-  "looked_up": 20,
+  "looked_up": 21,
   "by_tier": {
-   "default": 20
+   "default": 20,
+   "detail": 1
   }
  },
  "sounds": {
@@ -43,6 +44,25 @@
   "total": 136,
   "unresolved": 5
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 3,
+   "input_unimplemented": 4,
+   "target_dangling": 5,
+   "volume_parented": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "target_dangling": "source",
+   "volume_parented": "unsupported"
+  },
+  "classes": {
+   "approximated": 4,
+   "ignored": 1,
+   "implemented": 37
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -61,9 +81,7 @@
    "env_screenoverlay.StopOverlays",
    "env_texturetoggle.IncrementTextureIndex",
    "phys_thruster.Activate",
-   "phys_thruster.Deactivate",
-   "point_servercommand.Command",
-   "point_spotlight.LightOn"
+   "phys_thruster.Deactivate"
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
@@ -74,8 +92,6 @@
    "input_unimplemented:env_texturetoggle.IncrementTextureIndex",
    "input_unimplemented:phys_thruster.Activate",
    "input_unimplemented:phys_thruster.Deactivate",
-   "input_unimplemented:point_servercommand.Command",
-   "input_unimplemented:point_spotlight.LightOn",
    "volume_parented:trigger_hurt#265 -> schoolbusssssssssssssssheli1"
   ]
  },
@@ -87,27 +103,14 @@
   "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 5,
-  "inputs_unimplemented": 6,
+  "inputs_unimplemented": 4,
   "surfaces_opaque": 0,
-  "gameplay_lost": 10
+  "gameplay_lost": 8
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 3,
-   "input_unimplemented": 6,
-   "target_dangling": 5,
-   "volume_parented": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
-   "target_dangling": "source",
-   "volume_parented": "unsupported"
-  },
-  "classes": {
-   "approximated": 6,
-   "ignored": 2,
-   "implemented": 34
-  }
+ "prop_fit": {
+  "rescaled": 210,
+  "unmeasured": 6,
+  "fitted_in": 4,
+  "fits": 186
  }
 }

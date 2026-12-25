@@ -5,24 +5,24 @@
  "sha256": "c9803e4bc60bce7fcdd805115a78cb90e4a97ea2b2bb680f5dd3e706364dd402",
  "textures": {
   "looked_up": 56,
-  "drawn": 50,
+  "drawn": 49,
   "by_tier": {
-   "addon": 42,
-   "default": 14
+   "addon": 41,
+   "default": 15
   },
   "free_by_tier": {
-   "addon": 42,
-   "default": 8
+   "addon": 37,
+   "default": 11
   },
-  "nearest_photo": [
-   "nature/blendproddirtgrass"
-  ]
+  "nearest_photo": []
  },
  "models": {
-  "looked_up": 13,
+  "looked_up": 16,
   "by_tier": {
    "category": 1,
-   "default": 12
+   "default": 12,
+   "detail": 2,
+   "dropped": 1
   }
  },
  "sounds": {
@@ -47,6 +47,19 @@
   "total": 108,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 2
+  },
+  "severity": {
+   "class_unsupported": "unsupported"
+  },
+  "classes": {
+   "approximated": 1,
+   "ignored": 1,
+   "implemented": 33
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -63,14 +76,11 @@
   "classes_unmapped": [],
   "keys_unmapped": [],
   "links_unresolved": [],
-  "inputs_unimplemented": [
-   "point_servercommand.Command"
-  ],
+  "inputs_unimplemented": [],
   "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:func_buyzone (ignored)",
-   "class_unsupported:path_track (approximated)",
-   "input_unimplemented:point_servercommand.Command"
+   "class_unsupported:path_track (approximated)"
   ]
  },
  "counts": {
@@ -81,23 +91,13 @@
   "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 0,
-  "inputs_unimplemented": 1,
+  "inputs_unimplemented": 0,
   "surfaces_opaque": 0,
-  "gameplay_lost": 3
+  "gameplay_lost": 2
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 2,
-   "input_unimplemented": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported"
-  },
-  "classes": {
-   "approximated": 2,
-   "ignored": 1,
-   "implemented": 32
-  }
+ "prop_fit": {
+  "rescaled": 53,
+  "fitted_in": 2,
+  "fits": 84
  }
 }
