@@ -52,15 +52,15 @@ Each keeps the author's layout. No texture or model of the original ships: mater
 
 | Map | Author | Source | Licence |
 | --- | --- | --- | --- |
-| `gm_balkans` (Gm Balkans) | Lg (Steam profile lg_designer) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1307357127) | none stated |
-| `gm_bigisland` (Gm Bigisland) | Stinger21 (Matt Westphal) and Hiyougami (Jack Parsons), LEAKTEK | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=169600867) | none stated |
+| `gm_balkans` (Balkans) | Lg (Steam profile lg_designer) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1307357127) | none stated |
+| `gm_bigisland` (Big Island) | Stinger21 (Matt Westphal) and Hiyougami (Jack Parsons), LEAKTEK | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=169600867) | none stated |
 | `gm_boreas` (Boreas) | Blueberry_pie (Wouter Pleizier) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1572373847) | none stated |
-| `gm_fork` (Gm Fork) | Blueberry_pie | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=326332456) | none stated |
-| `gm_mallparking` (Gm Mallparking) | bean | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2619660952) | none stated |
-| `gm_shambles` (Gm Shambles) | Fartomaticatron | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=151544081) | none stated |
-| `gm_vyten` (Gm Vyten) | Jake (Steam profile Jake2149) and Sir Zacko | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1449731878) | none stated |
-| `rp_asheville` (Rp Asheville) | VanderAGSN | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2595136841) | none stated |
-| `rp_deadcity` (Rp Deadcity) | NuclearGhost (level recreated from GSC Game World's S.T.A.L.K.E.R. Oblivion Lost) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1864156937) | none stated |
+| `gm_fork` (Fork) | Blueberry_pie | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=326332456) | none stated |
+| `gm_mallparking` (Mall Parking) | bean | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2619660952) | none stated |
+| `gm_shambles` (Shambles) | Fartomaticatron | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=151544081) | none stated |
+| `gm_vyten` (Vyten) | Jake (Steam profile Jake2149) and Sir Zacko | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1449731878) | none stated |
+| `rp_asheville` (Asheville) | VanderAGSN | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2595136841) | none stated |
+| `rp_deadcity` (Dead City) | NuclearGhost (level recreated from GSC Game World's S.T.A.L.K.E.R. Oblivion Lost) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1864156937) | none stated |
 | `sunken_resort` (Sunken Resort) | Praisemantas | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3376822715) | none stated |
 | `ze_biohazard_manor` (Biohazard Manor) | aeris004 | [GameBanana](https://gamebanana.com/mods/130643) | CC BY-NC-ND 4.0 |
 | `ze_blackmesa_escape` (Black Mesa Escape) | Bill Smauz | [GameBanana](https://gamebanana.com/mods/130645) | CC BY-NC-ND 4.0 |
@@ -68,9 +68,9 @@ Each keeps the author's layout. No texture or model of the original ships: mater
 | `ze_death_star_escape` (Death Star Escape) | FreeZe1337, Hannibal, Keamon, Belafarinrod and Fuu | [GameBanana](https://gamebanana.com/mods/130692) | CC BY-NC-ND 4.0 |
 | `ze_jurassicpark` (Jurassic Park) | Butterknife | [GameBanana](https://gamebanana.com/mods/130821) | CC BY-NC-ND 4.0 |
 | `ze_nuke_beta` (Nuke (beta)) | Mikyuu | [GameBanana](https://gamebanana.com/mods/130898) | CC BY-NC-ND 4.0 |
-| `ze_potc` (Potc) | FreeZe (Key Author); Kaemon (contributor) | [GameBanana](https://gamebanana.com/mods/130933) | CC BY-NC-ND 4.0 |
+| `ze_potc` (POTC) | FreeZe (Key Author); Kaemon (contributor) | [GameBanana](https://gamebanana.com/mods/130933) | CC BY-NC-ND 4.0 |
 | `ze_runforyourlife_1_v4` (Run For Your Life) | flabes2 | [GameBanana](https://gamebanana.com/mods/130964) | CC BY-NC-ND 4.0 |
-| `zm_16chambres` (16chambres) | zigomarvin (creator; uploaded by tiibo30100) | [GameBanana](https://gamebanana.com/mods/131197) | CC BY-NC-ND 4.0 |
+| `zm_16chambres` (16 Chambres) | zigomarvin (creator; uploaded by tiibo30100) | [GameBanana](https://gamebanana.com/mods/131197) | CC BY-NC-ND 4.0 |
 | `zm_4way_tunnel` (4-Way Tunnel) | neko_daisuki | [GameBanana](https://gamebanana.com/mods/131215) | CC BY-NC-ND 4.0 |
 | `zm_abandoned_mall` (Abandoned Mall) | WaterPyro | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=184522164) | none stated |
 | `zm_antarctic_hospital` (Antarctic Hospital) | Ethosaur | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=332228832) | none stated |
@@ -82,7 +82,7 @@ Each keeps the author's layout. No texture or model of the original ships: mater
 | `zm_house_outbreak` (House Outbreak) | WaterPyro | [GameBanana](https://gamebanana.com/mods/132025) | CC BY-NC-ND 4.0 |
 | `zm_krusty_krab` (Krusty Krab) | FireWavezZ | [GameBanana](https://gamebanana.com/mods/132150) | CC BY-NC-ND 4.0 |
 | `zm_lila_panic` (Lila Panic) | Lila (uploaded by tonyscha) | [GameBanana](https://gamebanana.com/mods/132209) | CC BY-NC-ND 4.0 |
-| `zm_mansion_css` (Mansion Css) | Melodie (developer; converted from a Mansion map) | [GameBanana](https://gamebanana.com/mods/131181) | none stated |
+| `zm_mansion_css` (Mansion CSS) | Melodie (developer; converted from a Mansion map) | [GameBanana](https://gamebanana.com/mods/131181) | none stated |
 | `zm_officeattack` (Office Attack) | kizzbizz | [GameBanana](https://gamebanana.com/mods/132500) | CC BY-NC-ND 4.0 |
 | `zm_pathogen` (Pathogen) | Stelk | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=292859426) | none stated |
 | `zm_roy_highway` (Roy Highway) | Roy (uploaded by Mo0nLiGht) | [GameBanana](https://gamebanana.com/mods/132705) | CC BY-NC-ND 4.0 |
@@ -92,8 +92,8 @@ Each keeps the author's layout. No texture or model of the original ships: mater
 | `zs_krusty_krab_large` (Krusty Krab Large) | Scott (Steam Workshop conversion to ZS); original Krusty Krab by FireWavezZ (gamebanana.com/mods/132150) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=645191518) | none stated |
 | `zs_lens` (Lens) | deadfs | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3212681027) | none stated |
 | `zs_ravenstreet` (Raven Street) | Didixo | [GameBanana](https://gamebanana.com/mods/61387) | CC BY-NC-ND 4.0 |
-| `zs_slugde` (Slugde) | Ethosaur | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=323893414) | none stated |
-| `zs_verystill` (Verystill) | doggy prozac | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3209397565) | none stated |
+| `zs_slugde` (Sludge) | Ethosaur | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=323893414) | none stated |
+| `zs_verystill` (Very Still) | doggy prozac | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3209397565) | none stated |
 
 "None stated" means the source page gives no licence; those maps are shared as conversions and removed on request. `zm_roy_highway` and `zm_roy_the_ship` are the first to go if the author asks.
 

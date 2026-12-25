@@ -11,14 +11,14 @@
         {
             "kind": "map",
             "id": "gm_balkans",
-            "name": "Gm Balkans",
+            "name": "Balkans",
             "scene": "maps/gm_balkans.json",
             "map_kind": "survival"
         },
         {
             "kind": "map",
             "id": "gm_bigisland",
-            "name": "Gm Bigisland",
+            "name": "Big Island",
             "scene": "maps/gm_bigisland.json",
             "map_kind": "survival"
         },
@@ -32,56 +32,56 @@
         {
             "kind": "map",
             "id": "gm_fork",
-            "name": "Gm Fork",
+            "name": "Fork",
             "scene": "maps/gm_fork.json",
             "map_kind": "survival"
         },
         {
             "kind": "map",
             "id": "gm_mallparking",
-            "name": "Gm Mallparking",
+            "name": "Mall Parking",
             "scene": "maps/gm_mallparking.json",
             "map_kind": "survival"
         },
         {
             "kind": "map",
             "id": "gm_shambles",
-            "name": "Gm Shambles",
+            "name": "Shambles",
             "scene": "maps/gm_shambles.json",
             "map_kind": "survival"
         },
         {
             "kind": "map",
             "id": "gm_valley",
-            "name": "Gm Valley",
+            "name": "Valley",
             "scene": "maps/gm_valley.json",
             "map_kind": "survival"
         },
         {
             "kind": "map",
             "id": "gm_vyten",
-            "name": "Gm Vyten",
+            "name": "Vyten",
             "scene": "maps/gm_vyten.json",
             "map_kind": "survival"
         },
         {
             "kind": "map",
             "id": "rp_asheville",
-            "name": "Rp Asheville",
+            "name": "Asheville",
             "scene": "maps/rp_asheville.json",
             "map_kind": "survival"
         },
         {
             "kind": "map",
             "id": "rp_deadcity",
-            "name": "Rp Deadcity",
+            "name": "Dead City",
             "scene": "maps/rp_deadcity.json",
             "map_kind": "survival"
         },
         {
             "kind": "map",
             "id": "rp_southside",
-            "name": "Rp Southside",
+            "name": "Southside",
             "scene": "maps/rp_southside.json",
             "map_kind": "survival"
         },
@@ -137,7 +137,7 @@
         {
             "kind": "map",
             "id": "ze_potc",
-            "name": "Potc",
+            "name": "POTC",
             "scene": "maps/ze_potc.json",
             "map_kind": "exodus"
         },
@@ -151,7 +151,7 @@
         {
             "kind": "map",
             "id": "zm_16chambres",
-            "name": "16chambres",
+            "name": "16 Chambres",
             "scene": "maps/zm_16chambres.json",
             "map_kind": "survival"
         },
@@ -235,7 +235,7 @@
         {
             "kind": "map",
             "id": "zm_mansion_css",
-            "name": "Mansion Css",
+            "name": "Mansion CSS",
             "scene": "maps/zm_mansion_css.json",
             "map_kind": "survival"
         },
@@ -305,14 +305,14 @@
         {
             "kind": "map",
             "id": "zs_slugde",
-            "name": "Slugde",
+            "name": "Sludge",
             "scene": "maps/zs_slugde.json",
             "map_kind": "survival"
         },
         {
             "kind": "map",
             "id": "zs_verystill",
-            "name": "Verystill",
+            "name": "Very Still",
             "scene": "maps/zs_verystill.json",
             "map_kind": "survival"
         },
