@@ -7,23 +7,24 @@
   "looked_up": 223,
   "drawn": 225,
   "by_tier": {
-   "addon": 97,
-   "default": 106,
+   "addon": 105,
+   "default": 98,
    "game": 20
   },
   "free_by_tier": {
-   "addon": 191,
-   "default": 33
+   "addon": 176,
+   "default": 43,
+   "nearest": 3
   },
   "nearest_photo": [
    "boreas/concrete/concretefloor005a",
+   "boreas/effects/monitorscanlineoverlay",
    "boreas/metal/forest_metal_02c",
    "boreas/metal/metalceiling005a",
    "boreas/metal/metalcrate001ab_orange",
    "boreas/metal/metalcrate001c_orange",
    "boreas/metal/metalcrate001d_orange",
    "boreas/metal/metalcrate002ab_yellow",
-   "boreas/metal/metalcrate002c_yellow",
    "boreas/metal/metaldoor046a",
    "boreas/metal/metalfloor001a",
    "boreas/metal/metalpipe005a",
@@ -49,52 +50,39 @@
    "boreas/tile/tilefloor019a_blue",
    "boreas/tile/tilewall007e",
    "boreas/vehicle/metaltrain002d",
-   "boreas/vehicle/metaltrainglass001a",
    "boreas/vehicle/rubbertrainfloor001a",
    "boreas/vehicle/rubbertrainfloor002a",
    "boreas/wood/woodstair002b",
-   "brick/brickwall048a",
    "concrete/concreteceiling_bunker01a",
    "concrete/concretefloor006a",
-   "concrete/concretefloor008b",
    "concrete/concretefloor034a",
    "concrete/concretefloor039a_cheap",
    "concrete/concretefloor_bunker02a",
-   "concrete/concretewall040a",
+   "concrete/concretewall009a",
+   "concrete/concretewall032a",
    "concrete/concretewall041b",
-   "concrete/concretewall074b",
+   "concrete/concretewall047a",
    "concrete/concretewall076c",
    "concrete/concretewall076f",
    "concrete/concretewall_bunker01c",
    "concrete/concretewall_bunker05a",
    "concrete/concretewall_bunker06c",
    "concrete/concretewall_bunker06d",
-   "concrete/concretewall_bunker07a",
    "concrete/concretewall_bunker07b",
    "concrete/ep2_concretewall01a",
    "concrete/ep2_concretewall01b",
-   "concrete/ep2_concretewall01c",
    "effects/combinedisplay001b",
-   "lights/white",
-   "metal/metalgrate013b",
-   "metal/metalgrate014a",
-   "metal/metalgrate_silo01a",
-   "metal/metaltruss017c",
-   "metal/metalwall006b",
-   "metal/metalwall030a",
    "metal/metalwall070b",
    "plaster/plasterwall008",
    "plaster/plasterwall009a",
    "plaster/plasterwall009b",
    "plaster/plasterwall032c",
    "props/carpetfloor003a",
-   "props/hazardstrip001a",
    "props/metalcrate010a",
    "props/metalpanel016a",
    "props/papermap002a",
    "props/papermap003a",
    "props/sign_trainschedule01a",
-   "props/woodcrate003b",
    "props/woodcrate005a",
    "tile/tilefloor008a",
    "vehicle/metaltraindam001a",
@@ -104,10 +92,12 @@
   ]
  },
  "models": {
-  "looked_up": 546,
+  "looked_up": 586,
   "by_tier": {
-   "category": 67,
-   "default": 454,
+   "category": 69,
+   "default": 464,
+   "detail": 25,
+   "dropped": 3,
    "game": 23,
    "parts": 1,
    "skybox": 1
@@ -150,6 +140,28 @@
   "total": 538,
   "unresolved": 3
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 6,
+   "input_unimplemented": 8,
+   "player_input": 1,
+   "target_dangling": 5,
+   "volume_follows": 1
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "player_input": "unsupported",
+   "target_dangling": "source",
+   "volume_follows": "handled"
+  },
+  "classes": {
+   "approximated": 8,
+   "ignored": 6,
+   "implemented": 53,
+   "unknown": 1
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -186,7 +198,6 @@
    "func_areaportalwindow.SetFadeStartDistance",
    "func_rotating.Alpha",
    "info_target.Alpha",
-   "lua_run.RunCode",
    "prop_dynamic.SetPlaybackRate"
   ],
   "surfaces_opaque": [
@@ -209,10 +220,8 @@
    "input_unimplemented:func_areaportalwindow.SetFadeStartDistance",
    "input_unimplemented:func_rotating.Alpha",
    "input_unimplemented:info_target.Alpha",
-   "input_unimplemented:lua_run.RunCode",
    "input_unimplemented:prop_dynamic.SetPlaybackRate",
-   "player_input:setfogcontroller x2",
-   "volume_parented:trigger_hurt#3260 -> funicular"
+   "player_input:setfogcontroller x2"
   ]
  },
  "counts": {
@@ -223,30 +232,15 @@
   "classes_unmapped": 1,
   "keys_unmapped": 7,
   "links_unresolved": 3,
-  "inputs_unimplemented": 9,
+  "inputs_unimplemented": 8,
   "surfaces_opaque": 4,
-  "gameplay_lost": 17
+  "gameplay_lost": 15
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 6,
-   "input_unimplemented": 9,
-   "player_input": 1,
-   "target_dangling": 5,
-   "volume_parented": 1
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
-   "player_input": "unsupported",
-   "target_dangling": "source",
-   "volume_parented": "unsupported"
-  },
-  "classes": {
-   "approximated": 13,
-   "ignored": 6,
-   "implemented": 48,
-   "unknown": 1
-  }
+ "prop_fit": {
+  "unmeasured": 1555,
+  "rescaled": 4819,
+  "fitted_in": 95,
+  "boxed": 712,
+  "fits": 4264
  }
 }

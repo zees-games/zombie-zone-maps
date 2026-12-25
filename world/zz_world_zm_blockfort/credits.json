@@ -13,7 +13,7 @@
    "url": "https://polyhaven.com/a/red_bricks_04",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 56
+   "uses": 55
   },
   {
    "kind": "texture",
@@ -23,17 +23,7 @@
    "url": "https://ambientcg.com/view?id=Moss002",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Paint003",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Paint003",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 25
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -44,6 +34,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 27
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Concrete009",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Concrete009",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 34
   },
   {
    "kind": "texture",
@@ -67,33 +67,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Tiles011",
+   "name": "pbr_Paint003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Tiles011",
+   "url": "https://ambientcg.com/view?id=Paint003",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 38
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Fabric048",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Fabric048",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Concrete030",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete030",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 15
+   "uses": 17
   },
   {
    "kind": "texture",
@@ -114,16 +94,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Ground014",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Ground014",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "texture",
@@ -197,16 +167,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Terrazzo013",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Terrazzo013",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 7
-  },
-  {
-   "kind": "texture",
    "name": "pbr_brown_planks_03",
    "author": "Rob Tuytel",
    "licence": "CC0-1.0",
@@ -227,20 +187,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_WoodFloor012",
+   "name": "pbr_MetalWalkway003",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=WoodFloor012",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Grate001",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Grate001",
+   "url": "https://ambientcg.com/view?id=MetalWalkway003",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -274,16 +224,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Metal048A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal048A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "texture",
@@ -343,7 +283,7 @@
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/household.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 3
+   "uses": 7
   },
   {
    "kind": "model",
@@ -378,10 +318,10 @@
   {
    "kind": "model",
    "name": "lib/dm_freightbutton",
-   "author": "Gamespice (modelled for map)",
+   "author": "TMC (modelled for gs-map)",
    "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/industrial.py",
-   "source": "Gamespice map Blender model",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/models/industrial.py",
+   "source": "gs-map Blender model",
    "attribution": false,
    "uses": 1
   },
@@ -393,7 +333,17 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/building_props.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 38
+   "uses": 30
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_pipecluster",
+   "author": "TMC (modelled for gs-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/gs-map/blob/main/tools/models/building_props.py",
+   "source": "gs-map Blender model",
+   "attribution": false,
+   "uses": 8
   },
   {
    "kind": "model",
@@ -434,16 +384,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 5
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_planter_box_03",
-   "author": "James Ray Cock",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/planter_box_03",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "model",

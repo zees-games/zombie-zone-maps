@@ -7,16 +7,14 @@
   "looked_up": 50,
   "drawn": 48,
   "by_tier": {
-   "addon": 45,
-   "default": 5
+   "addon": 46,
+   "default": 4
   },
   "free_by_tier": {
-   "addon": 41,
-   "default": 7
+   "addon": 33,
+   "default": 12
   },
-  "nearest_photo": [
-   "ground_season"
-  ]
+  "nearest_photo": []
  },
  "models": {
   "looked_up": 23,
@@ -46,6 +44,25 @@
   "total": 137,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 3,
+   "input_unimplemented": 1,
+   "player_input": 1,
+   "volume_follows": 7
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported",
+   "player_input": "unsupported",
+   "volume_follows": "handled"
+  },
+  "classes": {
+   "approximated": 3,
+   "ignored": 2,
+   "implemented": 37
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -62,33 +79,15 @@
   "keys_unmapped": [],
   "links_unresolved": [],
   "inputs_unimplemented": [
-   "env_entity_maker.ForceSpawn",
-   "env_hudhint.ShowHudHint",
-   "env_physexplosion.Explode",
-   "player_weaponstrip.Strip",
-   "point_servercommand.Command"
+   "env_physexplosion.Explode"
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
-   "class_unsupported:env_entity_maker (approximated)",
    "class_unsupported:func_buyzone (ignored)",
-   "class_unsupported:player_weaponstrip (approximated)",
    "class_unsupported:point_hurt (ignored)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "class_unsupported:weapon_knife (approximated)",
-   "input_unimplemented:env_entity_maker.ForceSpawn",
-   "input_unimplemented:env_hudhint.ShowHudHint",
    "input_unimplemented:env_physexplosion.Explode",
-   "input_unimplemented:player_weaponstrip.Strip",
-   "input_unimplemented:point_servercommand.Command",
-   "player_input:setdamagefilter x1",
-   "volume_parented:trigger_push#543 -> skybox_pipe",
-   "volume_parented:trigger_push#544 -> skybox_pipe",
-   "volume_parented:trigger_push#545 -> skybox_pipe",
-   "volume_parented:trigger_push#546 -> skybox_pipe",
-   "volume_parented:trigger_push#547 -> skybox_pipe",
-   "volume_parented:trigger_push#548 -> skybox_pipe",
-   "volume_parented:trigger_teleport#535 -> skybox_pipe"
+   "player_input:setdamagefilter x1"
   ]
  },
  "counts": {
@@ -99,27 +98,14 @@
   "classes_unmapped": 0,
   "keys_unmapped": 0,
   "links_unresolved": 0,
-  "inputs_unimplemented": 5,
+  "inputs_unimplemented": 1,
   "surfaces_opaque": 0,
-  "gameplay_lost": 19
+  "gameplay_lost": 5
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 6,
-   "input_unimplemented": 5,
-   "player_input": 1,
-   "volume_parented": 7
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported",
-   "player_input": "unsupported",
-   "volume_parented": "unsupported"
-  },
-  "classes": {
-   "approximated": 10,
-   "ignored": 3,
-   "implemented": 29
-  }
+ "prop_fit": {
+  "rescaled": 101,
+  "fitted_in": 6,
+  "fits": 183,
+  "boxed": 8
  }
 }
