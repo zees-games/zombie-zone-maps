@@ -18,6 +18,28 @@ import tempfile
 import time
 
 
+def unimported(src):
+    """The first import output a slice folder's markers name that is not there, or "" when all are.
+    The publisher looks for them in the Godot project around the folder, and with none it ships the sources alone."""
+    root = src
+    while not os.path.isfile(os.path.join(root, "project.godot")):
+        up = os.path.dirname(root)
+        if up == root:
+            root = ""
+            break
+        root = up
+    for base, _, files in os.walk(src):
+        for name in files:
+            if not name.endswith(".import"):
+                continue
+            with open(os.path.join(base, name), encoding="utf-8") as f:
+                outs = re.findall(r"res://(\.godot/imported/[^\"]+)", f.read())
+            for out in outs:
+                if not root or not os.path.isfile(os.path.join(root, out)):
+                    return out
+    return ""
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("manifests", nargs="+")
@@ -69,6 +91,12 @@ def main():
         src = os.path.join(os.path.abspath(a.project), "slices", repo[len(a.prefix):] if repo.startswith(a.prefix) else repo)
         if not os.path.isdir(src):
             print("upload_store: %s@%s: no source folder %s" % (sid, version, src), file=sys.stderr)
+            failed += 1
+            continue
+        lost = unimported(src)
+        if lost:
+            print("upload_store: %s@%s: %s is not in a project around %s; it would ship sources no game can load"
+                  % (sid, version, lost, src), file=sys.stderr)
             failed += 1
             continue
         print("upload_store: %s@%s (%d dependencies) from %s" % (sid, version, len(deps), src), flush=True)
