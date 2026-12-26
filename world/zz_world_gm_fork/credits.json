@@ -13,7 +13,7 @@
    "url": "https://ambientcg.com/view?id=Bricks003",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 33
+   "uses": 36
   },
   {
    "kind": "texture",
@@ -43,7 +43,7 @@
    "url": "https://polyhaven.com/a/worn_plaster_wall",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 34
+   "uses": 25
   },
   {
    "kind": "texture",
@@ -57,13 +57,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_white_stucco_02",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Facade018A",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/white_stucco_02",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Facade018A",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 13
+   "uses": 19
   },
   {
    "kind": "texture",
@@ -77,23 +77,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete044D",
+   "name": "pbr_Concrete044C",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete044D",
+   "url": "https://ambientcg.com/view?id=Concrete044C",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 370
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_rough_plaster_brick_02",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rough_plaster_brick_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 8
+   "uses": 58
   },
   {
    "kind": "texture",
@@ -113,7 +103,17 @@
    "url": "https://ambientcg.com/view?id=Plaster004",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 2
+   "uses": 22
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_Concrete044D",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Concrete044D",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 347
   },
   {
    "kind": "texture",
@@ -134,16 +134,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 323
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Concrete044C",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete044C",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 35
   },
   {
    "kind": "texture",
@@ -293,7 +283,7 @@
    "url": "https://ambientcg.com/view?id=Grass003",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 334
+   "uses": 309
   },
   {
    "kind": "texture",
@@ -323,7 +313,7 @@
    "url": "https://ambientcg.com/view?id=Ground002",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 29
+   "uses": 54
   },
   {
    "kind": "texture",
@@ -377,11 +367,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_wall_005",
-   "author": "Dario Barresi, Dimitrios Savva",
+   "name": "pbr_Bricks043",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_005",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Bricks043",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 6
   },
@@ -407,11 +397,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Wood042",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_worn_planks",
+   "author": "Dimitrios Savva",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Wood042",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/worn_planks",
+   "source": "polyhaven",
    "attribution": false,
    "uses": 14
   },
@@ -443,7 +433,7 @@
    "url": "https://ambientcg.com/view?id=Grass001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 47
+   "uses": 72
   },
   {
    "kind": "texture",
@@ -523,7 +513,7 @@
    "url": "https://polyhaven.com/a/patterned_brick_wall_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 14
+   "uses": 11
   },
   {
    "kind": "texture",
@@ -553,7 +543,7 @@
    "url": "https://polyhaven.com/a/clay_plaster",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 58
+   "uses": 49
   },
   {
    "kind": "texture",
@@ -627,6 +617,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_rough_plaster_brick_02",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rough_plaster_brick_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Concrete005",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -657,13 +657,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_grass_path_3",
-   "author": "Rob Tuytel",
+   "name": "pbr_Facade006",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/grass_path_3",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Facade006",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 25
+   "uses": 9
   },
   {
    "kind": "texture",
@@ -833,7 +833,7 @@
    "url": "https://ambientcg.com/view?id=MetalWalkway005",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 25
+   "uses": 18
   },
   {
    "kind": "texture",
@@ -857,13 +857,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_RoofingTiles004",
+   "name": "pbr_RoofingTiles007",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=RoofingTiles004",
+   "url": "https://ambientcg.com/view?id=RoofingTiles007",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 7
+   "uses": 16
   },
   {
    "kind": "texture",
@@ -1253,7 +1253,7 @@
    "url": "https://ambientcg.com/view?id=Metal047B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 10
+   "uses": 17
   },
   {
    "kind": "texture",
@@ -1294,16 +1294,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_patterned_plaster_wall",
-   "author": "Amal Kumar",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/patterned_plaster_wall",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 20
   },
   {
    "kind": "texture",
@@ -1653,7 +1643,7 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/vehicles.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 29
+   "uses": 12
   },
   {
    "kind": "model",
@@ -2347,6 +2337,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/sf_1938_vairogs_v8_flatbed_truck_ford_based_198623",
+   "author": "Libau Media",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-1986239266ee44c788fd6effe4055704",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 3
+  },
+  {
+   "kind": "model",
    "name": "lib/sf_classic_park_bench_low_poly_01a5b6",
    "author": "Berk Gedik",
    "licence": "CC-BY-4.0",
@@ -2363,7 +2363,7 @@
    "url": "https://sketchfab.com/3d-models/none-efc4dfe2c7284a64bc9281eb4f61d402",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 1
+   "uses": 10
   },
   {
    "kind": "model",
@@ -2484,6 +2484,16 @@
    "source": "Sketchfab",
    "attribution": true,
    "uses": 507
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_pirozhok_scan_retopo_free_scan_07bc48",
+   "author": "Renafox",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-07bc48134b364d4f8a43d288b3a0282d",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 5
   },
   {
    "kind": "model",

@@ -7,21 +7,24 @@
   "looked_up": 121,
   "drawn": 121,
   "by_tier": {
-   "addon": 112,
-   "default": 9
+   "addon": 110,
+   "default": 10,
+   "map": 1
   },
   "free_by_tier": {
-   "addon": 113,
-   "default": 8
+   "addon": 111,
+   "default": 9
   },
   "nearest_photo": [
-   "nature/blendgrassgravel001a"
+   "nature/blendgrassgravel001a",
+   "odysseus/artwork/big_fish"
   ]
  },
  "models": {
-  "looked_up": 186,
+  "looked_up": 187,
   "by_tier": {
-   "default": 186
+   "default": 186,
+   "detail": 1
   }
  },
  "sounds": {
@@ -59,6 +62,21 @@
   "total": 44,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 1,
+   "input_unimplemented": 2
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "input_unimplemented": "unsupported"
+  },
+  "classes": {
+   "approximated": 4,
+   "ignored": 6,
+   "implemented": 39
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -78,9 +96,7 @@
    "env_physexplosion.Explode",
    "prop_physics_override.SetDamageFilter"
   ],
-  "surfaces_opaque": [
-   "wood/woodwall019a"
-  ],
+  "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:logic_waves (approximated)",
    "input_unimplemented:env_physexplosion.Explode",
@@ -96,22 +112,15 @@
   "keys_unmapped": 4,
   "links_unresolved": 0,
   "inputs_unimplemented": 2,
-  "surfaces_opaque": 1,
+  "surfaces_opaque": 0,
   "gameplay_lost": 3
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 1,
-   "input_unimplemented": 2
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "input_unimplemented": "unsupported"
-  },
-  "classes": {
-   "approximated": 8,
-   "ignored": 6,
-   "implemented": 35
-  }
+ "prop_fit": {
+  "rescaled": 314,
+  "fits": 365,
+  "unmeasured": 55,
+  "boxed": 36,
+  "rescaled_upright": 2,
+  "fitted_in": 21
  }
 }

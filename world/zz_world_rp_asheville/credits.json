@@ -43,17 +43,17 @@
    "url": "https://polyhaven.com/a/dirty_concrete",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 142
+   "uses": 169
   },
   {
    "kind": "texture",
-   "name": "pbr_Rock050",
+   "name": "pbr_Rock026",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock050",
+   "url": "https://ambientcg.com/view?id=Rock026",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 217
+   "uses": 251
   },
   {
    "kind": "texture",
@@ -217,13 +217,23 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_worn_planks",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/worn_planks",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 46
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Wood042",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Wood042",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 27
+   "uses": 10
   },
   {
    "kind": "texture",
@@ -353,7 +363,17 @@
    "url": "https://ambientcg.com/view?id=Concrete013",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 198
+   "uses": 180
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_concrete_slab_wall",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/concrete_slab_wall",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 122
   },
   {
    "kind": "texture",
@@ -387,13 +407,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_slab_wall",
-   "author": "Dimitrios Savva",
+   "name": "pbr_concrete_wall_009",
+   "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_slab_wall",
+   "url": "https://polyhaven.com/a/concrete_wall_009",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 146
+   "uses": 143
   },
   {
    "kind": "texture",
@@ -513,7 +533,7 @@
    "url": "https://polyhaven.com/a/grass_concrete_pavement",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 4
+   "uses": 19
   },
   {
    "kind": "texture",
@@ -522,16 +542,6 @@
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=Wallpaper001A",
    "source": "ambientCG",
-   "attribution": false,
-   "uses": 10
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_concrete_wall_003",
-   "author": "Dimitrios Savva, Rico Cilliers",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_003",
-   "source": "polyhaven",
    "attribution": false,
    "uses": 10
   },
@@ -683,7 +693,7 @@
    "url": "https://ambientcg.com/view?id=WoodFloor035",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 11
+   "uses": 17
   },
   {
    "kind": "texture",
@@ -774,16 +784,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 13
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_rectangular_parquet",
-   "author": "Jenelle van Heerden, Sergej Majboroda",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/rectangular_parquet",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 3
   },
   {
    "kind": "texture",
@@ -883,7 +883,7 @@
    "url": "https://polyhaven.com/a/concrete_wall_001",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 171
+   "uses": 144
   },
   {
    "kind": "texture",
@@ -953,7 +953,7 @@
    "url": "https://polyhaven.com/a/patterned_brick_wall_02",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 35
+   "uses": 22
   },
   {
    "kind": "texture",
@@ -1014,6 +1014,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 9
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_concrete_wall_003",
+   "author": "Dimitrios Savva, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/concrete_wall_003",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 8
   },
   {
    "kind": "texture",
@@ -1217,33 +1227,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_herringbone_concrete_tile_03",
-   "author": "Charlotte Baglioni",
+   "name": "pbr_concrete_wall_004",
+   "author": "Dario Barresi, Charlotte Baglioni",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/herringbone_concrete_tile_03",
+   "url": "https://polyhaven.com/a/concrete_wall_004",
    "source": "polyhaven",
    "attribution": false,
    "uses": 50
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_WoodFloor043",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=WoodFloor043",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 3
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Planks018",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Planks018",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 5
   },
   {
    "kind": "texture",
@@ -1397,16 +1387,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_wall_009",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_009",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 114
-  },
-  {
-   "kind": "texture",
    "name": "pbr_PavingStones144",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -1454,16 +1434,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 12
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Rock026",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Rock026",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 34
   },
   {
    "kind": "texture",
@@ -1557,6 +1527,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Bricks003",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Bricks003",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 13
+  },
+  {
+   "kind": "texture",
    "name": "pbr_Concrete005",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -1644,16 +1624,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 10
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_worn_planks",
-   "author": "Dimitrios Savva",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/worn_planks",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 24
   },
   {
    "kind": "texture",
@@ -1747,11 +1717,11 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_concrete_wall_005",
-   "author": "Dario Barresi, Dimitrios Savva",
+   "name": "pbr_Bricks043",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/concrete_wall_005",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Bricks043",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 17
   },
@@ -1963,7 +1933,7 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/vehicles.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 129
+   "uses": 8
   },
   {
    "kind": "model",
@@ -1974,6 +1944,16 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 13
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_carhatch",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 54
   },
   {
    "kind": "model",
@@ -2497,16 +2477,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_portable_welding_cart",
-   "author": "Georgii Gorbunov",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/portable_welding_cart",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_potted_plant_01",
    "author": "Rico Cilliers",
    "licence": "CC0-1.0",
@@ -2673,7 +2643,7 @@
    "url": "https://sketchfab.com/3d-models/none-efc4dfe2c7284a64bc9281eb4f61d402",
    "source": "Sketchfab",
    "attribution": true,
-   "uses": 1
+   "uses": 68
   },
   {
    "kind": "model",
@@ -2681,6 +2651,16 @@
    "author": "AllQuad",
    "licence": "CC-BY-4.0",
    "url": "https://sketchfab.com/3d-models/none-e9832f38484f4f85b3f9081b51fa3799",
+   "source": "Sketchfab",
+   "attribution": true,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/sf_japan_vending_machine_soft_drink_431394",
+   "author": "ditovirnantio",
+   "licence": "CC-BY-4.0",
+   "url": "https://sketchfab.com/3d-models/none-431394ee886141349e187fb8dcc2307a",
    "source": "Sketchfab",
    "attribution": true,
    "uses": 1

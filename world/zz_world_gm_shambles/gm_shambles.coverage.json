@@ -4,66 +4,86 @@
  "map": "gm_shambles",
  "sha256": "08fb4b20f927c5894589ed81a054b829217e8a9ec377eb40e4a564a13bba693b",
  "textures": {
-  "looked_up": 107,
-  "drawn": 107,
+  "looked_up": 116,
+  "drawn": 143,
   "by_tier": {
-   "addon": 60,
-   "default": 47
+   "addon": 68,
+   "default": 48
   },
   "free_by_tier": {
-   "addon": 99,
-   "default": 8
+   "addon": 133,
+   "default": 9
   },
   "nearest_photo": [
-   "brick/brickwall048i",
-   "brick/brickwall053a",
+   "barricade_composite01",
    "buildings/tarp_ext_01",
-   "concrete/concretewall004a_c17",
+   "concrete/indust_concretewall01c",
+   "models/props/roof5_sham/rubberroof001a",
+   "models/props/roof9_sham/rubberroof001a",
+   "models/props_foliage/arbre01",
+   "models/props_foliage/branch_city",
+   "models/props_foliage/branches_farm01",
+   "models/props_foliage/branches_farm01_alphatest",
+   "models/props_foliage/cedar01_mip0",
+   "models/props_foliage/foliage1",
+   "models/props_foliage/hedge_128",
+   "models/props_foliage/tree_deciduous_01a_branches",
+   "models/props_foliage/tree_deciduous_01a_leaves",
+   "models/props_foliage/tree_deciduous_01a_trunk",
+   "models/props_foliage/trees_city",
+   "models/props_foliage/trees_farm01",
+   "models/props_forest/bunkbed",
+   "models/props_forest/fern01",
+   "models/props_forest/floodlight",
+   "models/props_forest/floodlight_on",
+   "models/props_forest/light_security",
+   "models/props_forest/light_security2",
+   "models/props_forest/light_security_off",
+   "models/props_interiors/radiator_albedo",
+   "models/props_junk/gnome",
+   "models/props_silo/floodlight",
+   "models/props_silo/ladderrung",
    "nature/blendashdirt01",
    "nature/blenddirtmud01",
    "nature/blendgrassdirt01_noprop",
    "nature/blendgrassdirt01_noprop_wvt_patch",
    "nature/blendrockmud01a",
    "nature/blendrubbledirt001a",
-   "nature/dirtfloor001a",
+   "nature/dirtfloor009c",
    "plaster/plaster_ceiling_01",
-   "plaster/plasterceiling003a",
-   "plaster/plasterwall005a",
    "plaster/plasterwall011",
    "plaster/plasterwall030a",
+   "plaster/plasterwall042a",
    "plaster/plasterwall043c",
    "plaster/plasterwall043d",
-   "props/wooddrift001a",
+   "props/rubberroof001a",
    "shamtextures/farmfence_sham",
    "shamtextures/haybail_sham",
    "shamtextures/haypile_sham",
    "shamtextures/newspaper_sham",
    "shamtextures/pavement_sham",
-   "shamtextures/road_sham",
    "shamtextures/sewerslime_sham",
    "shamtextures/soldsign_sham",
    "shamtextures/streetsign_sham",
    "stone/cobble08a",
    "tile/tilefloor010b",
-   "tile/tilefloor012b",
-   "tile/tilewall006d",
    "tile/tilewall009g",
    "wood/shingles003",
    "wood/shingles006",
-   "wood/woodbeam002a",
    "wood/wooddoor019a",
    "wood/woodfloor002",
    "wood/woodwall047b",
    "wood/woodwall047d",
-   "wood/woodwall048_floor",
    "wood/woodwall050a"
   ]
  },
  "models": {
-  "looked_up": 105,
+  "looked_up": 125,
   "by_tier": {
    "category": 31,
-   "default": 74
+   "default": 77,
+   "detail": 14,
+   "dropped": 3
   }
  },
  "sounds": {
@@ -109,6 +129,18 @@
   "total": 15,
   "unresolved": 0
  },
+ "gameplay": {
+  "findings": {
+   "volume_key_unread": 1
+  },
+  "severity": {
+   "volume_key_unread": "unsupported"
+  },
+  "classes": {
+   "ignored": 7,
+   "implemented": 28
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -143,17 +175,11 @@
   "surfaces_opaque": 0,
   "gameplay_lost": 1
  },
- "gameplay": {
-  "findings": {
-   "volume_key_unread": 1
-  },
-  "severity": {
-   "volume_key_unread": "unsupported"
-  },
-  "classes": {
-   "approximated": 1,
-   "ignored": 8,
-   "implemented": 26
-  }
+ "prop_fit": {
+  "boxed": 93,
+  "rescaled": 632,
+  "fits": 685,
+  "fitted_in": 40,
+  "unmeasured": 86
  }
 }
