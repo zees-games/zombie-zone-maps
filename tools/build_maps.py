@@ -1780,8 +1780,8 @@ def toys_in_solids(doc):
     return bad
 
 
-# Maps carry no toys (owner 2026-11-08): physics props belong to the playground, prop hunt, murder mystery and
-# hide n seek only. `toy`/`settle_toys` above stay for those games' builders to copy; nothing here calls them.
+# Maps carry no hand-placed toys (owner 2026-11-08); the movable props a converted map came with are `phys_props`,
+# written by solid_props.sh. `toy`/`settle_toys` above stay for those games' builders to copy; nothing here calls them.
 
 
 def sync_sizes():

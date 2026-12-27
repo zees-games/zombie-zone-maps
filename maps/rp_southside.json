@@ -353298,6 +353298,10023 @@
    -180.0
   ]
  ],
+ "phys_props": [
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskclutter.mdl",
+   "at": [
+    165.9446,
+    6.2484,
+    -162.4965
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.663,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    0
+   ],
+   "prop": 0
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskscreen.mdl",
+   "at": [
+    166.097,
+    6.2484,
+    -162.6299
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1
+   ],
+   "prop": 1
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskclutter.mdl",
+   "at": [
+    165.9446,
+    6.2484,
+    -165.4683
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.663,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    2
+   ],
+   "prop": 2
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskscreen.mdl",
+   "at": [
+    165.8112,
+    6.2484,
+    -165.354
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    3
+   ],
+   "prop": 3
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskclutter.mdl",
+   "at": [
+    156.5339,
+    6.2484,
+    -162.4965
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.663,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    4
+   ],
+   "prop": 4
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskscreen.mdl",
+   "at": [
+    156.6672,
+    6.2484,
+    -162.6489
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    5
+   ],
+   "prop": 5
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskclutter.mdl",
+   "at": [
+    156.5339,
+    6.2484,
+    -165.4683
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.663,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    6
+   ],
+   "prop": 6
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskscreen.mdl",
+   "at": [
+    156.4005,
+    6.2484,
+    -165.3159
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    7
+   ],
+   "prop": 7
+  },
+  {
+   "model": "models/unioncity2/props_furniture/officedesk_small.mdl",
+   "at": [
+    -18.1356,
+    17.526,
+    -90.8304
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.574,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    9
+   ],
+   "prop": 9
+  },
+  {
+   "model": "models/unioncity2/props_furniture/officedesk_small.mdl",
+   "at": [
+    -10.1346,
+    17.526,
+    -87.2871
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.574,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    11
+   ],
+   "prop": 11
+  },
+  {
+   "model": "models/unioncity2/props_furniture/officedesk_big.mdl",
+   "at": [
+    -11.0871,
+    17.526,
+    -91.6305
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.052,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    13
+   ],
+   "prop": 13
+  },
+  {
+   "model": "models/unioncity2/props_furniture/officedesk_small.mdl",
+   "at": [
+    -18.0594,
+    17.526,
+    -91.9734
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.574,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    14
+   ],
+   "prop": 14
+  },
+  {
+   "model": "models/unioncity2/props_furniture/officedesk_big.mdl",
+   "at": [
+    -15.0876,
+    22.86,
+    -87.8967
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.052,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    17
+   ],
+   "prop": 17
+  },
+  {
+   "model": "models/unioncity2/props_furniture/officedesk_small.mdl",
+   "at": [
+    -18.0213,
+    22.86,
+    -93.6117
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.574,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    19
+   ],
+   "prop": 19
+  },
+  {
+   "model": "models/unioncity2/props_furniture/officedesk_small.mdl",
+   "at": [
+    -11.3538,
+    22.86,
+    -91.2495
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.574,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    20
+   ],
+   "prop": 20
+  },
+  {
+   "model": "models/unioncity2/props_furniture/officedesk_small.mdl",
+   "at": [
+    -10.5156,
+    22.86,
+    -87.3252
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.574,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    22
+   ],
+   "prop": 22
+  },
+  {
+   "model": "models/unioncity2/props_furniture/officedesk_big.mdl",
+   "at": [
+    -11.5443,
+    22.8648,
+    -96.1644
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.052,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    24
+   ],
+   "prop": 24
+  },
+  {
+   "model": "models/unioncity2/props_furniture/officedesk_big.mdl",
+   "at": [
+    -27.8892,
+    17.526,
+    -87.8967
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.052,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    26
+   ],
+   "prop": 26
+  },
+  {
+   "model": "models/unioncity2/props_furniture/officedesk_small.mdl",
+   "at": [
+    -28.0035,
+    17.526,
+    -90.8304
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.574,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    27
+   ],
+   "prop": 27
+  },
+  {
+   "model": "models/unioncity2/props_furniture/officedesk_small.mdl",
+   "at": [
+    -27.9273,
+    17.526,
+    -92.0115
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.574,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    29
+   ],
+   "prop": 29
+  },
+  {
+   "model": "models/unioncity2/props_furniture/officedesk_small.mdl",
+   "at": [
+    -36.3474,
+    17.526,
+    -87.2871
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.574,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    31
+   ],
+   "prop": 31
+  },
+  {
+   "model": "models/unioncity2/props_furniture/officedesk_big.mdl",
+   "at": [
+    -35.5473,
+    17.526,
+    -91.5924
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.052,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    34
+   ],
+   "prop": 34
+  },
+  {
+   "model": "models/unioncity2/props_furniture/officedesk_big.mdl",
+   "at": [
+    -31.242,
+    22.86,
+    -88.7349
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.052,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    35
+   ],
+   "prop": 35
+  },
+  {
+   "model": "models/unioncity2/props_furniture/officedesk_small.mdl",
+   "at": [
+    -28.4226,
+    22.86,
+    -93.5736
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.574,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    37
+   ],
+   "prop": 37
+  },
+  {
+   "model": "models/unioncity2/props_furniture/officedesk_small.mdl",
+   "at": [
+    -35.052,
+    22.86,
+    -91.2114
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.574,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    38
+   ],
+   "prop": 38
+  },
+  {
+   "model": "models/unioncity2/props_furniture/officedesk_small.mdl",
+   "at": [
+    -36.2712,
+    22.86,
+    -87.2871
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.574,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    40
+   ],
+   "prop": 40
+  },
+  {
+   "model": "models/unioncity2/props_furniture/officedesk_big.mdl",
+   "at": [
+    -34.7853,
+    22.8648,
+    -96.3549
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.052,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    42
+   ],
+   "prop": 42
+  },
+  {
+   "model": "models/uc/props_fastfood/snack_machine_01a.mdl",
+   "at": [
+    -108.3183,
+    -0.4527,
+    -24.384
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.8,
+   "stretch": 1.35,
+   "stand_in": "arcade/vending-machine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    75
+   ],
+   "prop": 75
+  },
+  {
+   "model": "models/unioncity2/props_furniture/motel_bed.mdl",
+   "at": [
+    -95.1167,
+    1.5288,
+    -26.289
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.388,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    76
+   ],
+   "prop": 76
+  },
+  {
+   "model": "models/unioncity2/props_furniture/motel_bed.mdl",
+   "at": [
+    -95.1167,
+    -1.824,
+    -26.289
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.388,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    77
+   ],
+   "prop": 77
+  },
+  {
+   "model": "models/unioncity2/props_furniture/motel_bed.mdl",
+   "at": [
+    -85.0011,
+    -1.824,
+    -26.2128
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.388,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    78
+   ],
+   "prop": 78
+  },
+  {
+   "model": "models/unioncity2/props_furniture/motel_bed.mdl",
+   "at": [
+    -85.0011,
+    1.5288,
+    -26.2128
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.388,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    79
+   ],
+   "prop": 79
+  },
+  {
+   "model": "models/unioncity2/props_furniture/motel_bed.mdl",
+   "at": [
+    -77.705,
+    -1.824,
+    -26.2319
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.388,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    80
+   ],
+   "prop": 80
+  },
+  {
+   "model": "models/unioncity2/props_furniture/motel_bed.mdl",
+   "at": [
+    -77.705,
+    1.5288,
+    -26.4605
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.388,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    81
+   ],
+   "prop": 81
+  },
+  {
+   "model": "models/unioncity2/props_furniture/motel_bed.mdl",
+   "at": [
+    -70.4088,
+    1.5288,
+    -26.4795
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.388,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    82
+   ],
+   "prop": 82
+  },
+  {
+   "model": "models/unioncity2/props_furniture/motel_bed.mdl",
+   "at": [
+    -70.4088,
+    -1.824,
+    -26.4795
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.388,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    83
+   ],
+   "prop": 83
+  },
+  {
+   "model": "models/unioncity2/props_furniture/motel_bed.mdl",
+   "at": [
+    -65.132,
+    -1.824,
+    -20.1359
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.388,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    84
+   ],
+   "prop": 84
+  },
+  {
+   "model": "models/unioncity2/props_furniture/motel_bed.mdl",
+   "at": [
+    -65.132,
+    1.5288,
+    -20.1359
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.388,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    85
+   ],
+   "prop": 85
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    244.2972,
+    -5.4864,
+    242.0112
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    86
+   ],
+   "prop": 95
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    239.3442,
+    -5.4626,
+    242.4684
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    87
+   ],
+   "prop": 96
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_desk.mdl",
+   "at": [
+    242.4684,
+    -5.4626,
+    238.3155
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.974,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    88
+   ],
+   "prop": 97
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    69.2658,
+    3.8148,
+    -206.9973
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    90
+   ],
+   "prop": 100
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -28.5371,
+    3.2052,
+    -258.1656
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    91
+   ],
+   "prop": 101
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -48.0443,
+    3.2052,
+    -258.1656
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    92
+   ],
+   "prop": 102
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -79.2099,
+    3.2195,
+    -259.0609
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    93
+   ],
+   "prop": 103
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -78.8098,
+    3.21,
+    -210.293
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    94
+   ],
+   "prop": 104
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -98.3171,
+    3.21,
+    -210.293
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    95
+   ],
+   "prop": 105
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -98.7171,
+    3.2242,
+    -259.0609
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    96
+   ],
+   "prop": 106
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -121.7105,
+    3.048,
+    -260.7183
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    130
+   ],
+   "prop": 138
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -121.7105,
+    3.048,
+    -209.8929
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    131
+   ],
+   "prop": 139
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_b.mdl",
+   "at": [
+    -15.0686,
+    2.6146,
+    -220.7895
+   ],
+   "yaw": 165.0,
+   "scale": 1.0,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    152
+   ],
+   "prop": 179
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_b.mdl",
+   "at": [
+    -16.2497,
+    2.6146,
+    -222.6183
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    153
+   ],
+   "prop": 180
+  },
+  {
+   "model": "models/unioncity2/props_fastfood/kitchen_fridge02.mdl",
+   "at": [
+    18.5166,
+    3.2052,
+    -213.4362
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.972,
+   "stretch": 1.35,
+   "stand_in": "fridge",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    157
+   ],
+   "prop": 184
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    186.0804,
+    1.8336,
+    -24.384
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    161
+   ],
+   "prop": 188
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    186.1185,
+    1.8336,
+    -27.8511
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    162
+   ],
+   "prop": 189
+  },
+  {
+   "model": "models/unioncity2/props_furniture/wooden_chair.mdl",
+   "at": [
+    99.8982,
+    2.7623,
+    -154.4574
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.962,
+   "stretch": 1.35,
+   "stand_in": "chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    184
+   ],
+   "prop": 193
+  },
+  {
+   "model": "models/unioncity2/props_furniture/wooden_chair.mdl",
+   "at": [
+    98.9267,
+    2.7623,
+    -154.4574
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.962,
+   "stretch": 1.35,
+   "stand_in": "chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    185
+   ],
+   "prop": 194
+  },
+  {
+   "model": "models/unioncity2/props_furniture/wooden_chair.mdl",
+   "at": [
+    100.3745,
+    2.7623,
+    -151.3522
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.962,
+   "stretch": 1.35,
+   "stand_in": "chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    186
+   ],
+   "prop": 195
+  },
+  {
+   "model": "models/unioncity2/props_furniture/wooden_chair.mdl",
+   "at": [
+    100.3745,
+    2.7623,
+    -150.3807
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.962,
+   "stretch": 1.35,
+   "stand_in": "chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    187
+   ],
+   "prop": 196
+  },
+  {
+   "model": "models/unioncity2/props_furniture/wooden_chair.mdl",
+   "at": [
+    97.917,
+    2.7623,
+    -151.238
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.962,
+   "stretch": 1.35,
+   "stand_in": "chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    188
+   ],
+   "prop": 197
+  },
+  {
+   "model": "models/unioncity2/props_furniture/wooden_chair.mdl",
+   "at": [
+    98.3933,
+    2.7623,
+    -151.7523
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.962,
+   "stretch": 1.35,
+   "stand_in": "chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    189
+   ],
+   "prop": 198
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskclutter.mdl",
+   "at": [
+    157.7721,
+    4.572,
+    -153.562
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.663,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    190
+   ],
+   "prop": 221
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskscreen.mdl",
+   "at": [
+    157.9245,
+    4.572,
+    -153.4478
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    191
+   ],
+   "prop": 222
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskclutter.mdl",
+   "at": [
+    158.6103,
+    4.572,
+    -153.5811
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.663,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    192
+   ],
+   "prop": 223
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskscreen.mdl",
+   "at": [
+    158.477,
+    4.572,
+    -153.7335
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    193
+   ],
+   "prop": 224
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskscreen.mdl",
+   "at": [
+    163.9634,
+    4.572,
+    -153.4668
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    194
+   ],
+   "prop": 225
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskclutter.mdl",
+   "at": [
+    163.811,
+    4.572,
+    -153.5811
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.663,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    195
+   ],
+   "prop": 226
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskclutter.mdl",
+   "at": [
+    162.8013,
+    4.572,
+    -147.5613
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.663,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    196
+   ],
+   "prop": 227
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskclutter.mdl",
+   "at": [
+    161.9631,
+    4.572,
+    -147.5422
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.663,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    197
+   ],
+   "prop": 228
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskscreen.mdl",
+   "at": [
+    162.668,
+    4.572,
+    -147.7137
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    198
+   ],
+   "prop": 229
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskscreen.mdl",
+   "at": [
+    162.1155,
+    4.572,
+    -147.428
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    199
+   ],
+   "prop": 230
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_chair.mdl",
+   "at": [
+    160.3248,
+    3.8148,
+    -133.5024
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.923,
+   "stretch": 1.35,
+   "stand_in": "chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    202
+   ],
+   "prop": 233
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskclutterb.mdl",
+   "at": [
+    149.2377,
+    4.6292,
+    -152.5143
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.833,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    213
+   ],
+   "prop": 235
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskscreen.mdl",
+   "at": [
+    149.0662,
+    4.6338,
+    -152.2476
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    214
+   ],
+   "prop": 236
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskclutterb.mdl",
+   "at": [
+    48.3108,
+    0.8192,
+    -95.3262
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.833,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    215
+   ],
+   "prop": 237
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskscreen.mdl",
+   "at": [
+    48.6156,
+    0.8192,
+    -95.1738
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    216
+   ],
+   "prop": 238
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/hospital_bed.mdl",
+   "at": [
+    153.543,
+    4.272,
+    -102.1842
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.97,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    217
+   ],
+   "prop": 239
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/hospital_bed.mdl",
+   "at": [
+    153.543,
+    4.272,
+    -99.4791
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.97,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    218
+   ],
+   "prop": 240
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/hospital_bed.mdl",
+   "at": [
+    153.543,
+    4.272,
+    -96.774
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.97,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    219
+   ],
+   "prop": 241
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/surgery_bed.mdl",
+   "at": [
+    142.0368,
+    9.6012,
+    -97.536
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.5,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    220
+   ],
+   "prop": 242
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskscreen.mdl",
+   "at": [
+    142.875,
+    5.0386,
+    -103.3844
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    221
+   ],
+   "prop": 243
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskclutterb.mdl",
+   "at": [
+    142.7036,
+    5.034,
+    -103.1177
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.833,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    222
+   ],
+   "prop": 244
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskclutterb.mdl",
+   "at": [
+    144.3609,
+    -0.3048,
+    -102.7176
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.833,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    223
+   ],
+   "prop": 245
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskscreen.mdl",
+   "at": [
+    144.1704,
+    -0.3048,
+    -102.4509
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    224
+   ],
+   "prop": 246
+  },
+  {
+   "model": "models/props/cs_office/chair_office_bigger.mdl",
+   "at": [
+    124.0155,
+    9.606,
+    -87.0585
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.131,
+   "stretch": 1.35,
+   "stand_in": "office_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    225
+   ],
+   "prop": 247
+  },
+  {
+   "model": "models/uc/props_unioncity/vault_table.mdl",
+   "at": [
+    -29.4132,
+    -5.334,
+    -56.7309
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.845,
+   "stretch": 2.5,
+   "stand_in": "table",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235
+   ],
+   "prop": 249
+  },
+  {
+   "model": "models/uc/props_unioncity/vault_table.mdl",
+   "at": [
+    -29.4132,
+    -5.334,
+    -64.8462
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.845,
+   "stretch": 2.5,
+   "stand_in": "table",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245
+   ],
+   "prop": 250
+  },
+  {
+   "model": "models/unioncity2/props_club/turntable.mdl",
+   "at": [
+    -146.5326,
+    4.8768,
+    -122.2439
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.338,
+   "stretch": 2.5,
+   "stand_in": "table",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260
+   ],
+   "prop": 262
+  },
+  {
+   "model": "models/uc/props_fastfood/snack_machine_01a.mdl",
+   "at": [
+    -146.9898,
+    0.0,
+    -135.5598
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.8,
+   "stretch": 1.35,
+   "stand_in": "arcade/vending-machine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    261
+   ],
+   "prop": 269
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskclutter.mdl",
+   "at": [
+    -142.2273,
+    1.2192,
+    -94.9084
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.663,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    282
+   ],
+   "prop": 272
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_deskscreen.mdl",
+   "at": [
+    -142.3797,
+    1.2259,
+    -95.0976
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    283
+   ],
+   "prop": 273
+  },
+  {
+   "model": "models/uc/props_fastfood/snack_machine_01a.mdl",
+   "at": [
+    136.1694,
+    14.6304,
+    -22.2123
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.8,
+   "stretch": 1.35,
+   "stand_in": "arcade/vending-machine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    284
+   ],
+   "prop": 274
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    87.0966,
+    -1.9764,
+    -39.7764
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    285
+   ],
+   "prop": 275
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    87.3252,
+    -1.7713,
+    -14.6685
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    286
+   ],
+   "prop": 276
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    87.4395,
+    -1.9764,
+    -23.622
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    287
+   ],
+   "prop": 277
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    76.4667,
+    -1.9764,
+    -43.5102
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    288
+   ],
+   "prop": 278
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    94.7547,
+    -1.9764,
+    -11.811
+   ],
+   "yaw": 285.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    289
+   ],
+   "prop": 279
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    80.8863,
+    -1.8922,
+    -15.3543
+   ],
+   "yaw": 285.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    290
+   ],
+   "prop": 280
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    81.3054,
+    -1.9764,
+    -33.2994
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    291
+   ],
+   "prop": 281
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -50.7873,
+    0.1572,
+    -114.0714
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    292
+   ],
+   "prop": 282
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -72.8005,
+    0.9192,
+    -113.5952
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    293
+   ],
+   "prop": 283
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -58.9026,
+    0.9192,
+    -124.0155
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    294
+   ],
+   "prop": 284
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -77.643,
+    -0.7572,
+    -74.6497
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    295
+   ],
+   "prop": 285
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -88.2015,
+    -0.7572,
+    -80.01
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    296
+   ],
+   "prop": 286
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -126.4539,
+    -0.5917,
+    -29.8704
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    297
+   ],
+   "prop": 287
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -176.2887,
+    0.0048,
+    -55.6641
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    298
+   ],
+   "prop": 288
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -178.6128,
+    0.0048,
+    -38.7858
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    299
+   ],
+   "prop": 289
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -165.333,
+    -0.7572,
+    -70.4749
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    300
+   ],
+   "prop": 290
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -124.4727,
+    -0.7572,
+    -71.5518
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    301
+   ],
+   "prop": 291
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -55.1307,
+    -1.824,
+    39.6621
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    302
+   ],
+   "prop": 292
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -19.05,
+    -1.9622,
+    -7.0104
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    303
+   ],
+   "prop": 293
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    36.9189,
+    -1.9717,
+    34.8615
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    304
+   ],
+   "prop": 294
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    107.3658,
+    -1.062,
+    -100.3173
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    305
+   ],
+   "prop": 295
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    107.3277,
+    -1.062,
+    -93.3831
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    306
+   ],
+   "prop": 296
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    28.9179,
+    -1.062,
+    -82.5246
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    307
+   ],
+   "prop": 297
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    21.1074,
+    -1.9764,
+    -65.1891
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    308
+   ],
+   "prop": 298
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    39.3573,
+    -1.062,
+    -82.5246
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    309
+   ],
+   "prop": 299
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -78.5113,
+    2.4432,
+    -136.9421
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    310
+   ],
+   "prop": 300
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -41.2242,
+    2.4432,
+    -195.9483
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    311
+   ],
+   "prop": 301
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    0.6589,
+    2.4432,
+    -263.6349
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    312
+   ],
+   "prop": 302
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -19.6977,
+    2.4432,
+    -192.3288
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    313
+   ],
+   "prop": 303
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    80.8863,
+    2.4432,
+    -143.256
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    314
+   ],
+   "prop": 304
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    85.0011,
+    2.4432,
+    -146.4183
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    315
+   ],
+   "prop": 305
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    71.4756,
+    2.4432,
+    -136.9314
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    316
+   ],
+   "prop": 306
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    21.9837,
+    1.224,
+    -145.3896
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    317
+   ],
+   "prop": 307
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    2.4765,
+    2.4432,
+    -142.3797
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    318
+   ],
+   "prop": 308
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -133.35,
+    -0.7572,
+    -56.769
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    319
+   ],
+   "prop": 309
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -2.8956,
+    2.4432,
+    -224.9424
+   ],
+   "yaw": 120.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    320
+   ],
+   "prop": 310
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -43.1483,
+    2.4432,
+    -241.2873
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    321
+   ],
+   "prop": 311
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -23.9459,
+    2.4432,
+    -241.0587
+   ],
+   "yaw": 300.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    322
+   ],
+   "prop": 312
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    50.8064,
+    2.4432,
+    -203.1683
+   ],
+   "yaw": 300.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    323
+   ],
+   "prop": 313
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -95.2119,
+    2.4432,
+    -240.9825
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    324
+   ],
+   "prop": 314
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -78.105,
+    2.4432,
+    -241.0778
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    325
+   ],
+   "prop": 315
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -118.8911,
+    2.4432,
+    -229.6478
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    326
+   ],
+   "prop": 316
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -77.1144,
+    2.4432,
+    -229.6097
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    327
+   ],
+   "prop": 317
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_trashcan.mdl",
+   "at": [
+    -95.8787,
+    2.4432,
+    -229.5906
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.901,
+   "stretch": 1.15,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "debris",
+    "mass": 60.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    328
+   ],
+   "prop": 318
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_desk.mdl",
+   "at": [
+    53.3781,
+    -8.5344,
+    -94.869
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.974,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    330
+   ],
+   "prop": 321
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-2_group1.mdl",
+   "at": [
+    164.7635,
+    5.4912,
+    -159.3533
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.142,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    332
+   ],
+   "prop": 323
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_chair.mdl",
+   "at": [
+    164.6111,
+    5.4912,
+    -162.5727
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.923,
+   "stretch": 1.35,
+   "stand_in": "chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    334
+   ],
+   "prop": 325
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-2_group1.mdl",
+   "at": [
+    164.7635,
+    5.4912,
+    -168.6116
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.142,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    336
+   ],
+   "prop": 327
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_chair.mdl",
+   "at": [
+    164.6111,
+    5.4912,
+    -165.3921
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.923,
+   "stretch": 1.35,
+   "stand_in": "chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    338
+   ],
+   "prop": 329
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-2_group1.mdl",
+   "at": [
+    157.715,
+    5.4912,
+    -159.3533
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.142,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    340
+   ],
+   "prop": 331
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_chair.mdl",
+   "at": [
+    157.8674,
+    5.4912,
+    -162.5727
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.923,
+   "stretch": 1.35,
+   "stand_in": "chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    342
+   ],
+   "prop": 333
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-2_group1.mdl",
+   "at": [
+    157.715,
+    5.4912,
+    -168.6116
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.142,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    344
+   ],
+   "prop": 335
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_chair.mdl",
+   "at": [
+    157.8674,
+    5.4912,
+    -165.3921
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.923,
+   "stretch": 1.35,
+   "stand_in": "chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    346
+   ],
+   "prop": 337
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    18.3642,
+    8.2296,
+    -58.9026
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    357
+   ],
+   "prop": 352
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    18.3642,
+    13.2588,
+    -58.9026
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    383
+   ],
+   "prop": 390
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    -90.4494,
+    1.524,
+    -25.6794
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    464
+   ],
+   "prop": 536
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    -90.4494,
+    -1.8288,
+    -25.6794
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    466
+   ],
+   "prop": 538
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    -75.057,
+    -1.8288,
+    -25.6794
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    468
+   ],
+   "prop": 540
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    -64.77,
+    1.524,
+    -15.4686
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    469
+   ],
+   "prop": 541
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    -82.3722,
+    1.524,
+    -25.6794
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    474
+   ],
+   "prop": 546
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    -89.6874,
+    1.524,
+    -25.6794
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    476
+   ],
+   "prop": 548
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    -89.6874,
+    -1.8288,
+    -25.6794
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    477
+   ],
+   "prop": 549
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    -75.057,
+    1.524,
+    -25.6794
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    480
+   ],
+   "prop": 552
+  },
+  {
+   "model": "models/furniture/keylocker.mdl",
+   "at": [
+    -67.3608,
+    -0.9144,
+    -1.8288
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    482
+   ],
+   "prop": 554
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-1_group2.mdl",
+   "at": [
+    -65.4558,
+    -1.6716,
+    -6.0198
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.85,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    483
+   ],
+   "prop": 555
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_desk.mdl",
+   "at": [
+    -117.1194,
+    -0.4524,
+    -30.9372
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.974,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    497
+   ],
+   "prop": 570
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-2_group1.mdl",
+   "at": [
+    -145.7706,
+    -0.6048,
+    -30.48
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.142,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    499
+   ],
+   "prop": 572
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -127.5588,
+    -0.6048,
+    -28.9751
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    500
+   ],
+   "prop": 573
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_b.mdl",
+   "at": [
+    -128.5875,
+    -0.6048,
+    -26.6319
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    501
+   ],
+   "prop": 574
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_dumpster.mdl",
+   "at": [
+    -46.3479,
+    0.1572,
+    -112.5855
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.762,
+   "stretch": 2.5,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 575
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_dumpster.mdl",
+   "at": [
+    -1.8867,
+    2.4432,
+    -141.1224
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.762,
+   "stretch": 2.5,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 576
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_dumpster.mdl",
+   "at": [
+    66.6137,
+    2.4432,
+    -139.9992
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.762,
+   "stretch": 2.5,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 577
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_dumpster.mdl",
+   "at": [
+    89.4207,
+    -1.9764,
+    -36.5181
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.762,
+   "stretch": 2.5,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 578
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_dumpster.mdl",
+   "at": [
+    -122.7153,
+    -0.6048,
+    -30.4983
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.762,
+   "stretch": 2.5,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 579
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_dumpster.mdl",
+   "at": [
+    -12.0975,
+    -1.9764,
+    -12.954
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.762,
+   "stretch": 2.5,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 580
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_dumpster.mdl",
+   "at": [
+    27.5844,
+    -1.062,
+    -78.7344
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.762,
+   "stretch": 2.5,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 581
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_dumpster.mdl",
+   "at": [
+    68.6493,
+    -2.6156,
+    23.5839
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.762,
+   "stretch": 2.5,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 589
+  },
+  {
+   "model": "models/unioncity2/props_street/alley_dumpster.mdl",
+   "at": [
+    -79.4583,
+    -0.7572,
+    -76.4286
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.762,
+   "stretch": 2.5,
+   "stand_in": "tree",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 591
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_desk.mdl",
+   "at": [
+    -15.3924,
+    -1.824,
+    -1.3716
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.974,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    514
+   ],
+   "prop": 595
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-1_group2.mdl",
+   "at": [
+    -18.669,
+    -1.824,
+    -1.2192
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.85,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    515
+   ],
+   "prop": 596
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_desk.mdl",
+   "at": [
+    -46.7106,
+    0.462,
+    -124.0917
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.974,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    517
+   ],
+   "prop": 598
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    -43.2054,
+    3.2052,
+    -259.6515
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    610
+   ],
+   "prop": 753
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    -73.6854,
+    3.229,
+    -259.3086
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    618
+   ],
+   "prop": 765
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    -82.3912,
+    3.2052,
+    -212.3885
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    624
+   ],
+   "prop": 776
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    -101.8985,
+    3.2052,
+    -212.3885
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    632
+   ],
+   "prop": 798
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    -93.1926,
+    3.229,
+    -259.3086
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    642
+   ],
+   "prop": 814
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    -82.3722,
+    -1.8288,
+    -25.6794
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    654
+   ],
+   "prop": 827
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    -64.7643,
+    -1.824,
+    -15.4686
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    663
+   ],
+   "prop": 836
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_desk.mdl",
+   "at": [
+    86.3346,
+    -0.9096,
+    -45.4914
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.974,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    669
+   ],
+   "prop": 849
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_desk.mdl",
+   "at": [
+    102.7938,
+    -0.9096,
+    -93.4212
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.974,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    670
+   ],
+   "prop": 854
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_desk.mdl",
+   "at": [
+    102.7938,
+    -0.9096,
+    -102.87
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.974,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    673
+   ],
+   "prop": 857
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_desk.mdl",
+   "at": [
+    69.1896,
+    0.3096,
+    -131.1402
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.974,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    675
+   ],
+   "prop": 863
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_desk.mdl",
+   "at": [
+    30.0228,
+    0.3096,
+    -138.4935
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.974,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    676
+   ],
+   "prop": 867
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_desk.mdl",
+   "at": [
+    10.9728,
+    0.3096,
+    -142.1511
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.974,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    680
+   ],
+   "prop": 873
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    -111.7664,
+    3.048,
+    -258.8705
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    694
+   ],
+   "prop": 895
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    -111.7664,
+    3.048,
+    -211.7408
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    699
+   ],
+   "prop": 904
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    21.8694,
+    1.0668,
+    -84.7725
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    823
+   ],
+   "prop": 1039
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    21.8694,
+    4.2672,
+    -84.7725
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    827
+   ],
+   "prop": 1043
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    21.8694,
+    7.4676,
+    -84.7725
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    828
+   ],
+   "prop": 1044
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    21.8694,
+    10.668,
+    -84.7725
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    829
+   ],
+   "prop": 1045
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_desk.mdl",
+   "at": [
+    32.1564,
+    -1.824,
+    37.3761
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.974,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    862
+   ],
+   "prop": 1104
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_desk.mdl",
+   "at": [
+    -125.8062,
+    -0.6048,
+    -67.5132
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.974,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    885
+   ],
+   "prop": 1128
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_b.mdl",
+   "at": [
+    72.39,
+    2.5956,
+    -161.925
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    897
+   ],
+   "prop": 1140
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_desk.mdl",
+   "at": [
+    2.9718,
+    2.5908,
+    -270.9672
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.974,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    921
+   ],
+   "prop": 1172
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    5.9436,
+    2.5908,
+    -271.3482
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    922
+   ],
+   "prop": 1173
+  },
+  {
+   "model": "models/uc/props_fastfood/trashbin.mdl",
+   "at": [
+    23.5267,
+    3.2052,
+    -209.7596
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.969,
+   "stretch": 1.35,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "debris",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    928
+   ],
+   "prop": 1181
+  },
+  {
+   "model": "models/props_unique/airport/trash_bin1.mdl",
+   "at": [
+    24.4602,
+    3.2004,
+    -209.7786
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.888,
+   "stretch": 1.35,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "debris",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    929
+   ],
+   "prop": 1182
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    93.4212,
+    2.5908,
+    -143.7132
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1013
+   ],
+   "prop": 1269
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    94.1832,
+    -1.7478,
+    -141.4272
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1017
+   ],
+   "prop": 1273
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    94.1832,
+    -1.7478,
+    -135.7884
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1018
+   ],
+   "prop": 1274
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    153.6192,
+    3.81,
+    -148.5138
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1019
+   ],
+   "prop": 1275
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-2_group1.mdl",
+   "at": [
+    163.2395,
+    -2.286,
+    -140.4557
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.142,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1020
+   ],
+   "prop": 1276
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_desk.mdl",
+   "at": [
+    161.3916,
+    3.8148,
+    -133.5024
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.974,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1022
+   ],
+   "prop": 1279
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_chair.mdl",
+   "at": [
+    157.7912,
+    3.81,
+    -152.3238
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.923,
+   "stretch": 1.35,
+   "stand_in": "chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1129
+   ],
+   "prop": 1320
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_chair.mdl",
+   "at": [
+    158.5913,
+    3.81,
+    -152.3428
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.923,
+   "stretch": 1.35,
+   "stand_in": "chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1130
+   ],
+   "prop": 1321
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_chair.mdl",
+   "at": [
+    163.83,
+    3.81,
+    -152.3428
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.923,
+   "stretch": 1.35,
+   "stand_in": "chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1131
+   ],
+   "prop": 1322
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_chair.mdl",
+   "at": [
+    162.7823,
+    3.81,
+    -148.8186
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.923,
+   "stretch": 1.35,
+   "stand_in": "chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1132
+   ],
+   "prop": 1323
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_chair.mdl",
+   "at": [
+    161.9822,
+    3.81,
+    -148.7996
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.923,
+   "stretch": 1.35,
+   "stand_in": "chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1133
+   ],
+   "prop": 1324
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    148.209,
+    3.81,
+    -148.5138
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1140
+   ],
+   "prop": 1331
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    155.829,
+    3.81,
+    -147.7518
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1141
+   ],
+   "prop": 1332
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-2_group2.mdl",
+   "at": [
+    158.115,
+    5.4912,
+    -172.5168
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.147,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1144
+   ],
+   "prop": 1342
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    164.1348,
+    5.4912,
+    -170.6118
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1145
+   ],
+   "prop": 1343
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_b.mdl",
+   "at": [
+    159.1437,
+    5.4912,
+    -169.6212
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1146
+   ],
+   "prop": 1344
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    162.4203,
+    5.4864,
+    -161.2011
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1147
+   ],
+   "prop": 1345
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    160.1724,
+    5.4864,
+    -166.7256
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1150
+   ],
+   "prop": 1348
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    161.0868,
+    3.81,
+    -139.2555
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1158
+   ],
+   "prop": 1356
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    168.9735,
+    3.81,
+    -139.2555
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1161
+   ],
+   "prop": 1359
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    164.7444,
+    3.81,
+    -136.4361
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1163
+   ],
+   "prop": 1361
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    171.1833,
+    3.81,
+    -139.2555
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1164
+   ],
+   "prop": 1362
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_desk.mdl",
+   "at": [
+    164.6682,
+    3.8148,
+    -134.0358
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.974,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1165
+   ],
+   "prop": 1363
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    151.9428,
+    3.81,
+    -139.1412
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1170
+   ],
+   "prop": 1368
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    147.9804,
+    3.81,
+    -139.1412
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1171
+   ],
+   "prop": 1369
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    154.8765,
+    3.81,
+    -138.9698
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1172
+   ],
+   "prop": 1370
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    154.8956,
+    3.81,
+    -136.8171
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1173
+   ],
+   "prop": 1371
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    151.9428,
+    3.81,
+    -141.6177
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1174
+   ],
+   "prop": 1372
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    147.9804,
+    3.81,
+    -141.6177
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1175
+   ],
+   "prop": 1373
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    147.9804,
+    3.81,
+    -143.1417
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1176
+   ],
+   "prop": 1374
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    151.9428,
+    3.81,
+    -143.1417
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1177
+   ],
+   "prop": 1375
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    25.0317,
+    -1.8288,
+    -52.1589
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1187
+   ],
+   "prop": 1386
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-2_group1.mdl",
+   "at": [
+    65.2653,
+    0.0048,
+    -88.2396
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.142,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1239
+   ],
+   "prop": 1444
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    62.8269,
+    0.0,
+    -93.726
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1242
+   ],
+   "prop": 1447
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-2_group1.mdl",
+   "at": [
+    65.2653,
+    0.0048,
+    -104.394
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.142,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1245
+   ],
+   "prop": 1450
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    62.8269,
+    0.0,
+    -98.9076
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1247
+   ],
+   "prop": 1452
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-2_group1.mdl",
+   "at": [
+    62.484,
+    4.2672,
+    -99.7268
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.142,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1255
+   ],
+   "prop": 1460
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    61.5887,
+    4.272,
+    -93.0974
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1256
+   ],
+   "prop": 1461
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    55.6451,
+    0.0,
+    -105.0988
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1260
+   ],
+   "prop": 1465
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    62.484,
+    0.0,
+    -94.8309
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1262
+   ],
+   "prop": 1467
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    53.4543,
+    0.0,
+    -105.0988
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1264
+   ],
+   "prop": 1469
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    51.9684,
+    0.0,
+    -87.4967
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1267
+   ],
+   "prop": 1472
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_waitingbench.mdl",
+   "at": [
+    55.6451,
+    0.0,
+    -87.4967
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.139,
+   "stretch": 2.5,
+   "stand_in": "bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    1268
+   ],
+   "prop": 1473
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/medical_cabinet.mdl",
+   "at": [
+    128.8351,
+    5.5245,
+    -95.0024
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1279
+   ],
+   "prop": 1484
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/medical_cabinet.mdl",
+   "at": [
+    132.6833,
+    5.5245,
+    -91.9544
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1281
+   ],
+   "prop": 1486
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/medical_cabinet.mdl",
+   "at": [
+    144.0752,
+    5.5245,
+    -95.4977
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1282
+   ],
+   "prop": 1487
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/medical_cabinet.mdl",
+   "at": [
+    147.3136,
+    5.5245,
+    -91.9544
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1283
+   ],
+   "prop": 1488
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/medical_cabinet.mdl",
+   "at": [
+    139.9985,
+    5.5245,
+    -91.9544
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1284
+   ],
+   "prop": 1489
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-1_group2.mdl",
+   "at": [
+    140.1318,
+    4.272,
+    -102.089
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.85,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1289
+   ],
+   "prop": 1499
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/medical_cabinet.mdl",
+   "at": [
+    144.38,
+    10.7442,
+    -95.8406
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1293
+   ],
+   "prop": 1503
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-1_group2.mdl",
+   "at": [
+    144.2085,
+    -1.062,
+    -104.9274
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.85,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1304
+   ],
+   "prop": 1514
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-2_group2.mdl",
+   "at": [
+    142.113,
+    -1.062,
+    -104.9274
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.147,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1305
+   ],
+   "prop": 1515
+  },
+  {
+   "model": "models/props_unique/hospital/exam_table.mdl",
+   "at": [
+    125.6919,
+    9.6012,
+    -93.0021
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.319,
+   "stretch": 2.5,
+   "stand_in": "table",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1342,
+    1343,
+    1344,
+    1345,
+    1346,
+    1347,
+    1348,
+    1349,
+    1350,
+    1351
+   ],
+   "prop": 1552
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-2_group2.mdl",
+   "at": [
+    122.0915,
+    9.606,
+    -90.3351
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.147,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1352
+   ],
+   "prop": 1553
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    18.3642,
+    3.2004,
+    -58.9026
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1367
+   ],
+   "prop": 1570
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-1_group2.mdl",
+   "at": [
+    -22.2504,
+    -1.9764,
+    -56.007
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.85,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1440
+   ],
+   "prop": 1624
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-2_group1.mdl",
+   "at": [
+    -14.0589,
+    -1.9812,
+    -57.4167
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.142,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1441
+   ],
+   "prop": 1625
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-2b.mdl",
+   "at": [
+    -30.8229,
+    -1.9812,
+    -97.0026
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.114,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1473
+   ],
+   "prop": 1663
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-2b.mdl",
+   "at": [
+    -30.8229,
+    -1.9812,
+    -98.1075
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.114,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1474
+   ],
+   "prop": 1664
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_b.mdl",
+   "at": [
+    -150.5712,
+    -0.4572,
+    -118.4339
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1502
+   ],
+   "prop": 1694
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_b.mdl",
+   "at": [
+    -150.5712,
+    -0.4572,
+    -121.1199
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1503
+   ],
+   "prop": 1695
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_b.mdl",
+   "at": [
+    -142.0368,
+    -0.4572,
+    -118.4529
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1504
+   ],
+   "prop": 1696
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_b.mdl",
+   "at": [
+    -142.0368,
+    -0.4572,
+    -121.139
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1505
+   ],
+   "prop": 1697
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -155.6004,
+    0.0,
+    -107.4039
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1529
+   ],
+   "prop": 1723
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_b.mdl",
+   "at": [
+    -154.0383,
+    0.0,
+    -105.3084
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1530
+   ],
+   "prop": 1724
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_b.mdl",
+   "at": [
+    -138.5697,
+    0.0,
+    -105.3084
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1531
+   ],
+   "prop": 1725
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -137.0076,
+    0.0,
+    -107.4039
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1532
+   ],
+   "prop": 1726
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -138.3792,
+    0.6096,
+    -95.5548
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1543
+   ],
+   "prop": 1737
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -154.2288,
+    4.272,
+    -128.7018
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1545
+   ],
+   "prop": 1740
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -150.4188,
+    4.272,
+    -128.7018
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1546
+   ],
+   "prop": 1741
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -142.2273,
+    4.272,
+    -128.6637
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1548
+   ],
+   "prop": 1743
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -138.4173,
+    4.272,
+    -128.6637
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1549
+   ],
+   "prop": 1744
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -134.6454,
+    4.272,
+    -122.7201
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1551
+   ],
+   "prop": 1746
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -134.6454,
+    4.272,
+    -118.9101
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1552
+   ],
+   "prop": 1747
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -157.9245,
+    4.272,
+    -122.7201
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1553
+   ],
+   "prop": 1748
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -157.9245,
+    4.272,
+    -118.9101
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1554
+   ],
+   "prop": 1749
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -142.5321,
+    4.2672,
+    -98.2599
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1558
+   ],
+   "prop": 1753
+  },
+  {
+   "model": "models/props_map_structures/lawfirm/furniture/filing_cabinet-2b.mdl",
+   "at": [
+    -150.3426,
+    4.272,
+    -98.1837
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.114,
+   "stretch": 2.5,
+   "stand_in": "cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1559
+   ],
+   "prop": 1754
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -146.9136,
+    4.2672,
+    -102.2604
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1561
+   ],
+   "prop": 1757
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -129.54,
+    4.1196,
+    -114.1095
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1562
+   ],
+   "prop": 1759
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -127.1016,
+    4.1196,
+    -114.1095
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1563
+   ],
+   "prop": 1760
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -163.068,
+    4.1196,
+    -114.1095
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1564
+   ],
+   "prop": 1762
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    -165.5064,
+    4.1196,
+    -114.1095
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1565
+   ],
+   "prop": 1763
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_b.mdl",
+   "at": [
+    126.6825,
+    14.6352,
+    -10.0203
+   ],
+   "yaw": 60.0,
+   "scale": 1.0,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1570
+   ],
+   "prop": 1771
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    126.4158,
+    14.6352,
+    -14.1351
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1572
+   ],
+   "prop": 1773
+  },
+  {
+   "model": "models/unioncity2/props_furniture/motel_bed.mdl",
+   "at": [
+    129.9591,
+    14.6352,
+    -8.8392
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.388,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1573
+   ],
+   "prop": 1774
+  },
+  {
+   "model": "models/unioncity2/props_furniture/motel_bed.mdl",
+   "at": [
+    143.4084,
+    14.6352,
+    -43.9674
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.388,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1576
+   ],
+   "prop": 1778
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_b.mdl",
+   "at": [
+    137.5029,
+    14.6352,
+    -39.8526
+   ],
+   "yaw": 45.0,
+   "scale": 1.0,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1580
+   ],
+   "prop": 1784
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_b.mdl",
+   "at": [
+    137.6172,
+    14.6352,
+    -44.5389
+   ],
+   "yaw": 315.0,
+   "scale": 1.0,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1581
+   ],
+   "prop": 1785
+  },
+  {
+   "model": "models/unioncity2/props_furniture/motel_bed.mdl",
+   "at": [
+    141.1224,
+    2.4432,
+    -37.7952
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.388,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1584
+   ],
+   "prop": 1795
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_b.mdl",
+   "at": [
+    137.903,
+    2.4432,
+    -38.2524
+   ],
+   "yaw": 315.0,
+   "scale": 1.0,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1587
+   ],
+   "prop": 1798
+  },
+  {
+   "model": "models/unioncity2/props_furniture/motel_bed.mdl",
+   "at": [
+    143.1798,
+    2.4432,
+    -40.5384
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.388,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1588
+   ],
+   "prop": 1800
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_b.mdl",
+   "at": [
+    142.9893,
+    2.4432,
+    -44.7675
+   ],
+   "yaw": 315.0,
+   "scale": 1.0,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1593
+   ],
+   "prop": 1807
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_b.mdl",
+   "at": [
+    142.9893,
+    8.5392,
+    -44.7675
+   ],
+   "yaw": 315.0,
+   "scale": 1.0,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1594
+   ],
+   "prop": 1810
+  },
+  {
+   "model": "models/unioncity2/props_furniture/motel_bed.mdl",
+   "at": [
+    143.1798,
+    8.5392,
+    -40.5384
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.388,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1596
+   ],
+   "prop": 1813
+  },
+  {
+   "model": "models/unioncity2/props_furniture/motel_bed.mdl",
+   "at": [
+    141.1224,
+    8.5392,
+    -37.7952
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.388,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1600
+   ],
+   "prop": 1818
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_b.mdl",
+   "at": [
+    137.903,
+    8.5392,
+    -38.2524
+   ],
+   "yaw": 315.0,
+   "scale": 1.0,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1601
+   ],
+   "prop": 1819
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    135.4265,
+    -1.824,
+    -40.3098
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1606
+   ],
+   "prop": 1826
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    135.4646,
+    -1.824,
+    -36.5379
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1608
+   ],
+   "prop": 1828
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    140.2461,
+    -1.824,
+    -28.8036
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1609
+   ],
+   "prop": 1829
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    144.018,
+    -1.824,
+    -28.8417
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1611
+   ],
+   "prop": 1831
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    137.4839,
+    2.4384,
+    -21.1836
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1612
+   ],
+   "prop": 1832
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    137.4648,
+    2.4384,
+    -28.8036
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1613
+   ],
+   "prop": 1833
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    141.5034,
+    8.5344,
+    -26.1366
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1614
+   ],
+   "prop": 1834
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_a.mdl",
+   "at": [
+    146.4945,
+    14.6304,
+    -27.5844
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.472,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    1616
+   ],
+   "prop": 1836
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_lantern.mdl",
+   "at": [
+    139.5222,
+    4.572,
+    -153.3144
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.373,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    1701
+   ],
+   "prop": 1943
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_lantern.mdl",
+   "at": [
+    139.5222,
+    4.572,
+    -147.828
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.373,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    1702
+   ],
+   "prop": 1944
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_lantern.mdl",
+   "at": [
+    145.8468,
+    5.9436,
+    -153.3144
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.373,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    1703
+   ],
+   "prop": 1945
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_lantern.mdl",
+   "at": [
+    145.8468,
+    5.9436,
+    -147.828
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.373,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    1704
+   ],
+   "prop": 1946
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_lantern.mdl",
+   "at": [
+    118.5672,
+    6.1008,
+    -150.2664
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.373,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    1705
+   ],
+   "prop": 1947
+  },
+  {
+   "model": "models/unioncity2/props_unioncity/pd_lantern.mdl",
+   "at": [
+    118.5672,
+    6.1008,
+    -139.9032
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.373,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    1706
+   ],
+   "prop": 1948
+  },
+  {
+   "model": "models/unioncity2/props_alley/dumpster3.mdl",
+   "at": [
+    79.1718,
+    -1.9764,
+    -33.6042
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.528,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1708
+   ],
+   "prop": 1950
+  },
+  {
+   "model": "models/themask/sbmp/env_objects/trash/dumpster_a_sg.mdl",
+   "at": [
+    75.1332,
+    -1.976,
+    -40.6718
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.71,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1711
+   ],
+   "prop": 1953
+  },
+  {
+   "model": "models/themask/sbmp/env_objects/trash/dumpster_a_sg.mdl",
+   "at": [
+    87.3633,
+    -1.8669,
+    -13.335
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.71,
+   "skin": 2,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1714
+   ],
+   "prop": 1956
+  },
+  {
+   "model": "models/themask/sbmp/env_objects/trash/dumpster_a_sg.mdl",
+   "at": [
+    83.7057,
+    -1.905,
+    0.2286
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.71,
+   "skin": 1,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1717
+   ],
+   "prop": 1959
+  },
+  {
+   "model": "models/themask/sbmp/env_objects/trash/dumpster_a_sg.mdl",
+   "at": [
+    -69.6849,
+    0.9196,
+    -126.4158
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.71,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1724
+   ],
+   "prop": 1969
+  },
+  {
+   "model": "models/unioncity2/props_alley/dumpster3.mdl",
+   "at": [
+    -72.4662,
+    0.9196,
+    -125.0823
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.528,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1725
+   ],
+   "prop": 1970
+  },
+  {
+   "model": "models/unioncity2/props_alley/dumpster3.mdl",
+   "at": [
+    -75.4761,
+    -0.7572,
+    -71.4375
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.528,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1730
+   ],
+   "prop": 1975
+  },
+  {
+   "model": "models/unioncity2/props_alley/dumpster2.mdl",
+   "at": [
+    -168.9735,
+    0.0052,
+    -52.9971
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.528,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1735
+   ],
+   "prop": 1980
+  },
+  {
+   "model": "models/themask/sbmp/env_objects/trash/dumpster_a_sg.mdl",
+   "at": [
+    -168.7068,
+    0.0052,
+    -50.4825
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.71,
+   "skin": 2,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1736
+   ],
+   "prop": 1981
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_desk.mdl",
+   "at": [
+    -169.2402,
+    3.6624,
+    -58.9788
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.974,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1744
+   ],
+   "prop": 1989
+  },
+  {
+   "model": "models/themask/sbmp/env_objects/trash/dumpster_a_sg.mdl",
+   "at": [
+    -182.4609,
+    0.0,
+    -36.0045
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.71,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1745
+   ],
+   "prop": 1990
+  },
+  {
+   "model": "models/unioncity2/props_alley/dumpster1.mdl",
+   "at": [
+    -182.1561,
+    0.0,
+    -34.1376
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.528,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1746
+   ],
+   "prop": 1991
+  },
+  {
+   "model": "models/themask/sbmp/env_objects/trash/dumpster_a_sg.mdl",
+   "at": [
+    -165.3921,
+    -0.762,
+    -72.2376
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.71,
+   "skin": 2,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1750
+   ],
+   "prop": 1995
+  },
+  {
+   "model": "models/themask/sbmp/env_objects/trash/dumpster_a_sg.mdl",
+   "at": [
+    -16.2687,
+    -1.976,
+    -8.0772
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.71,
+   "skin": 2,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1757
+   ],
+   "prop": 2002
+  },
+  {
+   "model": "models/unioncity2/props_alley/dumpster3.mdl",
+   "at": [
+    27.5082,
+    -1.0616,
+    -80.6958
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.528,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1761
+   ],
+   "prop": 2006
+  },
+  {
+   "model": "models/themask/sbmp/env_objects/trash/dumpster_a_sg.mdl",
+   "at": [
+    22.3266,
+    -1.976,
+    -69.0753
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.71,
+   "skin": 1,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1763
+   ],
+   "prop": 2008
+  },
+  {
+   "model": "models/unioncity2/props_alley/trash_can.mdl",
+   "at": [
+    31.3944,
+    -1.9764,
+    -67.6656
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.846,
+   "stretch": 1.15,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "debris",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1765
+   ],
+   "prop": 2010
+  },
+  {
+   "model": "models/unioncity2/props_alley/dumpster3.mdl",
+   "at": [
+    -84.6201,
+    2.4432,
+    -137.541
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.528,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1766
+   ],
+   "prop": 2011
+  },
+  {
+   "model": "models/themask/sbmp/env_objects/trash/dumpster_a_sg.mdl",
+   "at": [
+    -39.8526,
+    2.4436,
+    -195.8721
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.71,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1769
+   ],
+   "prop": 2014
+  },
+  {
+   "model": "models/unioncity2/props_alley/dumpster1.mdl",
+   "at": [
+    0.4953,
+    2.4432,
+    -267.2715
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.528,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1770
+   ],
+   "prop": 2015
+  },
+  {
+   "model": "models/themask/sbmp/env_objects/trash/dumpster_a_sg.mdl",
+   "at": [
+    80.8863,
+    2.4436,
+    -146.8374
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.71,
+   "skin": 1,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1772
+   ],
+   "prop": 2017
+  },
+  {
+   "model": "models/unioncity2/props_alley/dumpster3.mdl",
+   "at": [
+    84.6582,
+    2.4436,
+    -145.2372
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.528,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1774
+   ],
+   "prop": 2019
+  },
+  {
+   "model": "models/themask/sbmp/env_objects/trash/dumpster_a_sg.mdl",
+   "at": [
+    84.8868,
+    2.4436,
+    -143.5608
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.71,
+   "skin": 2,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1775
+   ],
+   "prop": 2020
+  },
+  {
+   "model": "models/themask/sbmp/env_objects/trash/dumpster_a_sg.mdl",
+   "at": [
+    17.4879,
+    1.2192,
+    -143.256
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.71,
+   "skin": 2,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1781
+   ],
+   "prop": 2026
+  },
+  {
+   "model": "models/unioncity2/props_alley/dumpster2.mdl",
+   "at": [
+    17.7165,
+    1.2192,
+    -144.8943
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.528,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1782
+   ],
+   "prop": 2027
+  },
+  {
+   "model": "models/unioncity2/props_alley/dumpster2.mdl",
+   "at": [
+    0.0381,
+    2.4432,
+    -140.9319
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.528,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1785
+   ],
+   "prop": 2030
+  },
+  {
+   "model": "models/themask/sbmp/env_objects/trash/dumpster_a_sg.mdl",
+   "at": [
+    23.241,
+    1.2244,
+    -148.2852
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.71,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1791
+   ],
+   "prop": 2037
+  },
+  {
+   "model": "models/unioncity2/props_alley/dumpster3.mdl",
+   "at": [
+    -5.4102,
+    2.4432,
+    -222.5421
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.528,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1846
+   ],
+   "prop": 2093
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    -23.6982,
+    3.2052,
+    -259.6515
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1965
+   ],
+   "prop": 2226
+  },
+  {
+   "model": "models/unioncity2/props_furniture/bookshelf.mdl",
+   "at": [
+    70.4088,
+    3.8148,
+    -201.7014
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.057,
+   "stretch": 2.5,
+   "stand_in": "bookcase",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1966
+   ],
+   "prop": 2227
+  },
+  {
+   "model": "models/uc/props_junk/mattress_b.mdl",
+   "at": [
+    16.6116,
+    -9.4383,
+    -32.0421
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 15.0,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    1987
+   ],
+   "prop": 2251
+  },
+  {
+   "model": "models/unioncity2/props_furniture/metal_desk.mdl",
+   "at": [
+    -78.4098,
+    1.0763,
+    -133.1214
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.974,
+   "stretch": 2.5,
+   "stand_in": "desk",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1993
+   ],
+   "prop": 2257
+  },
+  {
+   "model": "models/uc/props_junk/mattress_b.mdl",
+   "at": [
+    38.5572,
+    -5.6258,
+    -129.9591
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "stretch": 1.35,
+   "stand_in": "bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 15.0,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    1996
+   ],
+   "prop": 2260
+  },
+  {
+   "model": "models/themask/sbmp/env_objects/trash/dumpster_a_sg.mdl",
+   "at": [
+    -117.7862,
+    -0.7568,
+    -69.723
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.71,
+   "stretch": 2.5,
+   "stand_in": "bin",
+   "phys": {
+    "kind": "furniture",
+    "mass": 180.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    2000
+   ],
+   "prop": 2265
+  },
+  {
+   "model": "models/unioncity2/props_fastfood/vending_machine.mdl",
+   "at": [
+    136.0726,
+    14.6233,
+    -23.2433
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.8,
+   "skin": 3,
+   "stretch": 1.35,
+   "stand_in": "fridge",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    2046
+   ],
+   "prop": 2367
+  },
+  {
+   "model": "models/unioncity2/props_furniture/leathercouch_b.mdl",
+   "at": [
+    -128.5875,
+    -0.6048,
+    -31.3182
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "sofa",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    2050
+   ],
+   "prop": 2371
+  },
+  {
+   "model": "models/uc/props_unioncity/entrance_lantern.mdl",
+   "at": [
+    31.5468,
+    2.3075,
+    -101.1936
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.819,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    2230
+   ],
+   "prop": 2552
+  },
+  {
+   "model": "models/uc/props_unioncity/entrance_lantern.mdl",
+   "at": [
+    -46.6344,
+    4.7459,
+    -163.068
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.819,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    2320
+   ],
+   "prop": 2642
+  },
+  {
+   "model": "models/uc/props_unioncity/entrance_lantern.mdl",
+   "at": [
+    -50.9016,
+    4.7459,
+    -163.068
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.819,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    2321
+   ],
+   "prop": 2643
+  },
+  {
+   "model": "models/uc/props_unioncity/entrance_lantern.mdl",
+   "at": [
+    65.8368,
+    5.0126,
+    -205.8162
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.819,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    2324
+   ],
+   "prop": 2646
+  },
+  {
+   "model": "models/uc/props_unioncity/entrance_lantern.mdl",
+   "at": [
+    -26.9748,
+    4.8793,
+    -256.032
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.819,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    2325
+   ],
+   "prop": 2647
+  },
+  {
+   "model": "models/uc/props_unioncity/entrance_lantern.mdl",
+   "at": [
+    -78.3336,
+    4.4958,
+    -256.032
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.819,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    2339
+   ],
+   "prop": 2661
+  },
+  {
+   "model": "models/uc/props_unioncity/entrance_lantern.mdl",
+   "at": [
+    -46.482,
+    4.8221,
+    -256.032
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.819,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    2341
+   ],
+   "prop": 2663
+  },
+  {
+   "model": "models/uc/props_unioncity/entrance_lantern.mdl",
+   "at": [
+    -75.6476,
+    4.8221,
+    -217.0176
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.819,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    2342
+   ],
+   "prop": 2664
+  },
+  {
+   "model": "models/uc/props_unioncity/entrance_lantern.mdl",
+   "at": [
+    -95.1548,
+    4.8412,
+    -217.0176
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.819,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    2364
+   ],
+   "prop": 2686
+  },
+  {
+   "model": "models/uc/props_unioncity/entrance_lantern.mdl",
+   "at": [
+    -115.824,
+    4.6131,
+    -213.36
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.819,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    2368
+   ],
+   "prop": 2690
+  },
+  {
+   "model": "models/uc/props_unioncity/entrance_lantern.mdl",
+   "at": [
+    -115.824,
+    4.6131,
+    -257.2512
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.819,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    2370
+   ],
+   "prop": 2692
+  },
+  {
+   "model": "models/uc/props_unioncity/entrance_lantern.mdl",
+   "at": [
+    -97.8408,
+    4.4958,
+    -256.032
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.819,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    2373
+   ],
+   "prop": 2695
+  },
+  {
+   "model": "models/uc/props_unioncity/entrance_lantern.mdl",
+   "at": [
+    30.2514,
+    -0.5881,
+    -51.2064
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.819,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    2440
+   ],
+   "prop": 2762
+  },
+  {
+   "model": "models/uc/props_unioncity/entrance_lantern.mdl",
+   "at": [
+    27.051,
+    -0.5881,
+    -51.2064
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.819,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    2441
+   ],
+   "prop": 2763
+  },
+  {
+   "model": "models/uc/props_unioncity/entrance_lantern.mdl",
+   "at": [
+    65.8368,
+    1.233,
+    -98.4504
+   ],
+   "yaw": -90.0,
+   "scale": 1.0,
+   "size": 0.819,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    2502
+   ],
+   "prop": 2824
+  },
+  {
+   "model": "models/uc/props_unioncity/entrance_lantern.mdl",
+   "at": [
+    65.8368,
+    1.233,
+    -94.488
+   ],
+   "yaw": -90.0,
+   "scale": 1.0,
+   "size": 0.819,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    2503
+   ],
+   "prop": 2825
+  },
+  {
+   "model": "models/uc/props_unioncity/entrance_lantern.mdl",
+   "at": [
+    125.5776,
+    -0.2833,
+    -43.2816
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.819,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    2512
+   ],
+   "prop": 2834
+  },
+  {
+   "model": "models/uc/props_unioncity/entrance_lantern.mdl",
+   "at": [
+    125.5776,
+    -0.2833,
+    -33.528
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.819,
+   "stretch": 1.35,
+   "stand_in": "ceiling_light",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    2513
+   ],
+   "prop": 2835
+  },
+  {
+   "model": "models/props_electronics/printer-7.mdl",
+   "at": [
+    -15.8117,
+    22.8598,
+    -97.7644
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.127,
+   "stretch": 1.35,
+   "stand_in": "barrel",
+   "phys": {
+    "kind": "debris",
+    "mass": 10.0,
+    "health": 15.0,
+    "material": "glass"
+   },
+   "drop": [
+    2540
+   ],
+   "prop": 2862
+  },
+  {
+   "model": "models/props_electronics/printer-7.mdl",
+   "at": [
+    -30.6326,
+    22.8598,
+    -97.7644
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.127,
+   "stretch": 1.35,
+   "stand_in": "barrel",
+   "phys": {
+    "kind": "debris",
+    "mass": 10.0,
+    "health": 15.0,
+    "material": "glass"
+   },
+   "drop": [
+    2541
+   ],
+   "prop": 2863
+  },
+  {
+   "model": "models/uc/props_unioncity/bball.mdl",
+   "at": [
+    -144.018,
+    -0.7503,
+    -62.0225
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.324,
+   "stand_in": "crate",
+   "phys": {
+    "kind": "generic",
+    "mass": 4.0,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    2542
+   ],
+   "prop": 2864
+  },
+  {
+   "model": "models/props_interiors/tv.mdl",
+   "at": [
+    66.4845,
+    4.5523,
+    -207.0928
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.5769,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_television_02",
+   "phys": {
+    "kind": "debris",
+    "mass": 10.0,
+    "health": 15.0,
+    "material": "glass"
+   },
+   "drop": [
+    2572
+   ],
+   "prop": 2907
+  },
+  {
+   "model": "models/props_interiors/tv.mdl",
+   "at": [
+    -28.7272,
+    3.9428,
+    -261.0803
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.5769,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_television_02",
+   "phys": {
+    "kind": "debris",
+    "mass": 10.0,
+    "health": 15.0,
+    "material": "glass"
+   },
+   "drop": [
+    2573
+   ],
+   "prop": 2908
+  },
+  {
+   "model": "models/props_interiors/tv.mdl",
+   "at": [
+    -48.2535,
+    3.9428,
+    -261.0803
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.5769,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_television_02",
+   "phys": {
+    "kind": "debris",
+    "mass": 10.0,
+    "health": 15.0,
+    "material": "glass"
+   },
+   "drop": [
+    2574
+   ],
+   "prop": 2909
+  },
+  {
+   "model": "models/props_interiors/tv.mdl",
+   "at": [
+    -79.153,
+    3.9428,
+    -256.6607
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.5769,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_television_02",
+   "phys": {
+    "kind": "debris",
+    "mass": 10.0,
+    "health": 15.0,
+    "material": "glass"
+   },
+   "drop": [
+    2575
+   ],
+   "prop": 2910
+  },
+  {
+   "model": "models/props_interiors/tv.mdl",
+   "at": [
+    -75.9333,
+    3.9475,
+    -210.2737
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.5769,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_television_02",
+   "phys": {
+    "kind": "debris",
+    "mass": 10.0,
+    "health": 15.0,
+    "material": "glass"
+   },
+   "drop": [
+    2576
+   ],
+   "prop": 2911
+  },
+  {
+   "model": "models/props_interiors/tv.mdl",
+   "at": [
+    -95.4405,
+    3.9475,
+    -210.2737
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.5769,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_television_02",
+   "phys": {
+    "kind": "debris",
+    "mass": 10.0,
+    "health": 15.0,
+    "material": "glass"
+   },
+   "drop": [
+    2577
+   ],
+   "prop": 2912
+  },
+  {
+   "model": "models/props_interiors/tv.mdl",
+   "at": [
+    -98.6602,
+    3.9428,
+    -256.6607
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.5769,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_television_02",
+   "phys": {
+    "kind": "debris",
+    "mass": 10.0,
+    "health": 15.0,
+    "material": "glass"
+   },
+   "drop": [
+    2578
+   ],
+   "prop": 2913
+  },
+  {
+   "model": "models/props_interiors/tv.mdl",
+   "at": [
+    -123.7869,
+    3.7951,
+    -260.6804
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.5769,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_television_02",
+   "phys": {
+    "kind": "debris",
+    "mass": 10.0,
+    "health": 15.0,
+    "material": "glass"
+   },
+   "drop": [
+    2580
+   ],
+   "prop": 2915
+  },
+  {
+   "model": "models/props_interiors/tv.mdl",
+   "at": [
+    -123.7869,
+    3.7951,
+    -209.9312
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.5769,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_television_02",
+   "phys": {
+    "kind": "debris",
+    "mass": 10.0,
+    "health": 15.0,
+    "material": "glass"
+   },
+   "drop": [
+    2581
+   ],
+   "prop": 2916
+  },
+  {
+   "model": "models/props_interiors/desk_executive.mdl",
+   "at": [
+    -23.3172,
+    33.6852,
+    -89.304
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.8791,
+   "stretch": 2.5,
+   "stand_in": "lib/sf_wooden_table_0dc1c7",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    2736,
+    2737,
+    2738,
+    2739,
+    2740,
+    2741,
+    2742,
+    2743,
+    2744,
+    2745,
+    2746,
+    2747,
+    2748,
+    2749,
+    2750,
+    2751,
+    2752
+   ],
+   "prop": 3196
+  },
+  {
+   "model": "models/props_furniture/cafe_barstool1.mdl",
+   "at": [
+    96.0504,
+    2.7432,
+    -152.5519
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.6095,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_painted_wooden_stool",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    4038
+   ],
+   "prop": 4464
+  },
+  {
+   "model": "models/props_furniture/cafe_barstool1.mdl",
+   "at": [
+    96.0504,
+    2.7432,
+    -153.4663
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.6095,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_painted_wooden_stool",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    4039
+   ],
+   "prop": 4465
+  },
+  {
+   "model": "models/props_furniture/cafe_barstool1.mdl",
+   "at": [
+    96.0504,
+    2.7432,
+    -154.3807
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.6095,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_painted_wooden_stool",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    4040
+   ],
+   "prop": 4466
+  },
+  {
+   "model": "models/props_furniture/cafe_barstool1.mdl",
+   "at": [
+    96.0504,
+    2.7432,
+    -155.2951
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.6095,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_painted_wooden_stool",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    4041
+   ],
+   "prop": 4467
+  },
+  {
+   "model": "models/props_furniture/cafe_barstool1.mdl",
+   "at": [
+    96.0504,
+    2.7432,
+    -156.2095
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.6095,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_painted_wooden_stool",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    4042
+   ],
+   "prop": 4468
+  },
+  {
+   "model": "models/props_interiors/desk_executive.mdl",
+   "at": [
+    90.3732,
+    2.5905,
+    -141.1962
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.8791,
+   "stretch": 2.5,
+   "stand_in": "lib/sf_wooden_table_0dc1c7",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    4089,
+    4090,
+    4091,
+    4092,
+    4093,
+    4094,
+    4095,
+    4096,
+    4097,
+    4098,
+    4099,
+    4100,
+    4101,
+    4102,
+    4103,
+    4104,
+    4105
+   ],
+   "prop": 4517
+  },
+  {
+   "model": "models/props_interiors/desk_executive.mdl",
+   "at": [
+    161.2392,
+    5.4912,
+    -172.1382
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.8791,
+   "stretch": 2.5,
+   "stand_in": "lib/sf_wooden_table_0dc1c7",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    4178,
+    4179,
+    4180,
+    4181,
+    4182,
+    4183,
+    4184,
+    4185,
+    4186,
+    4187,
+    4188,
+    4189,
+    4190,
+    4191,
+    4192,
+    4193,
+    4194
+   ],
+   "prop": 4595
+  },
+  {
+   "model": "models/props_interiors/desk_executive.mdl",
+   "at": [
+    62.7888,
+    0.0048,
+    -88.3896
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.8791,
+   "stretch": 2.5,
+   "stand_in": "lib/sf_wooden_table_0dc1c7",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    4371,
+    4372,
+    4373,
+    4374,
+    4375,
+    4376,
+    4377,
+    4378,
+    4379,
+    4380,
+    4381,
+    4382,
+    4383,
+    4384,
+    4385,
+    4386,
+    4387
+   ],
+   "prop": 4786
+  },
+  {
+   "model": "models/props_interiors/desk_executive.mdl",
+   "at": [
+    62.7888,
+    0.0048,
+    -104.244
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.8791,
+   "stretch": 2.5,
+   "stand_in": "lib/sf_wooden_table_0dc1c7",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    4392,
+    4393,
+    4394,
+    4395,
+    4396,
+    4397,
+    4398,
+    4399,
+    4400,
+    4401,
+    4402,
+    4403,
+    4404,
+    4405,
+    4406,
+    4407,
+    4408
+   ],
+   "prop": 4795
+  },
+  {
+   "model": "models/props_interiors/desk_executive.mdl",
+   "at": [
+    63.1722,
+    4.2669,
+    -96.3168
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.8791,
+   "stretch": 2.5,
+   "stand_in": "lib/sf_wooden_table_0dc1c7",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    4412,
+    4413,
+    4414,
+    4415,
+    4416,
+    4417,
+    4418,
+    4419,
+    4420,
+    4421,
+    4422,
+    4423,
+    4424,
+    4425,
+    4426,
+    4427,
+    4428
+   ],
+   "prop": 4799
+  },
+  {
+   "model": "models/props_electronics/printer-7.mdl",
+   "at": [
+    65.1317,
+    -0.0002,
+    -89.7829
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.127,
+   "stretch": 1.35,
+   "stand_in": "barrel",
+   "phys": {
+    "kind": "debris",
+    "mass": 10.0,
+    "health": 15.0,
+    "material": "glass"
+   },
+   "drop": [
+    4433
+   ],
+   "prop": 4808
+  },
+  {
+   "model": "models/props_electronics/printer-7.mdl",
+   "at": [
+    65.1508,
+    0.0046,
+    -102.794
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.127,
+   "stretch": 1.35,
+   "stand_in": "barrel",
+   "phys": {
+    "kind": "debris",
+    "mass": 10.0,
+    "health": 15.0,
+    "material": "glass"
+   },
+   "drop": [
+    4434
+   ],
+   "prop": 4809
+  },
+  {
+   "model": "models/props_interiors/chairlobby01.mdl",
+   "at": [
+    127.7126,
+    4.269,
+    -95.9628
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.8765,
+   "stretch": 1.35,
+   "stand_in": "lib/sf_office_chair_modern_675f34",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    4547,
+    4548,
+    4549,
+    4550,
+    4551,
+    4552,
+    4553,
+    4554,
+    4555,
+    4556,
+    4557,
+    4558,
+    4559,
+    4560,
+    4561,
+    4562,
+    4563,
+    4564,
+    4565,
+    4566,
+    4567,
+    4568,
+    4569,
+    4570,
+    4571,
+    4572
+   ],
+   "prop": 4964
+  },
+  {
+   "model": "models/props_interiors/chairlobby01.mdl",
+   "at": [
+    126.6839,
+    4.269,
+    -95.9628
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.8765,
+   "stretch": 1.35,
+   "stand_in": "lib/sf_office_chair_modern_675f34",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    4573,
+    4574,
+    4575,
+    4576,
+    4577,
+    4578,
+    4579,
+    4580,
+    4581,
+    4582,
+    4583,
+    4584,
+    4585,
+    4586,
+    4587,
+    4588,
+    4589,
+    4590,
+    4591,
+    4592,
+    4593,
+    4594,
+    4595,
+    4596,
+    4597,
+    4598
+   ],
+   "prop": 4965
+  },
+  {
+   "model": "models/props_interiors/chairlobby01.mdl",
+   "at": [
+    131.7228,
+    4.269,
+    -90.8318
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.8765,
+   "stretch": 1.35,
+   "stand_in": "lib/sf_office_chair_modern_675f34",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    4602,
+    4603,
+    4604,
+    4605,
+    4606,
+    4607,
+    4608,
+    4609,
+    4610,
+    4611,
+    4612,
+    4613,
+    4614,
+    4615,
+    4616,
+    4617,
+    4618,
+    4619,
+    4620,
+    4621,
+    4622,
+    4623,
+    4624,
+    4625,
+    4626,
+    4627
+   ],
+   "prop": 4969
+  },
+  {
+   "model": "models/props_interiors/chairlobby01.mdl",
+   "at": [
+    131.7228,
+    4.269,
+    -89.8031
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.8765,
+   "stretch": 1.35,
+   "stand_in": "lib/sf_office_chair_modern_675f34",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    4628,
+    4629,
+    4630,
+    4631,
+    4632,
+    4633,
+    4634,
+    4635,
+    4636,
+    4637,
+    4638,
+    4639,
+    4640,
+    4641,
+    4642,
+    4643,
+    4644,
+    4645,
+    4646,
+    4647,
+    4648,
+    4649,
+    4650,
+    4651,
+    4652,
+    4653
+   ],
+   "prop": 4970
+  },
+  {
+   "model": "models/props_interiors/chairlobby01.mdl",
+   "at": [
+    145.0356,
+    4.269,
+    -97.6489
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.8765,
+   "stretch": 1.35,
+   "stand_in": "lib/sf_office_chair_modern_675f34",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    4682,
+    4683,
+    4684,
+    4685,
+    4686,
+    4687,
+    4688,
+    4689,
+    4690,
+    4691,
+    4692,
+    4693,
+    4694,
+    4695,
+    4696,
+    4697,
+    4698,
+    4699,
+    4700,
+    4701,
+    4702,
+    4703,
+    4704,
+    4705,
+    4706,
+    4707
+   ],
+   "prop": 5035
+  },
+  {
+   "model": "models/props_interiors/chairlobby01.mdl",
+   "at": [
+    145.0356,
+    4.269,
+    -96.6202
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.8765,
+   "stretch": 1.35,
+   "stand_in": "lib/sf_office_chair_modern_675f34",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    4708,
+    4709,
+    4710,
+    4711,
+    4712,
+    4713,
+    4714,
+    4715,
+    4716,
+    4717,
+    4718,
+    4719,
+    4720,
+    4721,
+    4722,
+    4723,
+    4724,
+    4725,
+    4726,
+    4727,
+    4728,
+    4729,
+    4730,
+    4731,
+    4732,
+    4733
+   ],
+   "prop": 5036
+  },
+  {
+   "model": "models/props_interiors/chairlobby01.mdl",
+   "at": [
+    146.3532,
+    4.269,
+    -90.8318
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.8765,
+   "stretch": 1.35,
+   "stand_in": "lib/sf_office_chair_modern_675f34",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    4750,
+    4751,
+    4752,
+    4753,
+    4754,
+    4755,
+    4756,
+    4757,
+    4758,
+    4759,
+    4760,
+    4761,
+    4762,
+    4763,
+    4764,
+    4765,
+    4766,
+    4767,
+    4768,
+    4769,
+    4770,
+    4771,
+    4772,
+    4773,
+    4774,
+    4775
+   ],
+   "prop": 5071
+  },
+  {
+   "model": "models/props_interiors/chairlobby01.mdl",
+   "at": [
+    146.3532,
+    4.269,
+    -89.8031
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.8765,
+   "stretch": 1.35,
+   "stand_in": "lib/sf_office_chair_modern_675f34",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    4776,
+    4777,
+    4778,
+    4779,
+    4780,
+    4781,
+    4782,
+    4783,
+    4784,
+    4785,
+    4786,
+    4787,
+    4788,
+    4789,
+    4790,
+    4791,
+    4792,
+    4793,
+    4794,
+    4795,
+    4796,
+    4797,
+    4798,
+    4799,
+    4800,
+    4801
+   ],
+   "prop": 5072
+  },
+  {
+   "model": "models/props_interiors/chairlobby01.mdl",
+   "at": [
+    139.038,
+    4.269,
+    -89.8031
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.8765,
+   "stretch": 1.35,
+   "stand_in": "lib/sf_office_chair_modern_675f34",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    4816,
+    4817,
+    4818,
+    4819,
+    4820,
+    4821,
+    4822,
+    4823,
+    4824,
+    4825,
+    4826,
+    4827,
+    4828,
+    4829,
+    4830,
+    4831,
+    4832,
+    4833,
+    4834,
+    4835,
+    4836,
+    4837,
+    4838,
+    4839,
+    4840,
+    4841
+   ],
+   "prop": 5105
+  },
+  {
+   "model": "models/props_interiors/chairlobby01.mdl",
+   "at": [
+    139.038,
+    4.269,
+    -90.8318
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.8765,
+   "stretch": 1.35,
+   "stand_in": "lib/sf_office_chair_modern_675f34",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    4843,
+    4844,
+    4845,
+    4846,
+    4847,
+    4848,
+    4849,
+    4850,
+    4851,
+    4852,
+    4853,
+    4854,
+    4855,
+    4856,
+    4857,
+    4858,
+    4859,
+    4860,
+    4861,
+    4862,
+    4863,
+    4864,
+    4865,
+    4866,
+    4867,
+    4868
+   ],
+   "prop": 5107
+  },
+  {
+   "model": "models/props_electronics/printer-7.mdl",
+   "at": [
+    145.5418,
+    -1.0575,
+    -104.7748
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.127,
+   "stretch": 1.35,
+   "stand_in": "barrel",
+   "phys": {
+    "kind": "debris",
+    "mass": 10.0,
+    "health": 15.0,
+    "material": "glass"
+   },
+   "drop": [
+    4976
+   ],
+   "prop": 5297
+  },
+  {
+   "model": "models/props_interiors/desk_executive.mdl",
+   "at": [
+    124.0536,
+    9.606,
+    -87.9705
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.8791,
+   "stretch": 2.5,
+   "stand_in": "lib/sf_wooden_table_0dc1c7",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    4987,
+    4988,
+    4989,
+    4990,
+    4991,
+    4992,
+    4993,
+    4994,
+    4995,
+    4996,
+    4997,
+    4998,
+    4999,
+    5000,
+    5001,
+    5002,
+    5003
+   ],
+   "prop": 5308
+  },
+  {
+   "model": "models/props_interiors/desk_executive.mdl",
+   "at": [
+    -146.304,
+    4.272,
+    -97.8384
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.8791,
+   "stretch": 2.5,
+   "stand_in": "lib/sf_wooden_table_0dc1c7",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    5404,
+    5405,
+    5406,
+    5407,
+    5408,
+    5409,
+    5410,
+    5411,
+    5412,
+    5413,
+    5414,
+    5415,
+    5416,
+    5417,
+    5418,
+    5419,
+    5420
+   ],
+   "prop": 5712
+  },
+  {
+   "model": "models/props_urban/patio_table2.mdl",
+   "at": [
+    133.1209,
+    14.6349,
+    -20.6502
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.0239,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_side_table_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    5491
+   ],
+   "prop": 5797
+  },
+  {
+   "model": "models/props_urban/patio_table2.mdl",
+   "at": [
+    127.7869,
+    14.6349,
+    -20.4978
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.0239,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_side_table_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    5492
+   ],
+   "prop": 5798
+  },
+  {
+   "model": "models/props_urban/patio_table2.mdl",
+   "at": [
+    134.9878,
+    14.6349,
+    -30.5181
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.0239,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_side_table_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    5493
+   ],
+   "prop": 5799
+  },
+  {
+   "model": "models/props/de_tides/patio_chair2.mdl",
+   "at": [
+    135.1031,
+    14.6353,
+    -31.5463
+   ],
+   "yaw": 285.0,
+   "scale": 1.0,
+   "size": 0.8774,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_plastic_monobloc_chair_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    5498,
+    5499,
+    5500,
+    5501,
+    5502,
+    5503,
+    5504,
+    5505,
+    5506,
+    5507,
+    5508,
+    5509,
+    5510,
+    5511,
+    5512,
+    5513,
+    5514,
+    5515,
+    5516,
+    5517,
+    5518,
+    5519,
+    5520,
+    5521,
+    5522,
+    5523,
+    5524,
+    5525
+   ],
+   "prop": 5807
+  },
+  {
+   "model": "models/props/de_tides/patio_chair2.mdl",
+   "at": [
+    135.1409,
+    14.6353,
+    -29.4887
+   ],
+   "yaw": 255.0,
+   "scale": 1.0,
+   "size": 0.8774,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_plastic_monobloc_chair_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    5526,
+    5527,
+    5528,
+    5529,
+    5530,
+    5531,
+    5532,
+    5533,
+    5534,
+    5535,
+    5536,
+    5537,
+    5538,
+    5539,
+    5540,
+    5541,
+    5542,
+    5543,
+    5544,
+    5545,
+    5546,
+    5547,
+    5548,
+    5549,
+    5550,
+    5551,
+    5552,
+    5553
+   ],
+   "prop": 5808
+  },
+  {
+   "model": "models/props/de_tides/patio_chair2.mdl",
+   "at": [
+    132.1556,
+    14.6354,
+    -20.5088
+   ],
+   "yaw": 165.0,
+   "scale": 1.0,
+   "size": 0.8774,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_plastic_monobloc_chair_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    5554,
+    5555,
+    5556,
+    5557,
+    5558,
+    5559,
+    5560,
+    5561,
+    5562,
+    5563,
+    5564,
+    5565,
+    5566,
+    5567,
+    5568,
+    5569,
+    5570,
+    5571,
+    5572,
+    5573,
+    5574,
+    5575,
+    5576,
+    5577,
+    5578,
+    5579,
+    5580,
+    5581
+   ],
+   "prop": 5809
+  },
+  {
+   "model": "models/props/de_tides/patio_chair2.mdl",
+   "at": [
+    134.1496,
+    14.6354,
+    -20.6116
+   ],
+   "yaw": 195.0,
+   "scale": 1.0,
+   "size": 0.8774,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_plastic_monobloc_chair_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    5582,
+    5583,
+    5584,
+    5585,
+    5586,
+    5587,
+    5588,
+    5589,
+    5590,
+    5591,
+    5592,
+    5593,
+    5594,
+    5595,
+    5596,
+    5597,
+    5598,
+    5599,
+    5600,
+    5601,
+    5602,
+    5603,
+    5604,
+    5605,
+    5606,
+    5607,
+    5608,
+    5609
+   ],
+   "prop": 5810
+  },
+  {
+   "model": "models/props/de_tides/patio_chair2.mdl",
+   "at": [
+    126.7961,
+    14.6354,
+    -20.8788
+   ],
+   "yaw": 150.0,
+   "scale": 1.0,
+   "size": 0.8774,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_plastic_monobloc_chair_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    5610,
+    5611,
+    5612,
+    5613,
+    5614,
+    5615,
+    5616,
+    5617,
+    5618,
+    5619,
+    5620,
+    5621,
+    5622,
+    5623,
+    5624,
+    5625,
+    5626,
+    5627,
+    5628,
+    5629,
+    5630,
+    5631,
+    5632,
+    5633,
+    5634,
+    5635,
+    5636,
+    5637
+   ],
+   "prop": 5811
+  },
+  {
+   "model": "models/props/de_tides/patio_chair2.mdl",
+   "at": [
+    128.8536,
+    14.6354,
+    -20.5355
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.8774,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_plastic_monobloc_chair_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    5638,
+    5639,
+    5640,
+    5641,
+    5642,
+    5643,
+    5644,
+    5645,
+    5646,
+    5647,
+    5648,
+    5649,
+    5650,
+    5651,
+    5652,
+    5653,
+    5654,
+    5655,
+    5656,
+    5657,
+    5658,
+    5659,
+    5660,
+    5661,
+    5662,
+    5663,
+    5664,
+    5665
+   ],
+   "prop": 5812
+  }
+ ],
  "lights": [
   {
    "at": [

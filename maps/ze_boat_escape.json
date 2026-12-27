@@ -27292,6 +27292,4459 @@
    90.0
   ]
  ],
+ "phys_props": [
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    35.2722,
+    9.7536,
+    115.8408
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    491
+   ],
+   "prop": 36
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    35.5675,
+    9.7536,
+    116.3646
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    492
+   ],
+   "prop": 37
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    35.8818,
+    9.7536,
+    115.8408
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    493
+   ],
+   "prop": 38
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    36.8473,
+    9.7536,
+    115.6832
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    494
+   ],
+   "prop": 39
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    37.1425,
+    9.7536,
+    116.2071
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    495
+   ],
+   "prop": 40
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    37.4569,
+    9.7536,
+    115.6832
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    496
+   ],
+   "prop": 41
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    36.011,
+    9.7536,
+    117.2289
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    497
+   ],
+   "prop": 42
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    36.3063,
+    9.7536,
+    117.7528
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    498
+   ],
+   "prop": 43
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    36.6206,
+    9.7536,
+    117.2289
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    499
+   ],
+   "prop": 44
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    34.7562,
+    9.7536,
+    138.7629
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    500
+   ],
+   "prop": 45
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    35.0514,
+    9.7536,
+    139.2867
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    501
+   ],
+   "prop": 46
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    35.3658,
+    9.7536,
+    138.7629
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    502
+   ],
+   "prop": 47
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    34.664,
+    9.7536,
+    136.6733
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    503
+   ],
+   "prop": 48
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    34.9592,
+    9.7536,
+    137.1971
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    504
+   ],
+   "prop": 49
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    35.2736,
+    9.7536,
+    136.6733
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    505
+   ],
+   "prop": 50
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    36.0159,
+    9.7536,
+    137.6837
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [],
+   "prop": 51
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    36.3112,
+    9.7536,
+    138.2076
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    506
+   ],
+   "prop": 52
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    36.6255,
+    9.7536,
+    137.6837
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [],
+   "prop": 53
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    95.8958,
+    9.7536,
+    115.792
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    507
+   ],
+   "prop": 54
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    96.1911,
+    9.7536,
+    116.3159
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    508
+   ],
+   "prop": 55
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    96.5054,
+    9.7536,
+    115.792
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    509
+   ],
+   "prop": 56
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    118.1753,
+    9.7536,
+    117.5391
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    510
+   ],
+   "prop": 57
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    118.4706,
+    9.7536,
+    118.0629
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    511
+   ],
+   "prop": 58
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    118.7849,
+    9.7536,
+    117.5391
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    512
+   ],
+   "prop": 59
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    118.7329,
+    9.7536,
+    137.3629
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    513
+   ],
+   "prop": 60
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    119.0282,
+    9.7536,
+    137.8868
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    514
+   ],
+   "prop": 61
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    119.3425,
+    9.7536,
+    137.3629
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    515
+   ],
+   "prop": 62
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    94.5573,
+    9.7536,
+    138.2942
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    516
+   ],
+   "prop": 63
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    94.8526,
+    9.7536,
+    138.8181
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    517
+   ],
+   "prop": 64
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    95.1669,
+    9.7536,
+    138.2942
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    518
+   ],
+   "prop": 65
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    95.0841,
+    9.7536,
+    173.1378
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    519
+   ],
+   "prop": 66
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    95.3793,
+    9.7536,
+    173.6617
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    520
+   ],
+   "prop": 67
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    95.6937,
+    9.7536,
+    173.1378
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    521
+   ],
+   "prop": 68
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    118.2795,
+    9.7536,
+    173.892
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    522
+   ],
+   "prop": 69
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    118.5748,
+    9.7536,
+    174.4159
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    523
+   ],
+   "prop": 70
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    118.8891,
+    9.7536,
+    173.892
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    524
+   ],
+   "prop": 71
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    95.2967,
+    9.7536,
+    197.2094
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    525
+   ],
+   "prop": 72
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    95.5919,
+    9.7536,
+    197.7333
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    526
+   ],
+   "prop": 73
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    95.9063,
+    9.7536,
+    197.2094
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    527
+   ],
+   "prop": 74
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    117.9987,
+    9.7536,
+    196.0664
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    528
+   ],
+   "prop": 75
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    118.294,
+    9.7536,
+    196.5903
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    529
+   ],
+   "prop": 76
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    118.6083,
+    9.7536,
+    196.0664
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    530
+   ],
+   "prop": 77
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    40.6003,
+    9.7536,
+    196.5217
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    531
+   ],
+   "prop": 78
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    40.8956,
+    9.7536,
+    197.0456
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    532
+   ],
+   "prop": 79
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    41.2099,
+    9.7536,
+    196.5217
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    533
+   ],
+   "prop": 80
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    39.3678,
+    9.7536,
+    173.4563
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    534
+   ],
+   "prop": 81
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    39.6631,
+    9.7536,
+    173.9802
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    535
+   ],
+   "prop": 82
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    39.9774,
+    9.7536,
+    173.4563
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    536
+   ],
+   "prop": 83
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    16.834,
+    9.7536,
+    173.3003
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    537
+   ],
+   "prop": 84
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    17.1292,
+    9.7536,
+    173.8242
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    538
+   ],
+   "prop": 85
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    17.4436,
+    9.7536,
+    173.3003
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    539
+   ],
+   "prop": 86
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    17.0029,
+    9.7536,
+    196.6874
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    540
+   ],
+   "prop": 87
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    17.2982,
+    9.7536,
+    197.2113
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    541
+   ],
+   "prop": 88
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    17.6125,
+    9.7536,
+    196.6874
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    542
+   ],
+   "prop": 89
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    17.1115,
+    9.7536,
+    251.14
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    543
+   ],
+   "prop": 90
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    17.4068,
+    9.7536,
+    251.6638
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    544
+   ],
+   "prop": 91
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    17.7211,
+    9.7536,
+    251.14
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    545
+   ],
+   "prop": 92
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    17.2711,
+    9.7536,
+    275.402
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    546
+   ],
+   "prop": 93
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    17.5664,
+    9.7536,
+    275.9259
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    547
+   ],
+   "prop": 94
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    17.8807,
+    9.7536,
+    275.402
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    548
+   ],
+   "prop": 95
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    41.0535,
+    9.7536,
+    276.0878
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    549
+   ],
+   "prop": 96
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    41.3488,
+    9.7536,
+    276.6117
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    550
+   ],
+   "prop": 97
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    41.6631,
+    9.7536,
+    276.0878
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    551
+   ],
+   "prop": 98
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    40.393,
+    9.7536,
+    252.1439
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    552
+   ],
+   "prop": 99
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    40.6883,
+    9.7536,
+    252.6678
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    553
+   ],
+   "prop": 100
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    41.0026,
+    9.7536,
+    252.1439
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    554
+   ],
+   "prop": 101
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -125.8807,
+    -0.0,
+    270.8815
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    555
+   ],
+   "prop": 102
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -125.5854,
+    -0.0,
+    271.4053
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    556
+   ],
+   "prop": 103
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -125.2711,
+    -0.0,
+    270.8815
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    557
+   ],
+   "prop": 104
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -93.1589,
+    9.7536,
+    240.5005
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    558
+   ],
+   "prop": 105
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -92.8636,
+    9.7536,
+    241.0244
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    559
+   ],
+   "prop": 106
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -92.5493,
+    9.7536,
+    240.5005
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    560
+   ],
+   "prop": 107
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -80.7615,
+    9.7536,
+    234.3341
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    561
+   ],
+   "prop": 108
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -80.4662,
+    9.7536,
+    234.8579
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    562
+   ],
+   "prop": 109
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -80.1519,
+    9.7536,
+    234.3341
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    563
+   ],
+   "prop": 110
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -71.4329,
+    9.7536,
+    219.3227
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    564
+   ],
+   "prop": 111
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -71.1377,
+    9.7536,
+    219.8465
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    565
+   ],
+   "prop": 112
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -70.8233,
+    9.7536,
+    219.3227
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    566
+   ],
+   "prop": 113
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -65.9642,
+    9.7536,
+    209.83
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    567
+   ],
+   "prop": 114
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -65.669,
+    9.7536,
+    210.3539
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    568
+   ],
+   "prop": 115
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -65.3546,
+    9.7536,
+    209.83
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    569
+   ],
+   "prop": 116
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -73.3581,
+    9.7536,
+    206.2124
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    570
+   ],
+   "prop": 117
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -73.0628,
+    9.7536,
+    206.7363
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    571
+   ],
+   "prop": 118
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -72.7485,
+    9.7536,
+    206.2124
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    572
+   ],
+   "prop": 119
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -111.1581,
+    9.7536,
+    210.3539
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    573
+   ],
+   "prop": 120
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -110.8628,
+    9.7536,
+    210.8778
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    574
+   ],
+   "prop": 121
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -110.5485,
+    9.7536,
+    210.3539
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    575
+   ],
+   "prop": 122
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -98.9103,
+    9.7536,
+    202.0767
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    576
+   ],
+   "prop": 123
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -98.615,
+    9.7536,
+    202.6006
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    577
+   ],
+   "prop": 124
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -98.3007,
+    9.7536,
+    202.0767
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    578
+   ],
+   "prop": 125
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -84.9015,
+    9.7536,
+    209.8434
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    579
+   ],
+   "prop": 126
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -84.6062,
+    9.7536,
+    210.3672
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    580
+   ],
+   "prop": 127
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -84.2919,
+    9.7536,
+    209.8434
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    581
+   ],
+   "prop": 128
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -80.6857,
+    9.7536,
+    202.2481
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    582
+   ],
+   "prop": 129
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -80.3904,
+    9.7536,
+    202.772
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    583
+   ],
+   "prop": 130
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -80.0761,
+    9.7536,
+    202.2481
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    584
+   ],
+   "prop": 131
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -134.7652,
+    9.7536,
+    211.8284
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    585
+   ],
+   "prop": 132
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -134.4699,
+    9.7536,
+    212.3523
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    586
+   ],
+   "prop": 133
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -134.1556,
+    9.7536,
+    211.8284
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    587
+   ],
+   "prop": 134
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -123.5625,
+    9.7536,
+    211.7236
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    588
+   ],
+   "prop": 135
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -123.2672,
+    9.7536,
+    212.2475
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    589
+   ],
+   "prop": 136
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -122.9529,
+    9.7536,
+    211.7236
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    590
+   ],
+   "prop": 137
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -137.5701,
+    9.7536,
+    191.6792
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    591
+   ],
+   "prop": 138
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -137.2749,
+    9.7536,
+    192.2031
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    592
+   ],
+   "prop": 139
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -136.9605,
+    9.7536,
+    191.6792
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    593
+   ],
+   "prop": 140
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -134.3882,
+    9.7536,
+    175.321
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    594
+   ],
+   "prop": 141
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -134.093,
+    9.7536,
+    175.8448
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    595
+   ],
+   "prop": 142
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -133.7786,
+    9.7536,
+    175.321
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    596
+   ],
+   "prop": 143
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -122.1351,
+    9.7536,
+    176.2112
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    597
+   ],
+   "prop": 144
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -121.8398,
+    9.7536,
+    176.735
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    598
+   ],
+   "prop": 145
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -121.5255,
+    9.7536,
+    176.2112
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    599
+   ],
+   "prop": 146
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -112.2015,
+    9.7536,
+    186.9119
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    600
+   ],
+   "prop": 147
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -111.9062,
+    9.7536,
+    187.4358
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    601
+   ],
+   "prop": 148
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -111.5919,
+    9.7536,
+    186.9119
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    602
+   ],
+   "prop": 149
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -102.0299,
+    9.7536,
+    176.2199
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    603
+   ],
+   "prop": 150
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -101.7346,
+    9.7536,
+    176.7438
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    604
+   ],
+   "prop": 151
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -101.4203,
+    9.7536,
+    176.2199
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    605
+   ],
+   "prop": 152
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -86.8337,
+    9.7536,
+    188.6922
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    606
+   ],
+   "prop": 153
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -86.5384,
+    9.7536,
+    189.216
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    607
+   ],
+   "prop": 154
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -86.2241,
+    9.7536,
+    188.6922
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    608
+   ],
+   "prop": 155
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -70.9799,
+    9.7536,
+    174.887
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    609
+   ],
+   "prop": 156
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -70.6846,
+    9.7536,
+    175.4109
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    610
+   ],
+   "prop": 157
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -70.3703,
+    9.7536,
+    174.887
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    611
+   ],
+   "prop": 158
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -37.1488,
+    9.7536,
+    221.2372
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    612
+   ],
+   "prop": 159
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -36.8536,
+    9.7536,
+    221.7611
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    613
+   ],
+   "prop": 160
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -36.5392,
+    9.7536,
+    221.2372
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    614
+   ],
+   "prop": 161
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -45.427,
+    9.7536,
+    210.4835
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    615
+   ],
+   "prop": 162
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -45.1317,
+    9.7536,
+    211.0073
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    616
+   ],
+   "prop": 163
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -44.8174,
+    9.7536,
+    210.4835
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    617
+   ],
+   "prop": 164
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -36.8059,
+    9.7536,
+    194.451
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    618
+   ],
+   "prop": 165
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -36.5107,
+    9.7536,
+    194.9748
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    619
+   ],
+   "prop": 166
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -36.1963,
+    9.7536,
+    194.451
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    620
+   ],
+   "prop": 167
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -44.4376,
+    9.7536,
+    187.3428
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    621
+   ],
+   "prop": 168
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -44.1423,
+    9.7536,
+    187.8667
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    622
+   ],
+   "prop": 169
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -43.828,
+    9.7536,
+    187.3428
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    623
+   ],
+   "prop": 170
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -38.5721,
+    9.7536,
+    176.7053
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    624
+   ],
+   "prop": 171
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -38.2768,
+    9.7536,
+    177.2292
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    625
+   ],
+   "prop": 172
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -37.9625,
+    9.7536,
+    176.7053
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    626
+   ],
+   "prop": 173
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -36.0245,
+    9.7536,
+    242.9161
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    627
+   ],
+   "prop": 174
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -35.7292,
+    9.7536,
+    243.44
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    628
+   ],
+   "prop": 175
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -35.4149,
+    9.7536,
+    242.9161
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    629
+   ],
+   "prop": 176
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -29.3368,
+    9.7536,
+    172.2726
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    630
+   ],
+   "prop": 177
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -29.0415,
+    9.7536,
+    172.7965
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    631
+   ],
+   "prop": 178
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -28.7272,
+    9.7536,
+    172.2726
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    632
+   ],
+   "prop": 179
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -27.8246,
+    9.7536,
+    172.2069
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    633
+   ],
+   "prop": 180
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -27.5293,
+    9.7536,
+    172.7307
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    634
+   ],
+   "prop": 181
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -27.215,
+    9.7536,
+    172.2069
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    635
+   ],
+   "prop": 182
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -28.8308,
+    9.7536,
+    173.3514
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    636
+   ],
+   "prop": 183
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -28.5356,
+    9.7536,
+    173.8753
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    637
+   ],
+   "prop": 184
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -28.2212,
+    9.7536,
+    173.3514
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    638
+   ],
+   "prop": 185
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -29.3547,
+    10.6215,
+    172.273
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    639
+   ],
+   "prop": 186
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -29.0594,
+    10.6215,
+    172.7968
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    640
+   ],
+   "prop": 187
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -28.7451,
+    10.6215,
+    172.273
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    641
+   ],
+   "prop": 188
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -28.7476,
+    10.6215,
+    173.2237
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    642
+   ],
+   "prop": 189
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -28.4523,
+    10.6215,
+    173.7476
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    643
+   ],
+   "prop": 190
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -28.138,
+    10.6215,
+    173.2237
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    644
+   ],
+   "prop": 191
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -27.7606,
+    10.6215,
+    172.024
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    645
+   ],
+   "prop": 192
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -27.4653,
+    10.6215,
+    172.5479
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    646
+   ],
+   "prop": 193
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -27.151,
+    10.6215,
+    172.024
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    647
+   ],
+   "prop": 194
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -28.4466,
+    11.4895,
+    172.7808
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    648
+   ],
+   "prop": 195
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -28.1513,
+    11.4895,
+    173.3047
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    649
+   ],
+   "prop": 196
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -27.837,
+    11.4895,
+    172.7808
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    650
+   ],
+   "prop": 197
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    1.2518,
+    9.7536,
+    157.6469
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    651
+   ],
+   "prop": 198
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    1.547,
+    9.7536,
+    158.1708
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    652
+   ],
+   "prop": 199
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    1.8614,
+    9.7536,
+    157.6469
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8548,
+   "stand_in": "lib/sf_oil_drum_61b602",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 150.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    653
+   ],
+   "prop": 200
+  }
+ ],
  "lights": [
   {
    "at": [
