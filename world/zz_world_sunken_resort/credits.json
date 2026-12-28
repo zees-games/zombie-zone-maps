@@ -753,7 +753,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 484
+   "uses": 194
   },
   {
    "kind": "model",
@@ -764,16 +764,6 @@
    "source": "Kenney Survival Kit",
    "attribution": false,
    "uses": 37
-  },
-  {
-   "kind": "model",
-   "name": "bush",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 54
   },
   {
    "kind": "model",
@@ -794,6 +784,16 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 0
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_controlmonitor",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/scenery.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 106
   },
   {
    "kind": "model",
@@ -933,7 +933,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 276
+   "uses": 311
   },
   {
    "kind": "model",
@@ -974,6 +974,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_SchoolChair_01",
+   "author": "Ethan Place",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/SchoolChair_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 96
   },
   {
    "kind": "model",
@@ -1067,6 +1077,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_island_tree_01",
+   "author": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/island_tree_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_ladder_sectioned_01",
    "author": "MP",
    "licence": "CC0-1.0",
@@ -1084,6 +1104,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_metal_office_desk",
+   "author": "Ulan Cabanilla",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/metal_office_desk",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 16
   },
   {
    "kind": "model",
@@ -1137,6 +1167,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_plastic_monobloc_chair_01",
+   "author": "Kuutti Siitonen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/plastic_monobloc_chair_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 9
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_portable_searchlight",
    "author": "Elijah Cragg",
    "licence": "CC0-1.0",
@@ -1144,6 +1184,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 10
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_potted_plant_01",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/potted_plant_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 5
   },
   {
    "kind": "model",
@@ -1184,6 +1234,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 17
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_shrub_02",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/shrub_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 8
   },
   {
    "kind": "model",
@@ -1234,6 +1294,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "rock",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/nature-kit",
+   "source": "Kenney Nature Kit",
+   "attribution": false,
+   "uses": 9
   },
   {
    "kind": "sound",

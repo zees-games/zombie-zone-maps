@@ -847,16 +847,6 @@
   },
   {
    "kind": "model",
-   "name": "bush",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/nature-kit",
-   "source": "Kenney Nature Kit",
-   "attribution": false,
-   "uses": 27
-  },
-  {
-   "kind": "model",
    "name": "ceiling_light",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -1003,7 +993,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 226
+   "uses": 234
   },
   {
    "kind": "model",
@@ -1033,7 +1023,7 @@
    "url": "https://kenney.nl/assets/graveyard-kit",
    "source": "Kenney Graveyard Kit",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "model",
@@ -1204,6 +1194,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 46
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_shrub_02_d",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/shrub_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 18
   },
   {
    "kind": "model",

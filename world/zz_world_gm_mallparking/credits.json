@@ -1023,7 +1023,7 @@
    "url": "https://kenney.nl/assets/survival-kit",
    "source": "Kenney Survival Kit",
    "attribution": false,
-   "uses": 38
+   "uses": 33
   },
   {
    "kind": "model",
@@ -1044,6 +1044,16 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 68
+  },
+  {
+   "kind": "model",
+   "name": "lib/dm_boxtruck",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -1303,7 +1313,7 @@
    "url": "https://polyhaven.com/a/cardboard_box_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 58
+   "uses": 63
   },
   {
    "kind": "model",
@@ -1504,16 +1514,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 8
-  },
-  {
-   "kind": "model",
-   "name": "vehicles/truck",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/car-kit",
-   "source": "Kenney Car Kit",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "sound",
