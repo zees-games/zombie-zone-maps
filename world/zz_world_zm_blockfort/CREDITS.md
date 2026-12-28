@@ -34,6 +34,7 @@ Every texture of this map is a free replacement; the original map's textures and
 - pbr (pbr_Fabric044): ambientCG, Lennart Demes and contributors, CC0-1.0, https://ambientcg.com/view?id=Fabric044
 - pbr (pbr_Snow014): ambientCG, Lennart Demes and contributors, CC0-1.0, https://ambientcg.com/view?id=Snow014
 - pbr (pbr_rusty_metal): polyhaven, Rob Tuytel, CC0-1.0, https://polyhaven.com/a/rusty_metal
+- pbr (pbr_PaintedPlaster006): ambientCG, Lennart Demes and contributors, CC0-1.0, https://ambientcg.com/view?id=PaintedPlaster006
 
 # Model stand-ins
 

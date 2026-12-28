@@ -253,7 +253,7 @@
    "url": "https://ambientcg.com/view?id=Fabric044",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -272,6 +272,16 @@
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/rusty_metal",
    "source": "polyhaven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_PaintedPlaster006",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=PaintedPlaster006",
+   "source": "ambientCG",
    "attribution": false,
    "uses": 1
   },
