@@ -297,6 +297,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxdrinksmachine",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 104
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_Shelf_01",
    "author": "Gabriel Radi\u0107",
    "licence": "CC0-1.0",
@@ -394,16 +404,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_red_japanese_vending_machine_a8a687",
-   "author": "Watanuki_San",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-a8a6874f62da478f8572554959d3c62e",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 104
   },
   {
    "kind": "sound",

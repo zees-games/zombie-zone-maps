@@ -883,17 +883,17 @@
    "url": "https://kenney.nl/assets/survival-kit",
    "source": "Kenney Survival Kit",
    "attribution": false,
-   "uses": 169
+   "uses": 39
   },
   {
    "kind": "model",
-   "name": "factory/door",
+   "name": "factory/pipe",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 112
+   "uses": 46
   },
   {
    "kind": "model",
@@ -1027,6 +1027,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_jerseybarrier",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/fences.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 11
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_kitchensink",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -1113,7 +1123,27 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 94
+   "uses": 230
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_fantasy-town-kit_stall-bench",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/fantasy-town-kit",
+   "source": "Kenney Fantasy Town Kit",
+   "attribution": false,
+   "uses": 16
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_furniture-kit_bathroomSink",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "source": "Kenney Furniture Kit",
+   "attribution": false,
+   "uses": 75
   },
   {
    "kind": "model",
@@ -1307,6 +1337,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_pull_chain_light_socket",
+   "author": "Josh Dean",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/pull_chain_light_socket",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_television_02",
    "author": "Benny Weimer",
    "licence": "CC0-1.0",
@@ -1384,116 +1424,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_classic_park_bench_low_poly_01a5b6",
-   "author": "Berk Gedik",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-01a5b64427984632bb44242da3813bb1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 16
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_file_cabinet_f07427",
-   "author": "Siberia",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-f0742791a0ea432db1f432c24de83867",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_kitchen_sink_504248",
-   "author": "HippoStance",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-504248ed68e3480a807aced6f002b2d5",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 8
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_light_ceiling_lamp_15mb_eaaab0",
-   "author": "Mehdi Shahsavan",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-eaaab08eac454e59840fa4818fc55ff3",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_locker_equipment_fae22e",
-   "author": "Siberia",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-fae22ece4d764979aafd614ebe09956d",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_old_fridge_6b2862",
-   "author": "sergeilihandristov",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-6b2862c241754f5d81690e8664e41091",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_old_radiator_8a1a2e",
-   "author": "thethieme",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-8a1a2e0263aa401591c1e87d824a79ef",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_shower_room_assets_8e13a8",
-   "author": "Evan Petrov",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-8e13a866ee184bed95bb5b59ddee62cd",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_stylized_bush_9d9ce7",
-   "author": "Daniel",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-9d9ce79d3ae040619e96d5b22c7de1a6",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 8
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_toilet_132a8e",
-   "author": "HippoStance",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-132a8ee2af3a40d39d270fbed3d3666c",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 8
-  },
-  {
-   "kind": "model",
-   "name": "radio",
-   "author": "Kenney",
-   "licence": "CC0-1.0",
-   "url": "https://kenney.nl/assets/furniture-kit",
-   "source": "Kenney Furniture Kit",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "sound",

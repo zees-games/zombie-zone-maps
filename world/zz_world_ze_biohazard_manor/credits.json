@@ -2457,13 +2457,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_airintake",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 7
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_ceilinglantern",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 53
+   "uses": 54
   },
   {
    "kind": "model",
@@ -2617,16 +2627,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_litterflat",
-   "author": "Gamespice (modelled for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/boxed_props.py",
-   "source": "Gamespice map Blender model",
-   "attribution": false,
-   "uses": 5
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_pipecluster",
    "author": "TMC (modelled for gs-map)",
    "licence": "CC0-1.0",
@@ -2713,7 +2713,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 130
+   "uses": 360
   },
   {
    "kind": "model",
@@ -2753,7 +2753,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 10
+   "uses": 11
   },
   {
    "kind": "model",
@@ -2797,13 +2797,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_retro-urban-kit_wall-a-flat-window",
+   "name": "lib/kenney_retro-urban-kit_detail-dumpster-open",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/retro-urban-kit",
    "source": "Kenney Retro Urban Kit",
    "attribution": false,
-   "uses": 26
+   "uses": 30
   },
   {
    "kind": "model",
@@ -2813,7 +2813,17 @@
    "url": "https://polyhaven.com/a/Barrel_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 1
+   "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_Barrel_02",
+   "author": "Jorge Camacho",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/Barrel_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 6
   },
   {
    "kind": "model",
@@ -2854,6 +2864,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_SchoolChair_01",
+   "author": "Ethan Place",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/SchoolChair_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -2923,7 +2943,7 @@
    "url": "https://polyhaven.com/a/antique_ceramic_vase_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 2
+   "uses": 5
   },
   {
    "kind": "model",
@@ -3107,6 +3127,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_exterior_aircon_unit",
+   "author": "Monsta3D",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/exterior_aircon_unit",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_folding_wooden_stool",
    "author": "Ulan Cabanilla",
    "licence": "CC0-1.0",
@@ -3213,7 +3243,7 @@
    "url": "https://polyhaven.com/a/korean_fire_extinguisher_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 9
+   "uses": 25
   },
   {
    "kind": "model",
@@ -3251,6 +3281,26 @@
    "author": "Sean Buckley",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/metal_jerrycan",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_metal_office_desk",
+   "author": "Ulan Cabanilla",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/metal_office_desk",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_mid_century_lounge_chair",
+   "author": "Kuutti Siitonen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/mid_century_lounge_chair",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
@@ -3357,6 +3407,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_painted_wooden_bench",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_bench",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_painted_wooden_cabinet",
    "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
@@ -3373,7 +3433,7 @@
    "url": "https://polyhaven.com/a/painted_wooden_cabinet_02",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 1
+   "uses": 6
   },
   {
    "kind": "model",
@@ -3404,6 +3464,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_planter_pot_clay",
+   "author": "Amal Kumar",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/planter_pot_clay",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "model",
@@ -3497,6 +3567,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_pull_chain_light_socket",
+   "author": "Josh Dean",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/pull_chain_light_socket",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 12
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_rollershutter_window_03",
    "author": "MP",
    "licence": "CC0-1.0",
@@ -3504,6 +3584,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 8
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_rusted_wheel_rim_01",
+   "author": "John Hutcheson",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rusted_wheel_rim_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -3537,6 +3627,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_sofa_03",
+   "author": "Fran Calvente",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/sofa_03",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_steel_frame_shelves_03",
    "author": "Ulan Cabanilla",
    "licence": "CC0-1.0",
@@ -3567,6 +3667,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_tool_cart",
+   "author": "Savva Zakharov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/tool_cart",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_treasure_chest",
+   "author": "Rico Cilliers",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/treasure_chest",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_utility_box_01",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
@@ -3593,7 +3713,7 @@
    "url": "https://polyhaven.com/a/vintage_microwave",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "model",
@@ -3724,246 +3844,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_classic_park_bench_low_poly_01a5b6",
-   "author": "Berk Gedik",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-01a5b64427984632bb44242da3813bb1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_classic_shipping_container_free_gameread_772f4b",
-   "author": "Sebastian Webster",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-772f4be391a245f699c54e6cf157c58d",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_coffee_mug_6c9589",
-   "author": "The Lister",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-6c95897de04143aeb5c75b7630707d27",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_dumpster_cyberpunk_game_assets_b0d030",
-   "author": "EXHALE",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-b0d0304c927b450d904163fa43978519",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 5
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_file_cabinet_f07427",
-   "author": "Siberia",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-f0742791a0ea432db1f432c24de83867",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 13
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_fire_extinguisher_old_rusty_3d_scan_70a4fd",
-   "author": "grafi",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-70a4fdec06c64372ba3a96ae49257ce1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 16
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_free_pothos_potted_plant_money_plant_e9832f",
-   "author": "AllQuad",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-e9832f38484f4f85b3f9081b51fa3799",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_industrial_air_conditioner_827973",
-   "author": "HusarL",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-82797367c2b94fb1981e556577a3c898",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_japan_vending_machine_soft_drink_431394",
-   "author": "ditovirnantio",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-431394ee886141349e187fb8dcc2307a",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_kitchen_sink_504248",
-   "author": "HippoStance",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-504248ed68e3480a807aced6f002b2d5",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 12
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_light_ceiling_lamp_15mb_eaaab0",
-   "author": "Mehdi Shahsavan",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-eaaab08eac454e59840fa4818fc55ff3",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 12
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_locker_equipment_fae22e",
-   "author": "Siberia",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-fae22ece4d764979aafd614ebe09956d",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_microwave_oven_5af99d",
-   "author": "Fantom Matter",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-5af99db17fb645bba7e55ace9e7b6b34",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_office_chair_af2f07",
-   "author": "AK STUDIO",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-af2f07d06f6349158c1d24d87f5ceb95",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_oil_drum_61b602",
-   "author": "kubassa",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 10
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_old_burlap_bag_photo_scan_d52b9c",
-   "author": "Teilor Andersen",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d52b9c947f994d528e872f71a1cabba1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_old_fridge_6b2862",
-   "author": "sergeilihandristov",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-6b2862c241754f5d81690e8664e41091",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_old_radiator_8a1a2e",
-   "author": "thethieme",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-8a1a2e0263aa401591c1e87d824a79ef",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 25
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_d45218",
-   "author": "evolveduk",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d45218a3fab349e5b1de040f29e7b6f9",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 152
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_psx_shopping_cart_96534b",
-   "author": "Brainsick Games",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-96534b56f0d9487db08f00f1f9301fa1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_soulsucker_weaponcraft_6b27a5",
-   "author": "tuomaspaul",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-6b27a5a86dad4d13a6ff02ab5a1dcbce",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_stylized_bush_9d9ce7",
-   "author": "Daniel",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-9d9ce79d3ae040619e96d5b22c7de1a6",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 26
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_victorian_lounge_sofa_c7b799",
-   "author": "Jamie McFarlane",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-c7b7999b5c3d425bae23e74b669e97d6",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_washing_machine_a27aa9",
-   "author": "Zlat",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-a27aa928a6664473a0ebfbe2c7f72b23",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
   },
   {
    "kind": "sound",

@@ -863,7 +863,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 12
+   "uses": 23
   },
   {
    "kind": "model",
@@ -957,6 +957,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_panelvan",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_securitylight",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -993,7 +1003,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 121
+   "uses": 226
   },
   {
    "kind": "model",
@@ -1007,6 +1017,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_fantasy-town-kit_stall-bench",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/fantasy-town-kit",
+   "source": "Kenney Fantasy Town Kit",
+   "attribution": false,
+   "uses": 5
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_graveyard-kit_iron-fence-border-gate",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -1017,13 +1037,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_retro-urban-kit_tree-shrub",
+   "name": "lib/kenney_retro-urban-kit_detail-dumpster-closed",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/retro-urban-kit",
    "source": "Kenney Retro Urban Kit",
    "attribution": false,
-   "uses": 3
+   "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_Barrel_01",
+   "author": "Jorge Camacho",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/Barrel_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -1173,7 +1203,7 @@
    "url": "https://polyhaven.com/a/pull_chain_light_socket",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 3
+   "uses": 46
   },
   {
    "kind": "model",
@@ -1193,126 +1223,6 @@
    "url": "https://polyhaven.com/a/vintage_day_bed",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_classic_park_bench_low_poly_01a5b6",
-   "author": "Berk Gedik",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-01a5b64427984632bb44242da3813bb1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 5
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_dumpster_cyberpunk_game_assets_b0d030",
-   "author": "EXHALE",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-b0d0304c927b450d904163fa43978519",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_free_pothos_potted_plant_money_plant_e9832f",
-   "author": "AllQuad",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-e9832f38484f4f85b3f9081b51fa3799",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 20
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_kitchen_sink_504248",
-   "author": "HippoStance",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-504248ed68e3480a807aced6f002b2d5",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 11
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_light_ceiling_lamp_15mb_eaaab0",
-   "author": "Mehdi Shahsavan",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-eaaab08eac454e59840fa4818fc55ff3",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 43
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_oil_drum_61b602",
-   "author": "kubassa",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_old_fridge_6b2862",
-   "author": "sergeilihandristov",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-6b2862c241754f5d81690e8664e41091",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 11
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_old_radiator_8a1a2e",
-   "author": "thethieme",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-8a1a2e0263aa401591c1e87d824a79ef",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 62
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_d45218",
-   "author": "evolveduk",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d45218a3fab349e5b1de040f29e7b6f9",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pirozhok_scan_retopo_free_scan_07bc48",
-   "author": "Renafox",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-07bc48134b364d4f8a43d288b3a0282d",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_stylized_bush_9d9ce7",
-   "author": "Daniel",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-9d9ce79d3ae040619e96d5b22c7de1a6",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_wooden_door_8726b6",
-   "author": "HASSAN",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-8726b6c219a54ed585e096f267c2a35e",
-   "source": "Sketchfab",
-   "attribution": true,
    "uses": 2
   },
   {

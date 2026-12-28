@@ -513,7 +513,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 33
+   "uses": 77
   },
   {
    "kind": "model",
@@ -523,7 +523,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 13
+   "uses": 16
   },
   {
    "kind": "model",
@@ -677,6 +677,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_painted_wooden_table",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_table",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_planter_box_03",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
@@ -774,66 +784,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_door_wood_afed97",
-   "author": "DiggenDigga",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-afed9756ba974d1395a336124ff326fd",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_file_cabinet_f07427",
-   "author": "Siberia",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-f0742791a0ea432db1f432c24de83867",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 29
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_old_fridge_6b2862",
-   "author": "sergeilihandristov",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-6b2862c241754f5d81690e8664e41091",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_red_japanese_vending_machine_a8a687",
-   "author": "Watanuki_San",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-a8a6874f62da478f8572554959d3c62e",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 14
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_washing_machine_a27aa9",
-   "author": "Zlat",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-a27aa928a6664473a0ebfbe2c7f72b23",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 3
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_wooden_table_0dc1c7",
-   "author": "FlukierJupiter",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-0dc1c7d6cbab4d74bef7c4f82abf2caf",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
   },
   {
    "kind": "sound",

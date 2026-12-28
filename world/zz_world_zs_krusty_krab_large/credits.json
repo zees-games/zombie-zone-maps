@@ -497,6 +497,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_handrail",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map-convert/blob/main/tools/models/handrail.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_jellyfish",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -547,13 +557,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/fxconcretepipe",
+   "name": "lib/fxbottle",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 11
+   "uses": 71
   },
   {
    "kind": "model",
@@ -594,6 +604,16 @@
    "source": "Kenney Pirate Kit",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_retro-urban-kit_detail-dumpster-closed",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/retro-urban-kit",
+   "source": "Kenney Retro Urban Kit",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -707,6 +727,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_hanging_industrial_lamp",
+   "author": "Kuutti Siitonen",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/hanging_industrial_lamp",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_industrial_pipe_lamp",
    "author": "Mateusz Sadek",
    "licence": "CC0-1.0",
@@ -794,6 +824,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_painted_wooden_table",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_table",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -904,146 +944,6 @@
    "source": "Sketchfab",
    "attribution": false,
    "uses": 7
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_dumpster_cyberpunk_game_assets_b0d030",
-   "author": "EXHALE",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-b0d0304c927b450d904163fa43978519",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_fallout_4_nuka_cola_bottle_17cd00",
-   "author": "Aike",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-17cd007c38824321b184c763b1eec4e2",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_file_cabinet_f07427",
-   "author": "Siberia",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-f0742791a0ea432db1f432c24de83867",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 7
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_low_poly_cargo_container_27a114",
-   "author": "yxungsauce2",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-27a114c8a5a7476fb28c54a0177ee6c7",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 13
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_low_poly_dumpster_093e5b",
-   "author": "Colin.Greenall",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-093e5b05faa947729b1be24c013e563b",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_oak_tree_6468dd",
-   "author": "evolveduk",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-6468dd4d3eb240ef902b9057d9913606",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 3
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_old_fridge_6b2862",
-   "author": "sergeilihandristov",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-6b2862c241754f5d81690e8664e41091",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_ps1_low_poly_d71cee",
-   "author": "Wersaus33",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d71ceeb303644e649d09fe8038aa5e47",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 5
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_red_japanese_vending_machine_a8a687",
-   "author": "Watanuki_San",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-a8a6874f62da478f8572554959d3c62e",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 17
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_small_self_stand_fence_okp_9c78bf",
-   "author": "Aleksey Kozhemyakin",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-9c78bf2e37bb44a98a25db07ce749487",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_toilet_132a8e",
-   "author": "HippoStance",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-132a8ee2af3a40d39d270fbed3d3666c",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 3
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_wall_lamp_b3f2da",
-   "author": "Whostea",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-b3f2daa75da648aea435a24d22218cd4",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_wooden_door_8726b6",
-   "author": "HASSAN",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-8726b6c219a54ed585e096f267c2a35e",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 12
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_wooden_table_0dc1c7",
-   "author": "FlukierJupiter",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-0dc1c7d6cbab4d74bef7c4f82abf2caf",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
   },
   {
    "kind": "sound",

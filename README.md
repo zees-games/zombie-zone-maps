@@ -127,7 +127,7 @@ The spec in `tools/bsp/` names the author, source page, licence and mode. The `.
 |---|---|
 | Models and PBR sets shared by the games | [zees-games/common-props](https://github.com/zees-games/common-props), checked out beside this repository |
 | Staging them as `.stores/` | gs-map-convert `tools/stage_stores.sh <this repository>` (takes `../common-props` by default) |
-| Getting `.stores/` without staging | gs-bootstrap fetches the `gamemann/zz-stores` pack pinned in `content.lock.json`: only the sets and models the worlds draw, CC0 only. Rebuild it with gs-map-convert `tools/build_stores_slice.py` when a world draws something new |
+| Getting `.stores/` without staging | gs-bootstrap fetches the `gamemann/zz-stores` pack pinned in `content.lock.json`: only the sets and models the worlds draw, all CC0, MIT or public domain. Rebuild it with gs-map-convert `tools/build_stores_slice.py` when a world draws something new |
 
 ## Quality and ongoing improvement
 

@@ -543,7 +543,7 @@
    "url": "https://kenney.nl/assets/survival-kit",
    "source": "Kenney Survival Kit",
    "attribution": false,
-   "uses": 261
+   "uses": 249
   },
   {
    "kind": "model",
@@ -553,7 +553,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 242
+   "uses": 940
   },
   {
    "kind": "model",
@@ -563,7 +563,7 @@
    "url": "https://kenney.nl/assets/nature-kit",
    "source": "Kenney Nature Kit",
    "attribution": false,
-   "uses": 950
+   "uses": 932
   },
   {
    "kind": "model",
@@ -573,17 +573,37 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 1726
+   "uses": 1018
   },
   {
    "kind": "model",
-   "name": "lib/own_box_101x38x56_a03020",
-   "author": "Gamespice (generated for map)",
+   "name": "lib/fxcontainerlong",
+   "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
+   "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 1612
+   "uses": 1624
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_city-kit-roads_light-curved",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/city-kit-roads",
+   "source": "Kenney City Kit - Roads",
+   "attribution": false,
+   "uses": 28
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_fire_hydrant",
+   "author": "Gon\u00e7alo Fel\u00edcio",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/fire_hydrant",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -624,16 +644,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 11
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_fire_extinguisher_5676b1",
-   "author": "Lo\u00efc",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-5676b179b3b744c0aaae53a3dcea2300",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
   },
   {
    "kind": "model",
