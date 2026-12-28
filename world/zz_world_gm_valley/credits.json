@@ -1383,7 +1383,7 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/fences.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 83
+   "uses": 80
   },
   {
    "kind": "model",
@@ -1493,7 +1493,7 @@
    "url": "https://github.com/modcommunity/gs-map/blob/main/tools/models/building_props.py",
    "source": "gs-map Blender model",
    "attribution": false,
-   "uses": 11
+   "uses": 7
   },
   {
    "kind": "model",
@@ -1513,7 +1513,7 @@
    "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/building_props.py",
    "source": "dot-map Blender model",
    "attribution": false,
-   "uses": 3
+   "uses": 1
   },
   {
    "kind": "model",
@@ -1567,13 +1567,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/fxbaretreewide",
+   "name": "lib/fxbarbfence",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 103
+   "uses": 112
   },
   {
    "kind": "model",

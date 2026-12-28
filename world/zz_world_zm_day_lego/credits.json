@@ -347,13 +347,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/fxdrinksmachine",
+   "name": "lib/fxbookcase",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 62
+   "uses": 65
   },
   {
    "kind": "model",
@@ -444,16 +444,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 28
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_steel_frame_shelves_03",
-   "author": "Ulan Cabanilla",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/steel_frame_shelves_03",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 3
   },
   {
    "kind": "model",
