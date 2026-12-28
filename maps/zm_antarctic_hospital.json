@@ -56055,123 +56055,6 @@
  ],
  "props": [
   {
-   "id": "furniture_bed_single",
-   "at": [
-    -5.519,
-    0.61,
-    18.41
-   ],
-   "yaw": 178.5
-  },
-  {
-   "id": "furniture_bed_single",
-   "at": [
-    -5.465,
-    0.61,
-    15.591
-   ],
-   "yaw": 178.5
-  },
-  {
-   "id": "furniture_bed_single",
-   "at": [
-    -5.537,
-    0.61,
-    21.249
-   ],
-   "yaw": 178.5
-  },
-  {
-   "id": "furniture_bed_single",
-   "at": [
-    0.857,
-    0.61,
-    15.297
-   ],
-   "yaw": 178.5
-  },
-  {
-   "id": "furniture_bed_single",
-   "at": [
-    0.914,
-    0.61,
-    18.136
-   ],
-   "yaw": 178.5
-  },
-  {
-   "id": "furniture_lounge_sofa",
-   "at": [
-    -2.953,
-    0.61,
-    10.573
-   ],
-   "yaw": 266.5
-  },
-  {
-   "id": "furniture_table",
-   "at": [
-    -5.658,
-    0.61,
-    13.811
-   ],
-   "yaw": 266.5
-  },
-  {
-   "id": "furniture_table",
-   "at": [
-    -4.077,
-    0.61,
-    13.83
-   ],
-   "yaw": 266.5
-  },
-  {
-   "id": "furniture_table",
-   "at": [
-    -4.934,
-    0.61,
-    13.849
-   ],
-   "yaw": 273.5
-  },
-  {
-   "id": "furniture_table",
-   "at": [
-    -2.057,
-    0.61,
-    13.926
-   ],
-   "yaw": 266.5
-  },
-  {
-   "id": "furniture_chair",
-   "at": [
-    -2.038,
-    0.61,
-    13.506
-   ],
-   "yaw": 266.5
-  },
-  {
-   "id": "furniture_bookcase_closed",
-   "at": [
-    8.382,
-    0.61,
-    5.525
-   ],
-   "yaw": 0.0
-  },
-  {
-   "id": "furniture_bookcase_closed",
-   "at": [
-    10.211,
-    0.61,
-    5.544
-   ],
-   "yaw": 0.0
-  },
-  {
    "id": "furniture_table",
    "at": [
     9.144,
@@ -56197,33 +56080,6 @@
     -10.382
    ],
    "yaw": 90.0
-  },
-  {
-   "id": "furniture_lounge_sofa",
-   "at": [
-    -5.182,
-    0.61,
-    3.2
-   ],
-   "yaw": 270.0
-  },
-  {
-   "id": "furniture_lounge_sofa",
-   "at": [
-    5.22,
-    0.61,
-    3.239
-   ],
-   "yaw": 270.0
-  },
-  {
-   "id": "furniture_bookcase_closed",
-   "at": [
-    -3.658,
-    0.61,
-    3.048
-   ],
-   "yaw": 180.0
   },
   {
    "id": "survival_box-large",
@@ -56260,15 +56116,6 @@
     16.612
    ],
    "yaw": 180.0
-  },
-  {
-   "id": "furniture_chair",
-   "at": [
-    0.914,
-    0.61,
-    17.221
-   ],
-   "yaw": 339.0
   },
   {
    "id": "furniture_table",
@@ -56316,15 +56163,6 @@
    "yaw": 270.0
   },
   {
-   "id": "furniture_table",
-   "at": [
-    1.181,
-    0.61,
-    13.983
-   ],
-   "yaw": 270.0
-  },
-  {
    "id": "furniture_bookcase_closed",
    "at": [
     0.438,
@@ -56361,15 +56199,6 @@
    "yaw": 0.0
   },
   {
-   "id": "furniture_table",
-   "at": [
-    -2.419,
-    0.61,
-    20.479
-   ],
-   "yaw": 0.0
-  },
-  {
    "id": "furniture_bed_single",
    "at": [
     -5.963,
@@ -56393,15 +56222,6 @@
     -5.963,
     0.61,
     25.927
-   ],
-   "yaw": 180.0
-  },
-  {
-   "id": "furniture_bed_single",
-   "at": [
-    -5.905,
-    0.61,
-    20.06
    ],
    "yaw": 180.0
   },
@@ -56523,42 +56343,6 @@
    "yaw": 90.0
   },
   {
-   "id": "furniture_bench",
-   "at": [
-    6.706,
-    0.61,
-    16.154
-   ],
-   "yaw": 180.0
-  },
-  {
-   "id": "furniture_bench",
-   "at": [
-    -3.2,
-    0.61,
-    8.687
-   ],
-   "yaw": 180.0
-  },
-  {
-   "id": "furniture_table",
-   "at": [
-    0.762,
-    0.61,
-    8.382
-   ],
-   "yaw": 270.0
-  },
-  {
-   "id": "furniture_table",
-   "at": [
-    6.553,
-    0.61,
-    18.86
-   ],
-   "yaw": 180.0
-  },
-  {
    "id": "market_freezers-standing",
    "at": [
     6.61,
@@ -56568,236 +56352,11 @@
    "yaw": 180.0
   },
   {
-   "id": "furniture_table",
-   "at": [
-    2.553,
-    0.61,
-    10.516
-   ],
-   "yaw": 270.0
-  },
-  {
-   "id": "furniture_bookcase_closed",
-   "at": [
-    3.658,
-    0.61,
-    25.908
-   ],
-   "yaw": 165.0
-  },
-  {
-   "id": "furniture_bookcase_closed",
-   "at": [
-    -1.41,
-    0.61,
-    20.384
-   ],
-   "yaw": 270.0
-  },
-  {
-   "id": "furniture_bookcase_closed",
-   "at": [
-    3.772,
-    0.61,
-    25.908
-   ],
-   "yaw": 165.0
-  },
-  {
-   "id": "furniture_bench",
-   "at": [
-    0.362,
-    0.61,
-    22.212
-   ],
-   "yaw": 270.0
-  },
-  {
-   "id": "furniture_table",
-   "at": [
-    -4.705,
-    0.61,
-    22.46
-   ],
-   "yaw": 270.0
-  },
-  {
    "id": "market_freezers-standing",
    "at": [
     -5.963,
     0.61,
     22.403
-   ],
-   "yaw": 270.0
-  },
-  {
-   "id": "furniture_bookcase_closed",
-   "at": [
-    -13.221,
-    0.61,
-    21.888
-   ],
-   "yaw": 270.0
-  },
-  {
-   "id": "furniture_bookcase_closed",
-   "at": [
-    -13.183,
-    0.61,
-    25.26
-   ],
-   "yaw": 270.0
-  },
-  {
-   "id": "furniture_chair",
-   "at": [
-    -11.963,
-    0.61,
-    18.955
-   ],
-   "yaw": 90.0
-  },
-  {
-   "id": "furniture_table",
-   "at": [
-    -10.706,
-    0.61,
-    16.383
-   ],
-   "yaw": 270.0
-  },
-  {
-   "id": "furniture_chair",
-   "at": [
-    -11.201,
-    0.61,
-    18.955
-   ],
-   "yaw": 90.0
-  },
-  {
-   "id": "furniture_chair",
-   "at": [
-    -10.173,
-    0.61,
-    18.955
-   ],
-   "yaw": 90.0
-  },
-  {
-   "id": "furniture_chair",
-   "at": [
-    -9.068,
-    0.61,
-    18.974
-   ],
-   "yaw": 90.0
-  },
-  {
-   "id": "furniture_chair",
-   "at": [
-    -8.934,
-    0.61,
-    17.907
-   ],
-   "yaw": 90.0
-  },
-  {
-   "id": "furniture_chair",
-   "at": [
-    -11.068,
-    0.61,
-    17.888
-   ],
-   "yaw": 90.0
-  },
-  {
-   "id": "furniture_chair",
-   "at": [
-    -10.039,
-    0.61,
-    17.888
-   ],
-   "yaw": 90.0
-  },
-  {
-   "id": "furniture_chair",
-   "at": [
-    -11.83,
-    0.61,
-    17.888
-   ],
-   "yaw": 90.0
-  },
-  {
-   "id": "furniture_table",
-   "at": [
-    -9.626,
-    0.61,
-    12.045
-   ],
-   "yaw": 247.0
-  },
-  {
-   "id": "furniture_table",
-   "at": [
-    -13.145,
-    0.61,
-    6.61
-   ],
-   "yaw": 7.0
-  },
-  {
-   "id": "furniture_table",
-   "at": [
-    -13.24,
-    0.61,
-    10.287
-   ],
-   "yaw": 0.0
-  },
-  {
-   "id": "furniture_chair",
-   "at": [
-    -11.735,
-    0.61,
-    9.62
-   ],
-   "yaw": 180.0
-  },
-  {
-   "id": "furniture_bookcase_closed",
-   "at": [
-    -7.677,
-    0.61,
-    10.04
-   ],
-   "yaw": 90.0
-  },
-  {
-   "id": "furniture_bookcase_closed",
-   "at": [
-    -7.639,
-    0.61,
-    12.897
-   ],
-   "yaw": 90.0
-  },
-  {
-   "id": "furniture_bookcase_closed",
-   "at": [
-    -8.058,
-    0.61,
-    3.048
-   ],
-   "yaw": 180.0
-  },
-  {
-   "id": "furniture_lounge_sofa",
-   "at": [
-    -9.582,
-    0.61,
-    3.2
    ],
    "yaw": 270.0
   },
@@ -56829,15 +56388,6 @@
    "yaw": 165.0
   },
   {
-   "id": "furniture_bench",
-   "at": [
-    -12.516,
-    0.61,
-    6.477
-   ],
-   "yaw": 7.0
-  },
-  {
    "id": "survival_box",
    "at": [
     1.448,
@@ -56865,24 +56415,6 @@
    "yaw": 0.0
   },
   {
-   "id": "furniture_bookcase_closed_doors",
-   "at": [
-    7.791,
-    0.61,
-    9.392
-   ],
-   "yaw": 90.0
-  },
-  {
-   "id": "furniture_bookcase_closed",
-   "at": [
-    1.41,
-    0.61,
-    16.593
-   ],
-   "yaw": 270.0
-  },
-  {
    "id": "furniture_bookcase_closed",
    "at": [
     1.448,
@@ -56890,15 +56422,6 @@
     19.964
    ],
    "yaw": 270.0
-  },
-  {
-   "id": "furniture_lounge_sofa",
-   "at": [
-    -3.753,
-    0.61,
-    21.279
-   ],
-   "yaw": 86.5
   },
   {
    "id": "market_freezers-standing",

@@ -70,5 +70,27 @@
   "gap": 1.4,
   "yaw": 0.0
  },
- "notes": "Spawns sit in a sealed hangar at z 12745 and reach the field by the Red_Teleporter1/Blue_Teleporter1 triggers; survivors start on the field by Red_Tele2 instead."
+ "notes": "Spawns sit in a sealed hangar at z 12745 and reach the field by the Red_Teleporter1/Blue_Teleporter1 triggers; survivors start on the field by Red_Tele2 instead.",
+ "drop_props": [
+  [
+   -135.162,
+   -123.293
+  ],
+  [
+   -136.139,
+   -121.824
+  ],
+  [
+   -136.246,
+   -126.34
+  ],
+  [
+   152.552,
+   -261.823
+  ],
+  [
+   150.114,
+   -262.738
+  ]
+ ]
 }

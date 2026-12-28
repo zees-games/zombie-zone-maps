@@ -20726,24 +20726,6 @@
  ],
  "props": [
   {
-   "id": "furniture_lounge_sofa",
-   "at": [
-    -5.01,
-    0.0,
-    -7.125
-   ],
-   "yaw": 178.0
-  },
-  {
-   "id": "furniture_lounge_sofa",
-   "at": [
-    -5.164,
-    0.0,
-    -8.604
-   ],
-   "yaw": 188.5
-  },
-  {
    "id": "survival_box",
    "at": [
     -3.429,
@@ -20753,15 +20735,6 @@
    "yaw": 3.0
   },
   {
-   "id": "furniture_chair",
-   "at": [
-    -3.981,
-    0.0,
-    -0.686
-   ],
-   "yaw": 256.5
-  },
-  {
    "id": "survival_box",
    "at": [
     18.421,
@@ -20769,51 +20742,6 @@
     -2.057
    ],
    "yaw": 347.5
-  },
-  {
-   "id": "furniture_chair",
-   "at": [
-    -5.239,
-    0.0,
-    -4.248
-   ],
-   "yaw": 348.0
-  },
-  {
-   "id": "furniture_bed_single",
-   "at": [
-    3.429,
-    0.0,
-    2.057
-   ],
-   "yaw": 30.5
-  },
-  {
-   "id": "furniture_bed_single",
-   "at": [
-    -7.449,
-    0.0,
-    -0.972
-   ],
-   "yaw": 201.5
-  },
-  {
-   "id": "furniture_bookcase_closed",
-   "at": [
-    -6.531,
-    -2.59,
-    -9.247
-   ],
-   "yaw": 270.5
-  },
-  {
-   "id": "furniture_lounge_sofa",
-   "at": [
-    0.762,
-    0.0,
-    -5.429
-   ],
-   "yaw": 139.0
   },
   {
    "id": "urban_pallet",
@@ -20870,42 +20798,6 @@
    "yaw": 98.5
   },
   {
-   "id": "furniture_table",
-   "at": [
-    -4.909,
-    0.0,
-    -3.96
-   ],
-   "yaw": 0.0
-  },
-  {
-   "id": "furniture_table",
-   "at": [
-    -3.867,
-    0.0,
-    -3.429
-   ],
-   "yaw": 0.0
-  },
-  {
-   "id": "furniture_chair",
-   "at": [
-    -3.486,
-    0.0,
-    -2.838
-   ],
-   "yaw": 166.0
-  },
-  {
-   "id": "furniture_chair",
-   "at": [
-    10.535,
-    -2.89,
-    15.126
-   ],
-   "yaw": 237.5
-  },
-  {
    "id": "furniture_cardboard_box_closed",
    "at": [
     4.343,
@@ -20926,15 +20818,6 @@
   {
    "id": "furniture_chair",
    "at": [
-    -3.486,
-    0.0,
-    -3.543
-   ],
-   "yaw": 177.5
-  },
-  {
-   "id": "furniture_chair",
-   "at": [
     -0.591,
     -2.29,
     1.124
@@ -20951,15 +20834,6 @@
    "yaw": 87.5
   },
   {
-   "id": "furniture_chair",
-   "at": [
-    -6.858,
-    0.0,
-    -9.449
-   ],
-   "yaw": 285.5
-  },
-  {
    "id": "urban_pallet",
    "at": [
     6.553,
@@ -20967,33 +20841,6 @@
     -10.973
    ],
    "yaw": 63.5
-  },
-  {
-   "id": "furniture_chair",
-   "at": [
-    -6.915,
-    -2.59,
-    -9.792
-   ],
-   "yaw": 82.0
-  },
-  {
-   "id": "furniture_bench",
-   "at": [
-    -5.258,
-    0.0,
-    -10.763
-   ],
-   "yaw": 267.5
-  },
-  {
-   "id": "furniture_table",
-   "at": [
-    -5.323,
-    0.0,
-    -10.163
-   ],
-   "yaw": 270.0
   },
   {
    "id": "furniture_bathroom_sink",
@@ -21032,92 +20879,11 @@
    "yaw": 93.5
   },
   {
-   "id": "furniture_bookcase_closed",
-   "at": [
-    -7.391,
-    -2.59,
-    -9.239
-   ],
-   "yaw": 183.5
-  },
-  {
-   "id": "furniture_bed_single",
-   "at": [
-    4.248,
-    0.0,
-    -8.725
-   ],
-   "yaw": 90.0
-  },
-  {
    "id": "furniture_television_modern",
    "at": [
     -7.582,
     -2.59,
     -7.236
-   ],
-   "yaw": 0.0
-  },
-  {
-   "id": "furniture_chair",
-   "at": [
-    -4.689,
-    -2.59,
-    -6.058
-   ],
-   "yaw": 279.0
-  },
-  {
-   "id": "furniture_chair",
-   "at": [
-    -9.639,
-    0.0,
-    -9.239
-   ],
-   "yaw": 168.0
-  },
-  {
-   "id": "furniture_chair",
-   "at": [
-    -9.716,
-    0.0,
-    -8.706
-   ],
-   "yaw": 177.5
-  },
-  {
-   "id": "furniture_bookcase_closed",
-   "at": [
-    -3.943,
-    0.0,
-    -1.543
-   ],
-   "yaw": 90.0
-  },
-  {
-   "id": "furniture_bookcase_closed",
-   "at": [
-    0.419,
-    0.0,
-    -9.43
-   ],
-   "yaw": 270.0
-  },
-  {
-   "id": "furniture_bathroom_sink",
-   "at": [
-    2.172,
-    -2.59,
-    -3.658
-   ],
-   "yaw": 0.0
-  },
-  {
-   "id": "furniture_toilet",
-   "at": [
-    2.229,
-    0.0,
-    -2.686
    ],
    "yaw": 0.0
   }
