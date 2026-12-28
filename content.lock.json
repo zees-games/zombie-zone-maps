@@ -10,6 +10,14 @@
 			"manifest_sha256": "fe52bb278c779958baf2e81093792540d62daeee4ce481e3f777ac4e550b4f5a",
 			"optional": false,
 			"version": "0.1.18"
+		},
+		{
+			"id": "gamemann/zz-stores",
+			"into": ".stores",
+			"kind": "store",
+			"manifest_sha256": "af81e199ad3ac3d1f5454e57ce494a71e9831d63487938fa8575a3d4e73fa1b9",
+			"optional": true,
+			"version": "1.1.0"
 		}
 	]
 }
