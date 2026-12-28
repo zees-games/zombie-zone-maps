@@ -877,13 +877,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/fxdomelight",
+   "name": "lib/fxbookcase",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 9
+   "uses": 11
   },
   {
    "kind": "model",
@@ -1177,16 +1177,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/ph_steel_frame_shelves_03",
-   "author": "Ulan Cabanilla",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/steel_frame_shelves_03",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/ph_street_lamp_01",
    "author": "Josh Dean",
    "licence": "CC0-1.0",
@@ -1251,16 +1241,6 @@
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/wooden_display_shelves_01",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_wooden_picnic_table",
-   "author": "Ulan Cabanilla",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wooden_picnic_table",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1

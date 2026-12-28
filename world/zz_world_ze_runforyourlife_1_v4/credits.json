@@ -193,7 +193,7 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/fences.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 26
+   "uses": 25
   },
   {
    "kind": "model",
@@ -317,13 +317,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/fxcontainerlong",
+   "name": "lib/fxbarbfencewide",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 5
+   "uses": 7
   },
   {
    "kind": "model",
@@ -534,16 +534,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 21
-  },
-  {
-   "kind": "model",
-   "name": "lib/ph_wooden_picnic_table",
-   "author": "Ulan Cabanilla",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/wooden_picnic_table",
-   "source": "Poly Haven",
-   "attribution": false,
-   "uses": 1
   },
   {
    "kind": "model",

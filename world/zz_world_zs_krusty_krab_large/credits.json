@@ -437,16 +437,6 @@
   },
   {
    "kind": "model",
-   "name": "lib/dm_antenna",
-   "author": "Gamespice (modelled for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/clutter.py",
-   "source": "Gamespice map Blender model",
-   "attribution": false,
-   "uses": 1
-  },
-  {
-   "kind": "model",
    "name": "lib/dm_cablespool",
    "author": "TMC (modelled for gs-map)",
    "licence": "CC0-1.0",
@@ -557,13 +547,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/fxbottle",
+   "name": "lib/fxbookcase",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 71
+   "uses": 76
   },
   {
    "kind": "model",
@@ -863,7 +853,7 @@
    "url": "https://polyhaven.com/a/steel_frame_shelves_03",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 14
+   "uses": 10
   },
   {
    "kind": "model",
