@@ -733,7 +733,7 @@
    "url": "https://ambientcg.com/view?id=Tiles015",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
+   "uses": 2
   },
   {
    "kind": "texture",
@@ -2467,16 +2467,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Planks023B",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Planks023B",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Fabric049",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -2487,13 +2477,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete034",
+   "name": "pbr_Planks023B",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete034",
+   "url": "https://ambientcg.com/view?id=Planks023B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 1
+   "uses": 6
   },
   {
    "kind": "model",
