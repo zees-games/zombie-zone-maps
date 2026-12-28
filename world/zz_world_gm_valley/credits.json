@@ -77,10 +77,10 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_bicolour_gravel",
-   "author": "Dimitrios Savva",
+   "name": "pbr_rocks_ground_01",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/bicolour_gravel",
+   "url": "https://polyhaven.com/a/rocks_ground_01",
    "source": "polyhaven",
    "attribution": false,
    "uses": 9
@@ -113,7 +113,7 @@
    "url": "https://ambientcg.com/view?id=Concrete036",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 248
+   "uses": 245
   },
   {
    "kind": "texture",
@@ -567,13 +567,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_DiamondPlate009",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_rust_panels",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=DiamondPlate009",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 8
+   "uses": 32
   },
   {
    "kind": "texture",
@@ -613,7 +613,7 @@
    "url": "https://polyhaven.com/a/gravel_embedded_concrete",
    "source": "polyhaven",
    "attribution": false,
-   "uses": 12
+   "uses": 10
   },
   {
    "kind": "texture",
@@ -624,16 +624,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Concrete043A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete043A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 4
   },
   {
    "kind": "texture",
@@ -687,13 +677,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Concrete009",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_dirty_concrete",
+   "author": "Rob Tuytel",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete009",
-   "source": "ambientCG",
+   "url": "https://polyhaven.com/a/dirty_concrete",
+   "source": "polyhaven",
    "attribution": false,
-   "uses": 43
+   "uses": 45
   },
   {
    "kind": "texture",
@@ -873,7 +863,7 @@
    "url": "https://ambientcg.com/view?id=Metal001",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 33
+   "uses": 19
   },
   {
    "kind": "texture",
@@ -934,16 +924,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 115
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_dirty_concrete",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/dirty_concrete",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 2
   },
   {
    "kind": "texture",
@@ -1051,6 +1031,16 @@
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
    "url": "https://ambientcg.com/view?id=MetalWalkway005",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_DiamondPlate009",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=DiamondPlate009",
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
@@ -1313,7 +1303,7 @@
    "url": "https://ambientcg.com/view?id=Wood080",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 3
+   "uses": 1
   },
   {
    "kind": "texture",

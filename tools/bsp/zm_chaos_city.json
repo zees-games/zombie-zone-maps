@@ -21,6 +21,7 @@
   "flood_step": 0.3,
   "drop_ramps": 0.9,
   "thin_walls": true,
+  "terrain": {"walk_margin": 12},
   "caches_near_posts": true,
   "auto_lights": {
     "spacing": 6.0,

@@ -7,8 +7,9 @@
   "looked_up": 116,
   "drawn": 143,
   "by_tier": {
-   "addon": 68,
-   "default": 48
+   "addon": 66,
+   "default": 45,
+   "game": 5
   },
   "free_by_tier": {
    "addon": 133,
@@ -18,7 +19,14 @@
    "barricade_composite01",
    "buildings/tarp_ext_01",
    "concrete/indust_concretewall01c",
+   "models/props/roof1_sham/plaster_ceiling_01",
+   "models/props/roof2_sham/plaster_ceiling_01",
+   "models/props/roof3_sham/plaster_ceiling_01",
+   "models/props/roof4_sham/plaster_ceiling_01",
    "models/props/roof5_sham/rubberroof001a",
+   "models/props/roof6_sham/plaster_ceiling_01",
+   "models/props/roof7_sham/plaster_ceiling_01",
+   "models/props/roof8_sham/plaster_ceiling_01",
    "models/props/roof9_sham/rubberroof001a",
    "models/props_foliage/arbre01",
    "models/props_foliage/branch_city",
@@ -52,10 +60,7 @@
    "nature/dirtfloor009c",
    "plaster/plaster_ceiling_01",
    "plaster/plasterwall011",
-   "plaster/plasterwall030a",
-   "plaster/plasterwall042a",
    "plaster/plasterwall043c",
-   "plaster/plasterwall043d",
    "props/rubberroof001a",
    "shamtextures/farmfence_sham",
    "shamtextures/haybail_sham",
@@ -181,9 +186,5 @@
   "fits": 685,
   "fitted_in": 40,
   "unmeasured": 86
- },
- "collision": {
-  "props_without_collision": 8,
-  "undrawn_collision": 0
  }
 }

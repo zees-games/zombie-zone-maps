@@ -7,12 +7,13 @@
   "looked_up": 76,
   "drawn": 102,
   "by_tier": {
-   "addon": 64,
-   "default": 12
+   "addon": 62,
+   "default": 12,
+   "game": 2
   },
   "free_by_tier": {
-   "addon": 73,
-   "default": 22
+   "addon": 72,
+   "default": 23
   },
   "nearest_photo": [
    "models/firewavezzmodels/chair/cxbarrela",
@@ -149,14 +150,10 @@
   "gameplay_lost": 2
  },
  "prop_fit": {
-  "rescaled": 416,
+  "rescaled": 412,
   "unmeasured": 13,
   "boxed": 35,
-  "fits": 549,
+  "fits": 553,
   "fitted_in": 18
- },
- "collision": {
-  "props_without_collision": 3,
-  "undrawn_collision": 0
  }
 }

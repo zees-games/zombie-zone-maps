@@ -285853,24 +285853,6 @@
    "yaw": 270.276
   },
   {
-   "id": "furniture_table",
-   "at": [
-    204.768,
-    -151.18,
-    44.863
-   ],
-   "yaw": 225.0
-  },
-  {
-   "id": "furniture_television_modern",
-   "at": [
-    204.485,
-    -151.18,
-    44.349
-   ],
-   "yaw": 239.0
-  },
-  {
    "id": "survival_barrel",
    "at": [
     69.523,
@@ -304722,10 +304704,10 @@
    -118.733,
    -200.517,
    8.03,
-   3.973,
-   1.725,
-   1.712,
-   -15.35
+   3.959,
+   1.496,
+   1.699,
+   -16.52
   ],
   [
    5.291,
@@ -306232,10 +306214,10 @@
   ],
   [
    -2.039,
-   -189.227,
+   -189.195,
    -107.995,
-   3.629,
-   1.103,
+   3.705,
+   1.165,
    1.643,
    1.0
   ],
@@ -306627,13 +306609,112 @@
    -90.73
   ],
   [
-   -0.784,
-   -188.609,
-   -115.525,
-   2.298,
-   2.384,
-   5.58,
-   87.0
+   -1.766,
+   -189.207,
+   -116.512,
+   2.01,
+   1.188,
+   0.43,
+   -3.0
+  ],
+  [
+   0.985,
+   -188.659,
+   -116.401,
+   0.845,
+   2.284,
+   0.365,
+   -3.0
+  ],
+  [
+   -1.86,
+   -189.207,
+   -114.715,
+   2.01,
+   1.188,
+   0.567,
+   -3.0
+  ],
+  [
+   0.902,
+   -189.401,
+   -114.542,
+   0.806,
+   0.8,
+   0.509,
+   -3.0
+  ],
+  [
+   -3.162,
+   -188.979,
+   -115.65,
+   0.408,
+   0.731,
+   2.102,
+   -3.0
+  ],
+  [
+   -0.132,
+   -188.933,
+   -115.491,
+   1.167,
+   0.822,
+   2.102,
+   -3.0
+  ],
+  [
+   1.599,
+   -188.339,
+   -115.401,
+   0.4,
+   1.645,
+   1.919,
+   -3.0
+  ],
+  [
+   -1.81,
+   -189.138,
+   -115.674,
+   2.01,
+   0.411,
+   1.185,
+   -3.0
+  ],
+  [
+   0.941,
+   -188.443,
+   -115.507,
+   0.862,
+   1.853,
+   1.293,
+   -3.0
+  ],
+  [
+   0.892,
+   -188.219,
+   -114.636,
+   0.845,
+   1.405,
+   0.346,
+   -3.0
+  ],
+  [
+   0.21,
+   -188.089,
+   -115.473,
+   0.31,
+   0.742,
+   2.102,
+   -3.0
+  ],
+  [
+   0.322,
+   -187.572,
+   -115.468,
+   0.259,
+   0.112,
+   1.882,
+   -3.0
   ],
   [
    20.529,
@@ -317977,10 +318058,10 @@
   ],
   [
    197.205,
-   -150.687,
+   -150.656,
    36.346,
-   3.629,
-   1.103,
+   3.705,
+   1.165,
    1.643,
    138.5
   ],
@@ -317988,9 +318069,9 @@
    193.684,
    -150.399,
    39.666,
-   4.224,
+   4.294,
    1.594,
-   1.82,
+   2.082,
    -46.5
   ],
   [
@@ -331081,10 +331162,10 @@
   ],
   [
    221.673,
-   -143.322,
+   -143.291,
    -105.364,
-   3.629,
-   1.103,
+   3.705,
+   1.165,
    1.643,
    138.5
   ],
@@ -331092,9 +331173,9 @@
    216.67,
    -143.035,
    -100.54,
-   4.224,
+   4.294,
    1.594,
-   1.82,
+   2.082,
    -46.5
   ],
   [
@@ -332487,17 +332568,17 @@
    246.282,
    -126.899,
    39.616,
-   4.224,
+   4.294,
    1.594,
-   1.82,
+   2.082,
    178.5
   ],
   [
    246.141,
-   -127.187,
+   -127.155,
    44.454,
-   3.629,
-   1.103,
+   3.705,
+   1.165,
    1.643,
    3.5
   ],
@@ -344149,11 +344230,11 @@
   ],
   [
    38.361,
-   -156.372,
+   -156.338,
    178.956,
    2.909,
-   1.017,
-   1.63,
+   1.084,
+   1.623,
    -62.5
   ],
   [
@@ -349684,19 +349765,19 @@
   ],
   [
    -170.683,
-   -191.644,
+   -191.613,
    -81.452,
-   3.629,
-   1.103,
+   3.705,
+   1.165,
    1.643,
    -90.0
   ],
   [
    -177.856,
-   -191.644,
+   -191.613,
    -81.769,
-   3.629,
-   1.103,
+   3.705,
+   1.165,
    1.643,
    90.0
   ],
@@ -350845,12 +350926,12 @@
   ],
   [
    -170.669,
-   -191.286,
+   -191.33,
    -71.658,
-   3.77,
-   1.636,
-   1.625,
-   -94.53
+   4.401,
+   1.663,
+   1.889,
+   -94.51
   ],
   [
    -172.42,
@@ -353959,10 +354040,10 @@
   ],
   [
    -185.428,
-   -191.64,
+   -191.609,
    -153.489,
-   3.629,
-   1.103,
+   3.705,
+   1.165,
    1.643,
    132.0
   ],
@@ -389346,13 +389427,112 @@
    -180.0
   ],
   [
+   -290.368,
+   -190.708,
+   -104.047,
+   2.01,
+   1.188,
+   0.43,
+   -90.0
+  ],
+  [
+   -290.335,
+   -190.16,
+   -101.294,
+   0.845,
+   2.284,
+   0.365,
+   -90.0
+  ],
+  [
+   -292.167,
+   -190.708,
+   -104.047,
+   2.01,
+   1.188,
+   0.567,
+   -90.0
+  ],
+  [
+   -292.196,
+   -190.903,
+   -101.279,
+   0.806,
+   0.8,
+   0.509,
+   -90.0
+  ],
+  [
    -291.302,
-   -190.11,
-   -103.014,
-   2.298,
-   2.384,
-   5.58,
-   0.0
+   -190.48,
+   -105.396,
+   0.408,
+   0.731,
+   2.102,
+   -90.0
+  ],
+  [
+   -291.302,
+   -190.434,
+   -102.361,
+   1.167,
+   0.822,
+   2.102,
+   -90.0
+  ],
+  [
+   -291.302,
+   -189.84,
+   -100.629,
+   0.4,
+   1.645,
+   1.919,
+   -90.0
+  ],
+  [
+   -291.207,
+   -190.64,
+   -104.047,
+   2.01,
+   0.411,
+   1.185,
+   -90.0
+  ],
+  [
+   -291.23,
+   -189.945,
+   -101.291,
+   0.862,
+   1.853,
+   1.293,
+   -90.0
+  ],
+  [
+   -292.102,
+   -189.721,
+   -101.294,
+   0.845,
+   1.405,
+   0.346,
+   -90.0
+  ],
+  [
+   -291.302,
+   -189.59,
+   -102.019,
+   0.31,
+   0.742,
+   2.102,
+   -90.0
+  ],
+  [
+   -291.302,
+   -189.074,
+   -101.907,
+   0.259,
+   0.112,
+   1.882,
+   -90.0
   ],
   [
    -291.916,
@@ -394269,13 +394449,112 @@
    176.0
   ],
   [
-   -290.13,
-   -191.015,
-   -268.71,
-   2.087,
-   2.025,
-   5.452,
-   -35.0
+   -288.762,
+   -191.376,
+   -269.047,
+   1.997,
+   1.18,
+   0.427,
+   -125.0
+  ],
+  [
+   -290.321,
+   -191.024,
+   -266.763,
+   0.84,
+   2.269,
+   0.362,
+   -125.0
+  ],
+  [
+   -290.226,
+   -191.376,
+   -270.073,
+   1.997,
+   1.18,
+   0.563,
+   -125.0
+  ],
+  [
+   -291.814,
+   -191.76,
+   -267.854,
+   0.801,
+   0.794,
+   0.506,
+   -125.0
+  ],
+  [
+   -288.764,
+   -191.056,
+   -270.662,
+   0.406,
+   0.726,
+   2.088,
+   -125.0
+  ],
+  [
+   -290.49,
+   -191.221,
+   -268.196,
+   1.16,
+   0.817,
+   2.088,
+   -125.0
+  ],
+  [
+   -291.499,
+   -190.753,
+   -266.755,
+   0.397,
+   1.634,
+   1.906,
+   -125.0
+  ],
+  [
+   -289.447,
+   -191.308,
+   -269.522,
+   1.997,
+   0.408,
+   1.178,
+   -125.0
+  ],
+  [
+   -291.06,
+   -190.81,
+   -267.258,
+   0.856,
+   1.841,
+   1.284,
+   -125.0
+  ],
+  [
+   -291.777,
+   -190.588,
+   -267.745,
+   0.84,
+   1.396,
+   0.343,
+   -125.0
+  ],
+  [
+   -290.719,
+   -190.408,
+   -267.87,
+   0.308,
+   0.737,
+   2.088,
+   -125.0
+  ],
+  [
+   -290.803,
+   -189.905,
+   -267.75,
+   0.257,
+   0.111,
+   1.87,
+   -125.0
   ],
   [
    195.069,
@@ -397157,3286 +397436,6 @@
    0.319,
    90.0
   ]
- ],
- "phys_props": [
-  {
-   "model": "models/props_wasteland/controlroom_desk001b.mdl",
-   "at": [
-    -1.2895,
-    -189.1986,
-    -119.9001
-   ],
-   "yaw": 270.28,
-   "angles": [
-    -0.27,
-    270.28,
-    0.0
-   ],
-   "scale": 1.0,
-   "size": 2.1158,
-   "stand_in": "lib/ph_WoodenTable_01",
-   "phys": {
-    "kind": "furniture",
-    "mass": 30.0,
-    "health": 80.0,
-    "material": "wood"
-   },
-   "drop": [
-    21,
-    22,
-    23,
-    24,
-    25,
-    26,
-    27,
-    28,
-    29,
-    30,
-    31,
-    32,
-    33
-   ],
-   "prop": 25
-  },
-  {
-   "model": "models/props_wasteland/controlroom_filecabinet002a.mdl",
-   "at": [
-    -3.4406,
-    -189.1948,
-    -119.9969
-   ],
-   "yaw": 271.05,
-   "angles": [
-    0.03,
-    271.05,
-    0.04
-   ],
-   "scale": 1.0,
-   "size": 1.3654,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_file_cabinet_f07427",
-   "phys": {
-    "kind": "furniture",
-    "mass": 45.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    34
-   ],
-   "prop": 26
-  },
-  {
-   "model": "models/props_wasteland/controlroom_filecabinet002a.mdl",
-   "at": [
-    -2.94,
-    -189.195,
-    -120.0215
-   ],
-   "yaw": 269.99,
-   "angles": [
-    0.25,
-    269.99,
-    0.36
-   ],
-   "scale": 1.0,
-   "size": 1.3654,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_file_cabinet_f07427",
-   "phys": {
-    "kind": "furniture",
-    "mass": 45.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    35
-   ],
-   "prop": 27
-  },
-  {
-   "model": "models/props_lab/cactus.mdl",
-   "at": [
-    -2.9298,
-    -187.8583,
-    -120.1195
-   ],
-   "yaw": 337.3,
-   "angles": [
-    -1.34,
-    337.3,
-    0.04
-   ],
-   "scale": 1.0,
-   "size": 0.2628,
-   "stand_in": "lib/ph_potted_plant_04",
-   "phys": {
-    "kind": "generic",
-    "mass": 1.0,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [],
-   "prop": 28
-  },
-  {
-   "model": "models/props_wasteland/controlroom_filecabinet001a.mdl",
-   "at": [
-    -3.4386,
-    -187.8625,
-    -119.9731
-   ],
-   "yaw": 277.33,
-   "angles": [
-    0.03,
-    277.33,
-    0.04
-   ],
-   "scale": 1.0,
-   "size": 0.526,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_file_cabinet_f07427",
-   "phys": {
-    "kind": "furniture",
-    "mass": 45.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    36
-   ],
-   "prop": 29
-  },
-  {
-   "model": "models/props_wasteland/controlroom_desk001b.mdl",
-   "at": [
-    204.7738,
-    -151.0281,
-    44.8574
-   ],
-   "yaw": 225.0,
-   "scale": 1.0,
-   "size": 2.1158,
-   "stand_in": "lib/ph_WoodenTable_01",
-   "phys": {
-    "kind": "furniture",
-    "mass": 30.0,
-    "health": 80.0,
-    "material": "wood"
-   },
-   "drop": [
-    37,
-    38,
-    39,
-    40,
-    41,
-    42,
-    43,
-    44,
-    45,
-    46,
-    47,
-    48,
-    49
-   ],
-   "prop": 30
-  },
-  {
-   "model": "models/props_c17/furniturefridge001a.mdl",
-   "at": [
-    203.2613,
-    -151.0298,
-    45.0884
-   ],
-   "yaw": 315.0,
-   "scale": 1.0,
-   "size": 1.1774,
-   "stretch": 1.35,
-   "stand_in": "lib/sf_old_fridge_6b2862",
-   "phys": {
-    "kind": "furniture",
-    "mass": 80.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    50
-   ],
-   "prop": 31
-  },
-  {
-   "model": "models/props_junk/trashbin01a.mdl",
-   "at": [
-    202.7225,
-    -151.1846,
-    45.5101
-   ],
-   "yaw": 220.5,
-   "scale": 1.0,
-   "size": 0.7569,
-   "stretch": 1.35,
-   "stand_in": "lib/dm_indoorbin",
-   "phys": {
-    "kind": "debris",
-    "mass": 12.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    51
-   ],
-   "prop": 32
-  },
-  {
-   "model": "models/props_junk/trashbin01a.mdl",
-   "at": [
-    203.0901,
-    -151.1846,
-    45.8819
-   ],
-   "yaw": 224.5,
-   "scale": 1.0,
-   "size": 0.7569,
-   "stretch": 1.35,
-   "stand_in": "lib/dm_indoorbin",
-   "phys": {
-    "kind": "debris",
-    "mass": 12.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    52
-   ],
-   "prop": 33
-  },
-  {
-   "model": "models/props_lab/monitor01b.mdl",
-   "at": [
-    204.4857,
-    -150.4122,
-    44.3535
-   ],
-   "yaw": 239.0,
-   "angles": [
-    -8.0,
-    239.0,
-    0.0
-   ],
-   "scale": 1.0,
-   "size": 0.2802,
-   "stand_in": "lib/ph_television_02",
-   "phys": {
-    "kind": "debris",
-    "mass": 10.0,
-    "health": 15.0,
-    "material": "glass"
-   },
-   "drop": [
-    53
-   ],
-   "prop": 34
-  },
-  {
-   "model": "models/props_wasteland/barricade001a.mdl",
-   "at": [
-    250.9742,
-    -121.2393,
-    132.973
-   ],
-   "yaw": 99.31,
-   "angles": [
-    -0.02,
-    99.31,
-    -11.75
-   ],
-   "scale": 1.0,
-   "size": 0.804,
-   "stand_in": "lib/ph_modular_chainlink_fence",
-   "phys": {
-    "kind": "generic",
-    "mass": 63.8,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    54,
-    55,
-    56,
-    57,
-    58,
-    59,
-    60,
-    61,
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68,
-    69,
-    70,
-    71
-   ],
-   "prop": 35
-  },
-  {
-   "model": "models/props_wasteland/barricade001a.mdl",
-   "at": [
-    250.9666,
-    -121.2955,
-    130.2359
-   ],
-   "yaw": 88.94,
-   "angles": [
-    0.0,
-    88.94,
-    -0.92
-   ],
-   "scale": 1.0,
-   "size": 0.804,
-   "stretch": 2.5,
-   "stand_in": "lib/ph_modular_chainlink_fence",
-   "phys": {
-    "kind": "generic",
-    "mass": 46.9,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    72,
-    73,
-    74,
-    75,
-    76,
-    77,
-    78,
-    79,
-    80,
-    81,
-    82,
-    83,
-    84,
-    85,
-    86,
-    87,
-    88,
-    89
-   ],
-   "prop": 36
-  },
-  {
-   "model": "models/props_wasteland/barricade001a.mdl",
-   "at": [
-    251.3857,
-    -121.2804,
-    127.2031
-   ],
-   "yaw": 79.49,
-   "angles": [
-    0.29,
-    79.49,
-    -3.84
-   ],
-   "scale": 1.0,
-   "size": 0.804,
-   "stand_in": "lib/ph_modular_chainlink_fence",
-   "phys": {
-    "kind": "generic",
-    "mass": 52.1,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99,
-    100,
-    101,
-    102,
-    103,
-    104,
-    105,
-    106,
-    107
-   ],
-   "prop": 37
-  },
-  {
-   "model": "models/props_wasteland/barricade001a.mdl",
-   "at": [
-    79.8576,
-    -152.8497,
-    177.1951
-   ],
-   "yaw": 346.23,
-   "angles": [
-    -0.39,
-    346.23,
-    -10.61
-   ],
-   "scale": 1.0,
-   "size": 0.804,
-   "stand_in": "lib/ph_modular_chainlink_fence",
-   "phys": {
-    "kind": "generic",
-    "mass": 62.9,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    108,
-    109,
-    110,
-    111,
-    112,
-    113,
-    114,
-    115,
-    116,
-    117,
-    118,
-    119,
-    120,
-    121,
-    122,
-    123,
-    124,
-    125
-   ],
-   "prop": 38
-  },
-  {
-   "model": "models/props_wasteland/barricade001a.mdl",
-   "at": [
-    76.0872,
-    -152.9023,
-    176.5442
-   ],
-   "yaw": 355.87,
-   "angles": [
-    1.84,
-    355.87,
-    -12.58
-   ],
-   "scale": 1.0,
-   "size": 0.804,
-   "stand_in": "lib/ph_modular_chainlink_fence",
-   "phys": {
-    "kind": "generic",
-    "mass": 69.3,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    126,
-    127,
-    128,
-    129,
-    130,
-    131,
-    132,
-    133,
-    134,
-    135,
-    136,
-    137,
-    138,
-    139,
-    140,
-    141,
-    142,
-    143
-   ],
-   "prop": 39
-  },
-  {
-   "model": "models/props_wasteland/barricade001a.mdl",
-   "at": [
-    78.0229,
-    -152.8916,
-    176.7284
-   ],
-   "yaw": 353.85,
-   "angles": [
-    -1.43,
-    353.85,
-    -11.98
-   ],
-   "scale": 1.0,
-   "size": 0.804,
-   "stand_in": "lib/ph_modular_chainlink_fence",
-   "phys": {
-    "kind": "generic",
-    "mass": 67.5,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    144,
-    145,
-    146,
-    147,
-    148,
-    149,
-    150,
-    151,
-    152,
-    153,
-    154,
-    155,
-    156,
-    157,
-    158,
-    159,
-    160,
-    161
-   ],
-   "prop": 40
-  },
-  {
-   "model": "models/props_c17/oildrum001.mdl",
-   "at": [
-    69.5232,
-    -152.3937,
-    185.5849
-   ],
-   "yaw": 196.7,
-   "angles": [
-    0.64,
-    196.7,
-    1.03
-   ],
-   "scale": 1.0,
-   "size": 0.8512,
-   "stand_in": "lib/sf_oil_drum_61b602",
-   "phys": {
-    "kind": "barrel",
-    "mass": 40.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    162
-   ],
-   "prop": 41
-  },
-  {
-   "model": "models/props_c17/oildrum001.mdl",
-   "at": [
-    70.1078,
-    -152.3815,
-    185.4582
-   ],
-   "yaw": 99.03,
-   "angles": [
-    0.89,
-    99.03,
-    -1.52
-   ],
-   "scale": 1.0,
-   "size": 0.8512,
-   "skin": 2,
-   "stand_in": "lib/sf_oil_drum_61b602",
-   "phys": {
-    "kind": "barrel",
-    "mass": 40.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    163
-   ],
-   "prop": 42
-  },
-  {
-   "model": "models/props_wasteland/barricade001a.mdl",
-   "at": [
-    -276.7355,
-    -192.1748,
-    -219.4046
-   ],
-   "yaw": 70.5,
-   "scale": 1.0,
-   "size": 0.804,
-   "stretch": 2.5,
-   "stand_in": "lib/ph_modular_chainlink_fence",
-   "phys": {
-    "kind": "generic",
-    "mass": 45.5,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    171,
-    172,
-    173,
-    174,
-    175,
-    176,
-    177,
-    178,
-    179,
-    180,
-    181,
-    182,
-    183,
-    184,
-    185,
-    186,
-    187,
-    188
-   ],
-   "prop": 50
-  },
-  {
-   "model": "models/props_wasteland/barricade001a.mdl",
-   "at": [
-    -276.4365,
-    -192.1748,
-    -221.2124
-   ],
-   "yaw": 89.0,
-   "scale": 1.0,
-   "size": 0.804,
-   "stretch": 2.5,
-   "stand_in": "lib/ph_modular_chainlink_fence",
-   "phys": {
-    "kind": "generic",
-    "mass": 45.5,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    189,
-    190,
-    191,
-    192,
-    193,
-    194,
-    195,
-    196,
-    197,
-    198,
-    199,
-    200,
-    201,
-    202,
-    203,
-    204,
-    205,
-    206
-   ],
-   "prop": 51
-  },
-  {
-   "model": "models/props_wasteland/barricade001a.mdl",
-   "at": [
-    -276.4117,
-    -192.1748,
-    -223.0698
-   ],
-   "yaw": 280.0,
-   "scale": 1.0,
-   "size": 0.804,
-   "stretch": 2.5,
-   "stand_in": "lib/ph_modular_chainlink_fence",
-   "phys": {
-    "kind": "generic",
-    "mass": 45.5,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    207,
-    208,
-    209,
-    210,
-    211,
-    212,
-    213,
-    214,
-    215,
-    216,
-    217,
-    218,
-    219,
-    220,
-    221,
-    222,
-    223,
-    224
-   ],
-   "prop": 52
-  },
-  {
-   "model": "models/props_wasteland/barricade001a.mdl",
-   "at": [
-    -280.1131,
-    -190.6521,
-    16.4787
-   ],
-   "yaw": 268.5,
-   "scale": 1.0,
-   "size": 0.804,
-   "stretch": 2.5,
-   "stand_in": "lib/ph_modular_chainlink_fence",
-   "phys": {
-    "kind": "generic",
-    "mass": 45.5,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    225,
-    226,
-    227,
-    228,
-    229,
-    230,
-    231,
-    232,
-    233,
-    234,
-    235,
-    236,
-    237,
-    238,
-    239,
-    240,
-    241,
-    242
-   ],
-   "prop": 53
-  },
-  {
-   "model": "models/props_wasteland/barricade001a.mdl",
-   "at": [
-    -280.3341,
-    -190.6521,
-    14.6595
-   ],
-   "yaw": 287.0,
-   "scale": 1.0,
-   "size": 0.804,
-   "stretch": 2.5,
-   "stand_in": "lib/ph_modular_chainlink_fence",
-   "phys": {
-    "kind": "generic",
-    "mass": 45.5,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    243,
-    244,
-    245,
-    246,
-    247,
-    248,
-    249,
-    250,
-    251,
-    252,
-    253,
-    254,
-    255,
-    256,
-    257,
-    258,
-    259,
-    260
-   ],
-   "prop": 54
-  },
-  {
-   "model": "models/props_wasteland/barricade001a.mdl",
-   "at": [
-    -280.1703,
-    -190.6521,
-    18.3354
-   ],
-   "yaw": 77.5,
-   "scale": 1.0,
-   "size": 0.804,
-   "stretch": 2.5,
-   "stand_in": "lib/ph_modular_chainlink_fence",
-   "phys": {
-    "kind": "generic",
-    "mass": 45.5,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    261,
-    262,
-    263,
-    264,
-    265,
-    266,
-    267,
-    268,
-    269,
-    270,
-    271,
-    272,
-    273,
-    274,
-    275,
-    276,
-    277,
-    278
-   ],
-   "prop": 55
-  },
-  {
-   "model": "models/props_junk/wood_crate002a.mdl",
-   "at": [
-    -162.7752,
-    -190.4805,
-    276.0744
-   ],
-   "yaw": 3.52,
-   "angles": [
-    1.41,
-    3.52,
-    0.19
-   ],
-   "scale": 1.0,
-   "size": 1.5362,
-   "stand_in": "lib/ph_wooden_crate_01",
-   "phys": {
-    "kind": "crate",
-    "mass": 60.0,
-    "health": 80.0,
-    "material": "wood"
-   },
-   "drop": [
-    279
-   ],
-   "prop": 56
-  },
-  {
-   "model": "models/props_junk/wood_crate001a.mdl",
-   "at": [
-    -162.887,
-    -190.4888,
-    274.953
-   ],
-   "yaw": 347.36,
-   "angles": [
-    0.0,
-    347.36,
-    -0.46
-   ],
-   "scale": 1.0,
-   "size": 0.7797,
-   "stand_in": "lib/dm_wood_crate_cube",
-   "phys": {
-    "kind": "crate",
-    "mass": 60.0,
-    "health": 80.0,
-    "material": "wood"
-   },
-   "drop": [
-    280
-   ],
-   "prop": 57
-  },
-  {
-   "model": "models/props_junk/wood_crate001a.mdl",
-   "at": [
-    -161.9845,
-    -190.4916,
-    276.2309
-   ],
-   "yaw": 184.18,
-   "scale": 1.0,
-   "size": 0.7797,
-   "stand_in": "lib/dm_wood_crate_cube",
-   "phys": {
-    "kind": "crate",
-    "mass": 60.0,
-    "health": 80.0,
-    "material": "wood"
-   },
-   "drop": [
-    281
-   ],
-   "prop": 58
-  },
-  {
-   "model": "models/props_c17/playground_carousel01.mdl",
-   "at": [
-    -248.7168,
-    -192.1296,
-    -212.1408
-   ],
-   "yaw": 0.0,
-   "scale": 1.0,
-   "size": 2.7323,
-   "stand_in": "lib/dm_carousel",
-   "phys": {
-    "kind": "generic",
-    "mass": 400.0,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    282,
-    283,
-    284,
-    285,
-    286,
-    287,
-    288,
-    289,
-    290,
-    291,
-    292,
-    293,
-    294,
-    295
-   ],
-   "prop": 59
-  },
-  {
-   "model": "models/props_junk/wood_crate001a.mdl",
-   "at": [
-    -160.2929,
-    -190.4888,
-    275.1387
-   ],
-   "yaw": 91.36,
-   "angles": [
-    0.0,
-    91.36,
-    -0.46
-   ],
-   "scale": 1.0,
-   "size": 0.7797,
-   "stand_in": "lib/dm_wood_crate_cube",
-   "phys": {
-    "kind": "crate",
-    "mass": 60.0,
-    "health": 80.0,
-    "material": "wood"
-   },
-   "drop": [
-    296
-   ],
-   "prop": 60
-  },
-  {
-   "model": "models/props_wasteland/barricade001a.mdl",
-   "at": [
-    -273.6742,
-    -192.1767,
-    -163.1164
-   ],
-   "yaw": 310.5,
-   "scale": 1.0,
-   "size": 0.804,
-   "stretch": 2.5,
-   "stand_in": "lib/ph_modular_chainlink_fence",
-   "phys": {
-    "kind": "generic",
-    "mass": 45.5,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    297,
-    298,
-    299,
-    300,
-    301,
-    302,
-    303,
-    304,
-    305,
-    306,
-    307,
-    308,
-    309,
-    310,
-    311,
-    312,
-    313,
-    314
-   ],
-   "prop": 61
-  },
-  {
-   "model": "models/props_wasteland/barricade001a.mdl",
-   "at": [
-    -272.4912,
-    -192.1767,
-    -161.4779
-   ],
-   "yaw": 311.0,
-   "scale": 1.0,
-   "size": 0.804,
-   "stretch": 2.5,
-   "stand_in": "lib/ph_modular_chainlink_fence",
-   "phys": {
-    "kind": "generic",
-    "mass": 45.5,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    315,
-    316,
-    317,
-    318,
-    319,
-    320,
-    321,
-    322,
-    323,
-    324,
-    325,
-    326,
-    327,
-    328,
-    329,
-    330,
-    331,
-    332
-   ],
-   "prop": 62
-  },
-  {
-   "model": "models/props_wasteland/barricade001a.mdl",
-   "at": [
-    -271.4244,
-    -192.1767,
-    -159.988
-   ],
-   "yaw": 115.5,
-   "scale": 1.0,
-   "size": 0.804,
-   "stretch": 2.5,
-   "stand_in": "lib/ph_modular_chainlink_fence",
-   "phys": {
-    "kind": "generic",
-    "mass": 45.5,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    333,
-    334,
-    335,
-    336,
-    337,
-    338,
-    339,
-    340,
-    341,
-    342,
-    343,
-    344,
-    345,
-    346,
-    347,
-    348,
-    349,
-    350
-   ],
-   "prop": 63
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    233.3454,
-    -129.0494,
-    44.991
-   ],
-   "yaw": 180.0,
-   "angles": [
-    0.0,
-    180.0,
-    81.0
-   ],
-   "scale": 1.0,
-   "size": 1.3326,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    355
-   ],
-   "prop": 68
-  },
-  {
-   "model": "models/props_c17/oildrum001.mdl",
-   "at": [
-    233.5949,
-    -129.6754,
-    44.5136
-   ],
-   "yaw": 238.03,
-   "angles": [
-    0.89,
-    238.03,
-    -1.52
-   ],
-   "scale": 1.0,
-   "size": 0.8512,
-   "skin": 2,
-   "stand_in": "lib/sf_oil_drum_61b602",
-   "phys": {
-    "kind": "barrel",
-    "mass": 40.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    356
-   ],
-   "prop": 69
-  },
-  {
-   "model": "models/props_c17/oildrum001.mdl",
-   "at": [
-    214.8611,
-    -147.2014,
-    43.0183
-   ],
-   "yaw": 198.53,
-   "angles": [
-    0.89,
-    198.53,
-    -1.52
-   ],
-   "scale": 1.0,
-   "size": 0.8512,
-   "skin": 1,
-   "stand_in": "lib/sf_oil_drum_61b602",
-   "phys": {
-    "kind": "barrel",
-    "mass": 40.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    357
-   ],
-   "prop": 70
-  },
-  {
-   "model": "models/props_c17/oildrum001.mdl",
-   "at": [
-    214.3182,
-    -147.2014,
-    42.8617
-   ],
-   "yaw": 41.53,
-   "angles": [
-    0.89,
-    41.53,
-    -1.52
-   ],
-   "scale": 1.0,
-   "size": 0.8512,
-   "skin": 5,
-   "stand_in": "lib/sf_oil_drum_61b602",
-   "phys": {
-    "kind": "barrel",
-    "mass": 40.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    358
-   ],
-   "prop": 71
-  },
-  {
-   "model": "models/props_c17/oildrum001.mdl",
-   "at": [
-    232.1262,
-    -129.6754,
-    41.9942
-   ],
-   "yaw": 6.53,
-   "angles": [
-    0.89,
-    6.53,
-    -1.52
-   ],
-   "scale": 1.0,
-   "size": 0.8512,
-   "skin": 4,
-   "stand_in": "lib/sf_oil_drum_61b602",
-   "phys": {
-    "kind": "barrel",
-    "mass": 40.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    359
-   ],
-   "prop": 72
-  },
-  {
-   "model": "models/props_wasteland/barricade001a.mdl",
-   "at": [
-    -273.9676,
-    -192.1748,
-    -273.7561
-   ],
-   "yaw": 67.5,
-   "scale": 1.0,
-   "size": 0.804,
-   "stretch": 2.5,
-   "stand_in": "lib/ph_modular_chainlink_fence",
-   "phys": {
-    "kind": "generic",
-    "mass": 45.5,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    360,
-    361,
-    362,
-    363,
-    364,
-    365,
-    366,
-    367,
-    368,
-    369,
-    370,
-    371,
-    372,
-    373,
-    374,
-    375,
-    376,
-    377
-   ],
-   "prop": 73
-  },
-  {
-   "model": "models/props_wasteland/barricade001a.mdl",
-   "at": [
-    -274.6153,
-    -192.1748,
-    -271.5768
-   ],
-   "yaw": 84.5,
-   "scale": 1.0,
-   "size": 0.804,
-   "stretch": 2.5,
-   "stand_in": "lib/ph_modular_chainlink_fence",
-   "phys": {
-    "kind": "generic",
-    "mass": 45.5,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    378,
-    379,
-    380,
-    381,
-    382,
-    383,
-    384,
-    385,
-    386,
-    387,
-    388,
-    389,
-    390,
-    391,
-    392,
-    393,
-    394,
-    395
-   ],
-   "prop": 74
-  },
-  {
-   "model": "models/props_wasteland/barricade001a.mdl",
-   "at": [
-    -272.8322,
-    -192.1748,
-    -275.844
-   ],
-   "yaw": 222.5,
-   "scale": 1.0,
-   "size": 0.804,
-   "stretch": 2.5,
-   "stand_in": "lib/ph_modular_chainlink_fence",
-   "phys": {
-    "kind": "generic",
-    "mass": 45.5,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    396,
-    397,
-    398,
-    399,
-    400,
-    401,
-    402,
-    403,
-    404,
-    405,
-    406,
-    407,
-    408,
-    409,
-    410,
-    411,
-    412,
-    413
-   ],
-   "prop": 75
-  },
-  {
-   "model": "models/props_wasteland/barricade001a.mdl",
-   "at": [
-    -270.3633,
-    -192.1748,
-    -276.6727
-   ],
-   "yaw": 191.5,
-   "scale": 1.0,
-   "size": 0.804,
-   "stretch": 2.5,
-   "stand_in": "lib/ph_modular_chainlink_fence",
-   "phys": {
-    "kind": "generic",
-    "mass": 45.5,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    414,
-    415,
-    416,
-    417,
-    418,
-    419,
-    420,
-    421,
-    422,
-    423,
-    424,
-    425,
-    426,
-    427,
-    428,
-    429,
-    430,
-    431
-   ],
-   "prop": 76
-  },
-  {
-   "model": "models/props_wasteland/barricade001a.mdl",
-   "at": [
-    -267.7249,
-    -192.1748,
-    -276.7355
-   ],
-   "yaw": 175.0,
-   "scale": 1.0,
-   "size": 0.804,
-   "stretch": 2.5,
-   "stand_in": "lib/ph_modular_chainlink_fence",
-   "phys": {
-    "kind": "generic",
-    "mass": 45.5,
-    "health": 0.0,
-    "material": "other"
-   },
-   "drop": [
-    432,
-    433,
-    434,
-    435,
-    436,
-    437,
-    438,
-    439,
-    440,
-    441,
-    442,
-    443,
-    444,
-    445,
-    446,
-    447,
-    448,
-    449
-   ],
-   "prop": 77
-  },
-  {
-   "model": "models/props_c17/cashregister01a.mdl",
-   "at": [
-    -21.6027,
-    -172.3669,
-    155.5052
-   ],
-   "yaw": 225.0,
-   "scale": 1.0,
-   "size": 0.4466,
-   "stretch": 1.35,
-   "stand_in": "lib/ph_CashRegister_01",
-   "phys": {
-    "kind": "debris",
-    "mass": 4.0,
-    "health": 0.0,
-    "material": "plastic"
-   },
-   "drop": [
-    450
-   ],
-   "prop": 78
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -183.4496,
-    -193.5466,
-    -1.1481
-   ],
-   "yaw": 177.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1489
-   ],
-   "prop": 474
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -184.0268,
-    -193.5485,
-    -1.174
-   ],
-   "yaw": 177.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1490
-   ],
-   "prop": 475
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -184.766,
-    -195.0706,
-    -1.1491
-   ],
-   "yaw": 0.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1491
-   ],
-   "prop": 476
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -184.1868,
-    -195.0725,
-    -1.1485
-   ],
-   "yaw": 0.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1492
-   ],
-   "prop": 477
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -184.9793,
-    -192.0226,
-    -1.2061
-   ],
-   "yaw": 181.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1493
-   ],
-   "prop": 478
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -181.9732,
-    -193.5466,
-    -1.2087
-   ],
-   "yaw": 0.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1494
-   ],
-   "prop": 479
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -181.4513,
-    -195.0725,
-    -1.2038
-   ],
-   "yaw": 0.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1495
-   ],
-   "prop": 480
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -182.7714,
-    -195.0725,
-    -1.1967
-   ],
-   "yaw": 179.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1496
-   ],
-   "prop": 481
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -198.4172,
-    -195.0706,
-    4.2558
-   ],
-   "yaw": 268.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1497
-   ],
-   "prop": 482
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -198.4343,
-    -195.0725,
-    4.8349
-   ],
-   "yaw": 268.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1498
-   ],
-   "prop": 483
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -198.4343,
-    -193.5466,
-    2.1526
-   ],
-   "yaw": 91.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1499
-   ],
-   "prop": 484
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -198.4438,
-    -193.5485,
-    1.5754
-   ],
-   "yaw": 91.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1500
-   ],
-   "prop": 485
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -198.4381,
-    -192.0226,
-    2.1965
-   ],
-   "yaw": 269.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1501
-   ],
-   "prop": 486
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -198.4496,
-    -192.0245,
-    2.7756
-   ],
-   "yaw": 269.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1502
-   ],
-   "prop": 487
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -198.4629,
-    -192.0226,
-    4.1948
-   ],
-   "yaw": 271.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1503
-   ],
-   "prop": 488
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -198.4477,
-    -192.0245,
-    4.7739
-   ],
-   "yaw": 271.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1504
-   ],
-   "prop": 489
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -198.4172,
-    -192.0226,
-    8.1991
-   ],
-   "yaw": 271.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1505
-   ],
-   "prop": 490
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -198.4019,
-    -192.0245,
-    8.7782
-   ],
-   "yaw": 271.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1506
-   ],
-   "prop": 491
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -198.4743,
-    -195.0725,
-    2.8937
-   ],
-   "yaw": 269.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1507
-   ],
-   "prop": 492
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -198.4324,
-    -193.5466,
-    6.4065
-   ],
-   "yaw": 91.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1508
-   ],
-   "prop": 493
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -198.4039,
-    -193.5466,
-    7.7514
-   ],
-   "yaw": 270.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1509
-   ],
-   "prop": 494
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -198.4553,
-    -195.0706,
-    8.3287
-   ],
-   "yaw": 269.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1510
-   ],
-   "prop": 495
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -198.4896,
-    -195.0725,
-    9.6641
-   ],
-   "yaw": 90.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1511
-   ],
-   "prop": 496
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -196.596,
-    -195.0706,
-    -2.9394
-   ],
-   "yaw": 270.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1512
-   ],
-   "prop": 497
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -196.5922,
-    -195.0725,
-    -2.3622
-   ],
-   "yaw": 270.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1513
-   ],
-   "prop": 498
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -196.5712,
-    -195.0706,
-    1.966
-   ],
-   "yaw": 90.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1514
-   ],
-   "prop": 499
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -196.5751,
-    -195.0725,
-    1.3868
-   ],
-   "yaw": 90.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1515
-   ],
-   "prop": 500
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -196.6017,
-    -195.0706,
-    3.429
-   ],
-   "yaw": 271.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1516
-   ],
-   "prop": 501
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -196.5865,
-    -195.0725,
-    4.0081
-   ],
-   "yaw": 271.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1517
-   ],
-   "prop": 502
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -196.5846,
-    -193.5466,
-    -0.8782
-   ],
-   "yaw": 89.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1518
-   ],
-   "prop": 503
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -196.5731,
-    -193.5485,
-    -1.4554
-   ],
-   "yaw": 89.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1519
-   ],
-   "prop": 504
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -196.6132,
-    -192.0226,
-    3.3928
-   ],
-   "yaw": 88.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1520
-   ],
-   "prop": 505
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -196.5979,
-    -192.0245,
-    2.8137
-   ],
-   "yaw": 88.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1521
-   ],
-   "prop": 506
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -196.6189,
-    -195.0725,
-    -0.9125
-   ],
-   "yaw": 270.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1522
-   ],
-   "prop": 507
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -196.5788,
-    -193.5466,
-    0.8554
-   ],
-   "yaw": 91.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1523
-   ],
-   "prop": 508
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -196.6074,
-    -193.5485,
-    2.2136
-   ],
-   "yaw": 270.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1524
-   ],
-   "prop": 509
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -196.5751,
-    -192.0245,
-    -4.0862
-   ],
-   "yaw": 269.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1525
-   ],
-   "prop": 510
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -196.5979,
-    -192.0226,
-    -2.1888
-   ],
-   "yaw": 269.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1526
-   ],
-   "prop": 511
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -196.5922,
-    -192.0245,
-    -0.8554
-   ],
-   "yaw": 88.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1527
-   ],
-   "prop": 512
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -196.5827,
-    -192.0245,
-    0.8515
-   ],
-   "yaw": 272.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1528
-   ],
-   "prop": 513
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -213.6286,
-    -195.0706,
-    -7.4524
-   ],
-   "yaw": 268.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1529
-   ],
-   "prop": 514
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -213.6496,
-    -195.0725,
-    -6.8732
-   ],
-   "yaw": 268.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1530
-   ],
-   "prop": 515
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -213.6515,
-    -193.5466,
-    -5.2597
-   ],
-   "yaw": 271.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1531
-   ],
-   "prop": 516
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -213.6362,
-    -193.5485,
-    -4.6806
-   ],
-   "yaw": 271.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1532
-   ],
-   "prop": 517
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -213.5677,
-    -195.0706,
-    -3.2861
-   ],
-   "yaw": 89.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1533
-   ],
-   "prop": 518
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -213.5619,
-    -195.0725,
-    -3.8652
-   ],
-   "yaw": 89.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1534
-   ],
-   "prop": 519
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -213.5124,
-    -192.0226,
-    -2.1641
-   ],
-   "yaw": 90.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1535
-   ],
-   "prop": 520
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -213.5162,
-    -192.0245,
-    -2.7432
-   ],
-   "yaw": 90.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1536
-   ],
-   "prop": 521
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -213.6667,
-    -192.0226,
-    -9.9898
-   ],
-   "yaw": 90.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1537
-   ],
-   "prop": 522
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -213.6686,
-    -195.0706,
-    -10.1136
-   ],
-   "yaw": 87.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1538
-   ],
-   "prop": 523
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -213.6705,
-    -195.0725,
-    -8.7211
-   ],
-   "yaw": 90.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1539
-   ],
-   "prop": 524
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -213.6,
-    -193.5466,
-    -2.5794
-   ],
-   "yaw": 94.5,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1540
-   ],
-   "prop": 525
-  },
-  {
-   "model": "models/props_junk/wood_pallet001a.mdl",
-   "at": [
-    -213.5333,
-    -195.0725,
-    -1.9526
-   ],
-   "yaw": 86.0,
-   "scale": 1.0,
-   "size": 1.3326,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "phys": {
-    "kind": "crate",
-    "mass": 18.0,
-    "health": 40.0,
-    "material": "wood"
-   },
-   "drop": [
-    1541
-   ],
-   "prop": 526
-  },
-  {
-   "model": "models/props_forest/shelves_wood.mdl",
-   "at": [
-    200.865,
-    -151.0332,
-    30.2665
-   ],
-   "yaw": 315.5,
-   "scale": 1.0,
-   "size": 2.4554,
-   "stand_in": "lib/dm_woodshelves",
-   "phys": {
-    "kind": "furniture",
-    "mass": 40.0,
-    "health": 80.0,
-    "material": "wood"
-   },
-   "drop": [
-    3275
-   ],
-   "prop": 1008
-  },
-  {
-   "model": "models/props_forest/shelves_wood.mdl",
-   "at": [
-    198.6192,
-    -151.0332,
-    32.5219
-   ],
-   "yaw": 134.0,
-   "scale": 1.0,
-   "size": 2.4554,
-   "stand_in": "lib/dm_woodshelves",
-   "phys": {
-    "kind": "furniture",
-    "mass": 40.0,
-    "health": 80.0,
-    "material": "wood"
-   },
-   "drop": [
-    3276
-   ],
-   "prop": 1009
-  },
-  {
-   "model": "models/props_interiors/vendingmachinesoda01a.mdl",
-   "at": [
-    -23.6615,
-    -173.1318,
-    156.0975
-   ],
-   "yaw": 315.0,
-   "scale": 1.0,
-   "size": 1.8851,
-   "stretch": 1.35,
-   "stand_in": "lib/sf_red_japanese_vending_machine_a8a687",
-   "phys": {
-    "kind": "furniture",
-    "mass": 150.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    6536
-   ],
-   "prop": 1616
-  },
-  {
-   "model": "models/props_forest/table_shed.mdl",
-   "at": [
-    -21.4838,
-    -173.1311,
-    159.979
-   ],
-   "yaw": 315.0,
-   "scale": 1.0,
-   "size": 1.78,
-   "stand_in": "lib/own_set_178x68x92_6a5a48_tableshedcc0f4c",
-   "phys": {
-    "kind": "furniture",
-    "mass": 30.0,
-    "health": 80.0,
-    "material": "wood"
-   },
-   "drop": [
-    6561
-   ],
-   "prop": 1628
-  },
-  {
-   "model": "models/props_forest/shelves_wood.mdl",
-   "at": [
-    -19.5458,
-    -173.1312,
-    162.7252
-   ],
-   "yaw": 45.0,
-   "scale": 1.0,
-   "size": 2.4554,
-   "stand_in": "lib/dm_woodshelves",
-   "phys": {
-    "kind": "furniture",
-    "mass": 40.0,
-    "health": 80.0,
-    "material": "wood"
-   },
-   "drop": [
-    6562
-   ],
-   "prop": 1629
-  },
-  {
-   "model": "models/props_forest/shelves.mdl",
-   "at": [
-    -21.6667,
-    -172.06,
-    159.8036
-   ],
-   "yaw": 315.0,
-   "scale": 1.0,
-   "size": 1.405,
-   "stretch": 2.5,
-   "stand_in": "lib/dm_woodshelves",
-   "phys": {
-    "kind": "furniture",
-    "mass": 40.0,
-    "health": 80.0,
-    "material": "wood"
-   },
-   "drop": [
-    6563
-   ],
-   "prop": 1630
-  },
-  {
-   "model": "models/props_junk/cinderblock01a.mdl",
-   "at": [
-    -170.1908,
-    -192.2848,
-    -70.4336
-   ],
-   "yaw": 178.5,
-   "angles": [
-    0.0,
-    178.5,
-    90.0
-   ],
-   "scale": 1.0,
-   "size": 0.4325,
-   "stand_in": "lib/dm_cinder_block_upright",
-   "phys": {
-    "kind": "debris",
-    "mass": 14.0,
-    "health": 60.0,
-    "material": "stone"
-   },
-   "drop": [
-    7160
-   ],
-   "prop": 1763
-  },
-  {
-   "model": "models/props_junk/cinderblock01a.mdl",
-   "at": [
-    -171.5809,
-    -192.2848,
-    -70.4526
-   ],
-   "yaw": 70.0,
-   "angles": [
-    0.0,
-    70.0,
-    90.0
-   ],
-   "scale": 1.0,
-   "size": 0.4325,
-   "stand_in": "lib/dm_cinder_block_upright",
-   "phys": {
-    "kind": "debris",
-    "mass": 14.0,
-    "health": 60.0,
-    "material": "stone"
-   },
-   "drop": [
-    7161
-   ],
-   "prop": 1764
-  },
-  {
-   "model": "models/props_junk/cinderblock01a.mdl",
-   "at": [
-    -171.4805,
-    -192.1705,
-    -70.6961
-   ],
-   "yaw": 254.0,
-   "angles": [
-    0.0,
-    254.0,
-    -180.0
-   ],
-   "scale": 1.0,
-   "size": 0.4325,
-   "stand_in": "lib/dm_cinder_block_upright",
-   "phys": {
-    "kind": "debris",
-    "mass": 14.0,
-    "health": 60.0,
-    "material": "stone"
-   },
-   "drop": [
-    7162
-   ],
-   "prop": 1765
-  },
-  {
-   "model": "models/props_junk/trashdumpster01a.mdl",
-   "at": [
-    -155.5162,
-    -192.0352,
-    -139.7369
-   ],
-   "yaw": 1.5,
-   "scale": 1.0,
-   "size": 1.5149,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_dumpster_cyberpunk_game_assets_b0d030",
-   "phys": {
-    "kind": "furniture",
-    "mass": 180.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    7452
-   ],
-   "prop": 1809
-  },
-  {
-   "model": "models/props_junk/trashdumpster01a.mdl",
-   "at": [
-    -195.5619,
-    -192.1762,
-    -183.7539
-   ],
-   "yaw": 244.0,
-   "scale": 1.0,
-   "size": 1.5149,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_dumpster_cyberpunk_game_assets_b0d030",
-   "phys": {
-    "kind": "furniture",
-    "mass": 180.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    7611
-   ],
-   "prop": 1868
-  },
-  {
-   "model": "models/props_junk/trashdumpster01a.mdl",
-   "at": [
-    -187.7541,
-    -192.0238,
-    -130.0486
-   ],
-   "yaw": 359.5,
-   "scale": 1.0,
-   "size": 1.5149,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_dumpster_cyberpunk_game_assets_b0d030",
-   "phys": {
-    "kind": "furniture",
-    "mass": 180.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    7634
-   ],
-   "prop": 1881
-  },
-  {
-   "model": "models/props_junk/trashdumpster01a.mdl",
-   "at": [
-    -206.5283,
-    -192.1762,
-    -185.4141
-   ],
-   "yaw": 46.5,
-   "scale": 1.0,
-   "size": 1.5149,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_dumpster_cyberpunk_game_assets_b0d030",
-   "phys": {
-    "kind": "furniture",
-    "mass": 180.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    7635
-   ],
-   "prop": 1882
-  },
-  {
-   "model": "models/props_junk/trashdumpster01a.mdl",
-   "at": [
-    -207.7913,
-    -192.1762,
-    -186.6886
-   ],
-   "yaw": 49.0,
-   "scale": 1.0,
-   "size": 1.5149,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_dumpster_cyberpunk_game_assets_b0d030",
-   "phys": {
-    "kind": "furniture",
-    "mass": 180.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    7636
-   ],
-   "prop": 1883
-  },
-  {
-   "model": "models/props_junk/trashdumpster01a.mdl",
-   "at": [
-    -226.5598,
-    -192.0238,
-    -200.6359
-   ],
-   "yaw": 268.5,
-   "scale": 1.0,
-   "size": 1.5149,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_dumpster_cyberpunk_game_assets_b0d030",
-   "phys": {
-    "kind": "furniture",
-    "mass": 180.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    7874
-   ],
-   "prop": 1930
-  },
-  {
-   "model": "models/props_junk/trashdumpster01a.mdl",
-   "at": [
-    -248.5458,
-    -192.1762,
-    -200.3112
-   ],
-   "yaw": 133.5,
-   "scale": 1.0,
-   "size": 1.5149,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_dumpster_cyberpunk_game_assets_b0d030",
-   "phys": {
-    "kind": "furniture",
-    "mass": 180.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    8063
-   ],
-   "prop": 1987
-  },
-  {
-   "model": "models/props_junk/trashdumpster01a.mdl",
-   "at": [
-    -249.7745,
-    -192.1762,
-    -199.1244
-   ],
-   "yaw": 135.5,
-   "scale": 1.0,
-   "size": 1.5149,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_dumpster_cyberpunk_game_assets_b0d030",
-   "phys": {
-    "kind": "furniture",
-    "mass": 180.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    8064
-   ],
-   "prop": 1988
-  },
-  {
-   "model": "models/props_junk/trashdumpster01a.mdl",
-   "at": [
-    -229.7434,
-    -192.4771,
-    113.9255
-   ],
-   "yaw": 225.0,
-   "scale": 1.0,
-   "size": 1.5149,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_dumpster_cyberpunk_game_assets_b0d030",
-   "phys": {
-    "kind": "furniture",
-    "mass": 180.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    8673
-   ],
-   "prop": 2204
-  },
-  {
-   "model": "models/props_forest/shelves_wood.mdl",
-   "at": [
-    -152.4698,
-    -190.5048,
-    276.454
-   ],
-   "yaw": 90.0,
-   "scale": 1.0,
-   "size": 2.4554,
-   "stand_in": "lib/dm_woodshelves",
-   "phys": {
-    "kind": "furniture",
-    "mass": 40.0,
-    "health": 80.0,
-    "material": "wood"
-   },
-   "drop": [
-    10699
-   ],
-   "prop": 2760
-  },
-  {
-   "model": "models/props_forest/shelves_wood.mdl",
-   "at": [
-    -157.2765,
-    -190.5048,
-    272.186
-   ],
-   "yaw": 270.0,
-   "scale": 1.0,
-   "size": 2.4554,
-   "stand_in": "lib/dm_woodshelves",
-   "phys": {
-    "kind": "furniture",
-    "mass": 40.0,
-    "health": 80.0,
-    "material": "wood"
-   },
-   "drop": [
-    10737
-   ],
-   "prop": 2767
-  },
-  {
-   "model": "models/props_forest/table_shed.mdl",
-   "at": [
-    -156.6683,
-    -190.5047,
-    274.9349
-   ],
-   "yaw": 181.5,
-   "scale": 1.0,
-   "size": 1.78,
-   "stand_in": "lib/own_set_178x68x92_6a5a48_tableshedcc0f4c",
-   "phys": {
-    "kind": "furniture",
-    "mass": 30.0,
-    "health": 80.0,
-    "material": "wood"
-   },
-   "drop": [
-    10738
-   ],
-   "prop": 2768
-  },
-  {
-   "model": "models/props_forest/table_shed.mdl",
-   "at": [
-    70.4626,
-    -164.1395,
-    181.8261
-   ],
-   "yaw": 90.0,
-   "scale": 1.0,
-   "size": 1.78,
-   "stand_in": "lib/own_set_178x68x92_6a5a48_tableshedcc0f4c",
-   "phys": {
-    "kind": "furniture",
-    "mass": 30.0,
-    "health": 80.0,
-    "material": "wood"
-   },
-   "drop": [
-    11112
-   ],
-   "prop": 2862
-  },
-  {
-   "model": "models/props_junk/trashdumpster01a.mdl",
-   "at": [
-    -228.3809,
-    -192.0238,
-    -244.5055
-   ],
-   "yaw": 87.0,
-   "scale": 1.0,
-   "size": 1.5149,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_dumpster_cyberpunk_game_assets_b0d030",
-   "phys": {
-    "kind": "furniture",
-    "mass": 180.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    11776
-   ],
-   "prop": 3059
-  },
-  {
-   "model": "models/props_junk/trashdumpster01a.mdl",
-   "at": [
-    -226.6721,
-    -192.0238,
-    -244.4369
-   ],
-   "yaw": 90.5,
-   "scale": 1.0,
-   "size": 1.5149,
-   "stretch": 2.5,
-   "stand_in": "lib/sf_dumpster_cyberpunk_game_assets_b0d030",
-   "phys": {
-    "kind": "furniture",
-    "mass": 180.0,
-    "health": 0.0,
-    "material": "metal"
-   },
-   "drop": [
-    11777
-   ],
-   "prop": 3060
-  },
-  {
-   "model": "models/props_forest/shelves.mdl",
-   "at": [
-    -22.924,
-    -172.5172,
-    157.1503
-   ],
-   "yaw": 405.0,
-   "scale": 1.0,
-   "size": 1.405,
-   "stretch": 2.5,
-   "stand_in": "lib/dm_woodshelves",
-   "phys": {
-    "kind": "furniture",
-    "mass": 40.0,
-    "health": 80.0,
-    "material": "wood"
-   },
-   "drop": [
-    12145
-   ],
-   "prop": 3099
-  },
-  {
-   "model": "models/props_forest/shelves_wood.mdl",
-   "at": [
-    -18.8404,
-    -173.1312,
-    156.1724
-   ],
-   "yaw": 135.0,
-   "scale": 1.0,
-   "size": 2.4554,
-   "stand_in": "lib/dm_woodshelves",
-   "phys": {
-    "kind": "furniture",
-    "mass": 40.0,
-    "health": 80.0,
-    "material": "wood"
-   },
-   "drop": [
-    12146
-   ],
-   "prop": 3100
-  }
  ],
  "lights": [
   {

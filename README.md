@@ -121,6 +121,14 @@ python3 -P tools/import_bsp.py tools/bsp/<id>.json <file.bsp>
 
 The spec in `tools/bsp/` names the author, source page, licence and mode. The `.bsp` is not committed; download it from the page in the spec. Per-map notes are in [docs/import-notes.md](docs/import-notes.md).
 
+## Shared props
+
+| What | Where |
+|---|---|
+| Models and PBR sets shared by the games | [zees-games/common-props](https://github.com/zees-games/common-props), checked out beside this repository |
+| Staging them as `.stores/` | gs-map-convert `tools/stage_stores.sh <this repository>` (takes `../common-props` by default) |
+| Getting `.stores/` without staging | gs-bootstrap fetches the `gamemann/zz-stores` pack pinned in `content.lock.json`: only the sets and models the worlds draw, CC0 only. Rebuild it with gs-map-convert `tools/build_stores_slice.py` when a world draws something new |
+
 ## Quality and ongoing improvement
 
 The models, textures, animations, sounds and maps in this pack are improved automatically and recursively by AI agents. [Nightly](https://github.com/gamemann/nightly) keeps a board of improvement items. Agents pick up an item, make the change, render fresh frames and check them with a visual judge. Judge findings become new items, and the loop repeats until the result is production quality. Improvements ship as new pack versions, and the screenshots in this README are re-shot each time. Some assets are still low quality today.

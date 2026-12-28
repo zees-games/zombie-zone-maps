@@ -7,8 +7,9 @@
   "looked_up": 91,
   "drawn": 90,
   "by_tier": {
-   "addon": 82,
-   "default": 9
+   "addon": 79,
+   "default": 9,
+   "game": 3
   },
   "free_by_tier": {
    "addon": 73,
@@ -84,14 +85,10 @@
   "gameplay_lost": 1
  },
  "prop_fit": {
-  "fits": 440,
-  "rescaled": 427,
+  "fits": 449,
+  "rescaled": 418,
   "boxed": 4,
   "fitted_in": 20,
   "unmeasured": 1
- },
- "collision": {
-  "props_without_collision": 27,
-  "undrawn_collision": 0
  }
 }
