@@ -65795,6 +65795,4438 @@
    -67.5
   ]
  ],
+ "phys_props": [
+  {
+   "model": "models/props_wasteland/prison_bedframe001b.mdl",
+   "at": [
+    -5.5194,
+    0.6886,
+    18.4098
+   ],
+   "yaw": 178.5,
+   "scale": 1.0,
+   "size": 1.3763,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_old_bed_frame",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "prop": 0
+  },
+  {
+   "model": "models/props_wasteland/prison_bedframe001b.mdl",
+   "at": [
+    -5.4646,
+    0.6886,
+    15.5909
+   ],
+   "yaw": 178.5,
+   "scale": 1.0,
+   "size": 1.3763,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_old_bed_frame",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "prop": 1
+  },
+  {
+   "model": "models/props_wasteland/prison_bedframe001b.mdl",
+   "at": [
+    -5.5365,
+    0.6886,
+    21.2488
+   ],
+   "yaw": 178.5,
+   "scale": 1.0,
+   "size": 1.3763,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_old_bed_frame",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "prop": 2
+  },
+  {
+   "model": "models/props_wasteland/prison_bedframe001b.mdl",
+   "at": [
+    0.8573,
+    0.6886,
+    15.2972
+   ],
+   "yaw": 178.5,
+   "scale": 1.0,
+   "size": 1.3763,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_old_bed_frame",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+   ],
+   "prop": 3
+  },
+  {
+   "model": "models/props_wasteland/prison_bedframe001b.mdl",
+   "at": [
+    0.9144,
+    0.6886,
+    18.1356
+   ],
+   "yaw": 178.5,
+   "scale": 1.0,
+   "size": 1.3763,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_old_bed_frame",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+   ],
+   "prop": 4
+  },
+  {
+   "model": "models/props_c17/furniturecouch001a.mdl",
+   "at": [
+    -2.9507,
+    0.6118,
+    10.5736
+   ],
+   "yaw": 266.5,
+   "scale": 1.0,
+   "size": 1.6506,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    45
+   ],
+   "prop": 5
+  },
+  {
+   "model": "models/props_interiors/furniture_desk01a.mdl",
+   "at": [
+    -5.6579,
+    0.5948,
+    13.8112
+   ],
+   "yaw": 356.5,
+   "scale": 1.0,
+   "size": 1.4626,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_outdoor_table_chair_set_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    46
+   ],
+   "prop": 6
+  },
+  {
+   "model": "models/props_interiors/furniture_desk01a.mdl",
+   "at": [
+    -4.0768,
+    0.5948,
+    13.8303
+   ],
+   "yaw": 356.5,
+   "scale": 1.0,
+   "size": 1.4626,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_outdoor_table_chair_set_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    47
+   ],
+   "prop": 7
+  },
+  {
+   "model": "models/props_interiors/furniture_desk01a.mdl",
+   "at": [
+    -4.934,
+    1.3949,
+    13.8494
+   ],
+   "yaw": 363.5,
+   "angles": [
+    0.03,
+    363.5,
+    179.5
+   ],
+   "scale": 1.0,
+   "size": 1.4626,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_outdoor_table_chair_set_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+   ],
+   "prop": 8
+  },
+  {
+   "model": "models/props_c17/furnituretable002a.mdl",
+   "at": [
+    -2.0574,
+    0.6256,
+    13.9256
+   ],
+   "yaw": 266.5,
+   "scale": 1.0,
+   "size": 1.2244,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_gallinera_table",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    80
+   ],
+   "prop": 9
+  },
+  {
+   "model": "models/props_c17/furniturechair001a.mdl",
+   "at": [
+    -2.0391,
+    0.5925,
+    13.5057
+   ],
+   "yaw": 266.5,
+   "scale": 1.0,
+   "size": 0.6584,
+   "stand_in": "lib/ph_gallinera_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 7.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97
+   ],
+   "prop": 10
+  },
+  {
+   "model": "models/props_interiors/vendingmachinesoda01a.mdl",
+   "at": [
+    11.4513,
+    3.3474,
+    17.0113
+   ],
+   "yaw": 180.5,
+   "scale": 1.0,
+   "size": 1.8842,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    98
+   ],
+   "prop": 11
+  },
+  {
+   "model": "models/props_junk/plasticcrate01a.mdl",
+   "at": [
+    11.5062,
+    3.3629,
+    18.2309
+   ],
+   "yaw": 268.5,
+   "angles": [
+    -0.27,
+    268.5,
+    -179.96
+   ],
+   "scale": 1.0,
+   "size": 0.4952,
+   "skin": 1,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_plastic_crate_02",
+   "phys": {
+    "kind": "crate",
+    "mass": 3.0,
+    "health": 0.0,
+    "material": "plastic"
+   },
+   "drop": [
+    99
+   ],
+   "prop": 12
+  },
+  {
+   "model": "models/props_junk/plasticcrate01a.mdl",
+   "at": [
+    11.5252,
+    3.3629,
+    17.8308
+   ],
+   "yaw": 260.0,
+   "angles": [
+    -0.27,
+    260.0,
+    -179.96
+   ],
+   "scale": 1.0,
+   "size": 0.4952,
+   "skin": 2,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_plastic_crate_02",
+   "phys": {
+    "kind": "crate",
+    "mass": 3.0,
+    "health": 0.0,
+    "material": "plastic"
+   },
+   "drop": [
+    100
+   ],
+   "prop": 13
+  },
+  {
+   "model": "models/props_junk/plasticcrate01a.mdl",
+   "at": [
+    11.5252,
+    3.6486,
+    18.0213
+   ],
+   "yaw": 225.5,
+   "angles": [
+    -0.27,
+    225.5,
+    -179.96
+   ],
+   "scale": 1.0,
+   "size": 0.4952,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_plastic_crate_02",
+   "phys": {
+    "kind": "crate",
+    "mass": 3.0,
+    "health": 0.0,
+    "material": "plastic"
+   },
+   "drop": [
+    101
+   ],
+   "prop": 14
+  },
+  {
+   "model": "models/props_junk/garbage_plasticbottle003a.mdl",
+   "at": [
+    11.449,
+    3.9107,
+    17.888
+   ],
+   "yaw": 314.48,
+   "angles": [
+    1.67,
+    314.48,
+    -1.39
+   ],
+   "scale": 1.0,
+   "size": 0.4033,
+   "stand_in": "lib/dm_plasticbottle",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.0,
+    "health": 1.0,
+    "material": "glass"
+   },
+   "drop": [
+    102
+   ],
+   "prop": 15
+  },
+  {
+   "model": "models/props_junk/garbage_plasticbottle002a.mdl",
+   "at": [
+    11.6014,
+    3.9809,
+    18.0975
+   ],
+   "yaw": 314.48,
+   "angles": [
+    1.67,
+    314.48,
+    -1.39
+   ],
+   "scale": 1.0,
+   "size": 0.3896,
+   "stand_in": "lib/dm_plasticbottle",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.0,
+    "health": 1.0,
+    "material": "glass"
+   },
+   "drop": [
+    103
+   ],
+   "prop": 16
+  },
+  {
+   "model": "models/props_interiors/furniture_shelf01a.mdl",
+   "at": [
+    0.7239,
+    3.3979,
+    14.857
+   ],
+   "yaw": 360.0,
+   "scale": 1.0,
+   "size": 1.5013,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 67.1,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    104
+   ],
+   "prop": 17
+  },
+  {
+   "model": "models/props_interiors/furniture_desk01a.mdl",
+   "at": [
+    1.9812,
+    3.357,
+    17.2973
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.4626,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_outdoor_table_chair_set_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    105
+   ],
+   "prop": 18
+  },
+  {
+   "model": "models/props_wasteland/kitchen_shelf001a.mdl",
+   "at": [
+    8.3832,
+    0.6101,
+    5.5252
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.0124,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 161.7,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    108
+   ],
+   "prop": 21
+  },
+  {
+   "model": "models/props_wasteland/kitchen_shelf001a.mdl",
+   "at": [
+    10.212,
+    0.6101,
+    5.5443
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.0124,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 161.7,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    109
+   ],
+   "prop": 22
+  },
+  {
+   "model": "models/props_c17/furnituretable002a.mdl",
+   "at": [
+    9.144,
+    0.6256,
+    9.2964
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.2244,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_gallinera_table",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    110
+   ],
+   "prop": 23
+  },
+  {
+   "model": "models/props_junk/plasticcrate01a.mdl",
+   "at": [
+    9.144,
+    1.3436,
+    9.3155
+   ],
+   "yaw": 285.0,
+   "scale": 1.0,
+   "size": 0.4952,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_plastic_crate_02",
+   "phys": {
+    "kind": "crate",
+    "mass": 3.0,
+    "health": 0.0,
+    "material": "plastic"
+   },
+   "drop": [
+    111
+   ],
+   "prop": 24
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    7.7153,
+    3.5243,
+    13.9637
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8614,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 40.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    113
+   ],
+   "prop": 26
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    8.4772,
+    3.5243,
+    13.9827
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8614,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 40.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    114
+   ],
+   "prop": 27
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    7.8105,
+    3.5243,
+    13.4303
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8614,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 40.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    115
+   ],
+   "prop": 28
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    8.382,
+    3.5243,
+    13.4684
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8614,
+   "skin": 1,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 40.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    116
+   ],
+   "prop": 29
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    9.3155,
+    3.5243,
+    13.9446
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8614,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 40.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    117
+   ],
+   "prop": 30
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    8.1343,
+    4.4005,
+    13.5446
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8614,
+   "skin": 1,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 40.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    118
+   ],
+   "prop": 31
+  },
+  {
+   "model": "models/props_c17/furniturecouch001a.mdl",
+   "at": [
+    -5.1795,
+    0.6499,
+    3.2011
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.6506,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    119
+   ],
+   "prop": 32
+  },
+  {
+   "model": "models/props_c17/furniturecouch001a.mdl",
+   "at": [
+    5.2218,
+    0.6499,
+    3.2392
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.6506,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    120
+   ],
+   "prop": 33
+  },
+  {
+   "model": "models/props_wasteland/kitchen_shelf001a.mdl",
+   "at": [
+    -3.6588,
+    0.7625,
+    3.0473
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.0124,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 161.7,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    121
+   ],
+   "prop": 34
+  },
+  {
+   "model": "models/props_c17/furnituretable002a.mdl",
+   "at": [
+    -6.5723,
+    3.3687,
+    17.8308
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.2244,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_gallinera_table",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    125
+   ],
+   "prop": 38
+  },
+  {
+   "model": "models/props_interiors/vendingmachinesoda01a.mdl",
+   "at": [
+    -6.5555,
+    3.3474,
+    16.4595
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.8842,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    126
+   ],
+   "prop": 39
+  },
+  {
+   "model": "models/props_junk/plasticcrate01a.mdl",
+   "at": [
+    -6.6294,
+    4.1059,
+    17.7927
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.4952,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_plastic_crate_02",
+   "phys": {
+    "kind": "crate",
+    "mass": 3.0,
+    "health": 0.0,
+    "material": "plastic"
+   },
+   "drop": [
+    127
+   ],
+   "prop": 40
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    -6.6866,
+    4.1834,
+    17.6403
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 41
+  },
+  {
+   "model": "models/props_c17/chair02a.mdl",
+   "at": [
+    1.1987,
+    3.4497,
+    17.2307
+   ],
+   "yaw": 339.0,
+   "scale": 1.0,
+   "size": 0.8093,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_gallinera_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157
+   ],
+   "prop": 43
+  },
+  {
+   "model": "models/props_c17/computer01_keyboard.mdl",
+   "at": [
+    1.7525,
+    4.153,
+    17.3782
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.4649,
+   "stretch": 2.5,
+   "stand_in": "lib/dm_keyboard",
+   "phys": {
+    "kind": "debris",
+    "mass": 4.0,
+    "health": 0.0,
+    "material": "plastic"
+   },
+   "drop": [
+    158
+   ],
+   "prop": 44
+  },
+  {
+   "model": "models/props_lab/harddrive02.mdl",
+   "at": [
+    2.1145,
+    4.1718,
+    16.9354
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.3842,
+   "stretch": 1.35,
+   "stand_in": "lib/dm_drivecase",
+   "phys": {
+    "kind": "debris",
+    "mass": 4.0,
+    "health": 0.0,
+    "material": "plastic"
+   },
+   "drop": [
+    159
+   ],
+   "prop": 45
+  },
+  {
+   "model": "models/props_lab/monitor02.mdl",
+   "at": [
+    2.1144,
+    4.1688,
+    17.356
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.4835,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_television_02",
+   "phys": {
+    "kind": "debris",
+    "mass": 10.0,
+    "health": 15.0,
+    "material": "glass"
+   },
+   "drop": [
+    160
+   ],
+   "prop": 46
+  },
+  {
+   "model": "models/props_c17/furnituretable002a.mdl",
+   "at": [
+    -1.3716,
+    3.3687,
+    17.7736
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.2244,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_gallinera_table",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    161
+   ],
+   "prop": 47
+  },
+  {
+   "model": "models/props_combine/breenglobe.mdl",
+   "at": [
+    -1.4097,
+    4.3624,
+    17.7927
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.6849,
+   "stand_in": "lib/ph_vintage_radio_transceiver",
+   "phys": {
+    "kind": "generic",
+    "mass": 38.6,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    162
+   ],
+   "prop": 48
+  },
+  {
+   "model": "models/props_wasteland/controlroom_filecabinet002a.mdl",
+   "at": [
+    2.1409,
+    3.375,
+    15.3726
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.2507,
+   "stretch": 2.5,
+   "stand_in": "lib/fxfilecabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    163
+   ],
+   "prop": 49
+  },
+  {
+   "model": "models/props_wasteland/controlroom_filecabinet002a.mdl",
+   "at": [
+    2.1218,
+    3.375,
+    15.9631
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.2507,
+   "stretch": 2.5,
+   "stand_in": "lib/fxfilecabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    164
+   ],
+   "prop": 50
+  },
+  {
+   "model": "models/props_c17/chair02a.mdl",
+   "at": [
+    -3.24,
+    3.4497,
+    15.7639
+   ],
+   "yaw": 339.0,
+   "scale": 1.0,
+   "size": 0.8093,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_gallinera_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181
+   ],
+   "prop": 51
+  },
+  {
+   "model": "models/props_c17/chair02a.mdl",
+   "at": [
+    -3.3257,
+    3.4497,
+    17.4
+   ],
+   "yaw": 21.0,
+   "scale": 1.0,
+   "size": 0.8093,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_gallinera_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198
+   ],
+   "prop": 52
+  },
+  {
+   "model": "models/props_wasteland/controlroom_filecabinet001a.mdl",
+   "at": [
+    -2.5871,
+    4.2135,
+    15.5829
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.5146,
+   "stretch": 2.5,
+   "stand_in": "lib/dm_filecabinetlow",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    199
+   ],
+   "prop": 53
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    -6.6104,
+    4.1834,
+    17.8498
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 54
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    -6.7056,
+    4.1834,
+    17.9642
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 55
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    -6.7056,
+    4.1834,
+    17.7736
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 56
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    -6.5913,
+    4.1834,
+    17.7165
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 57
+  },
+  {
+   "model": "models/props_interiors/vendingmachinesoda01a.mdl",
+   "at": [
+    -0.4956,
+    3.3474,
+    8.3225
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.8842,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    200
+   ],
+   "prop": 58
+  },
+  {
+   "model": "models/props_c17/furnituretable002a.mdl",
+   "at": [
+    1.1811,
+    3.3687,
+    13.9827
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.2244,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_gallinera_table",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    201
+   ],
+   "prop": 59
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    1.2954,
+    4.1834,
+    13.9637
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 60
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    0.8001,
+    4.1834,
+    8.3248
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 61
+  },
+  {
+   "model": "models/props_wasteland/kitchen_shelf001a.mdl",
+   "at": [
+    0.4375,
+    3.3914,
+    3.4874
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.0124,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 161.7,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    202
+   ],
+   "prop": 62
+  },
+  {
+   "model": "models/props_wasteland/kitchen_shelf001a.mdl",
+   "at": [
+    0.4375,
+    3.3914,
+    4.7256
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.0124,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 161.7,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    203
+   ],
+   "prop": 63
+  },
+  {
+   "model": "models/props_wasteland/kitchen_shelf001a.mdl",
+   "at": [
+    -6.7063,
+    3.3914,
+    10.0596
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.0124,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 161.7,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    220
+   ],
+   "prop": 65
+  },
+  {
+   "model": "models/props_wasteland/kitchen_shelf001a.mdl",
+   "at": [
+    3.1997,
+    3.3914,
+    18.2892
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.0124,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 161.7,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    222
+   ],
+   "prop": 67
+  },
+  {
+   "model": "models/props_wasteland/kitchen_shelf001a.mdl",
+   "at": [
+    3.1997,
+    3.3914,
+    20.4228
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.0124,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 161.7,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    223
+   ],
+   "prop": 68
+  },
+  {
+   "model": "models/props_wasteland/prison_bedframe001b.mdl",
+   "at": [
+    -3.048,
+    3.3747,
+    19.5072
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.3763,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_old_bed_frame",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232
+   ],
+   "prop": 69
+  },
+  {
+   "model": "models/props_c17/furnituretable003a.mdl",
+   "at": [
+    -2.4194,
+    3.3178,
+    20.4788
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.0511,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_outdoor_table_chair_set_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    233
+   ],
+   "prop": 70
+  },
+  {
+   "model": "models/props_c17/furnituretable003a.mdl",
+   "at": [
+    -6.5913,
+    3.3178,
+    24.9555
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.0511,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_outdoor_table_chair_set_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    243
+   ],
+   "prop": 72
+  },
+  {
+   "model": "models/props_wasteland/prison_bedframe001b.mdl",
+   "at": [
+    -5.9627,
+    3.3747,
+    25.9271
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.3763,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_old_bed_frame",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252
+   ],
+   "prop": 73
+  },
+  {
+   "model": "models/props_wasteland/prison_bedframe001b.mdl",
+   "at": [
+    -5.9055,
+    3.3747,
+    20.0597
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.3763,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_old_bed_frame",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261
+   ],
+   "prop": 74
+  },
+  {
+   "model": "models/props_c17/furnituretable003a.mdl",
+   "at": [
+    -6.5342,
+    3.3178,
+    21.0693
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.0511,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_outdoor_table_chair_set_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    262
+   ],
+   "prop": 75
+  },
+  {
+   "model": "models/props_c17/furnituredresser001a.mdl",
+   "at": [
+    -2.549,
+    3.3844,
+    23.4686
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.2861,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_SchoolDesk_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278
+   ],
+   "prop": 76
+  },
+  {
+   "model": "models/props_c17/furnituredresser001a.mdl",
+   "at": [
+    -2.53,
+    3.3844,
+    25.9451
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.2861,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_SchoolDesk_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    279,
+    280,
+    281,
+    282,
+    283,
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    290,
+    291,
+    292,
+    293,
+    294
+   ],
+   "prop": 77
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    -3.6195,
+    4.2406,
+    4.1148
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 80
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    -3.7338,
+    4.2406,
+    3.7719
+   ],
+   "yaw": 120.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 81
+  },
+  {
+   "model": "models/props_junk/garbage_milkcarton002a.mdl",
+   "at": [
+    -3.2379,
+    4.2603,
+    3.6001
+   ],
+   "yaw": 30.0,
+   "scale": 1.0,
+   "size": 0.3331,
+   "stand_in": "lib/dm_milkcarton",
+   "phys": {
+    "kind": "crate",
+    "mass": 4.0,
+    "health": 10.0,
+    "material": "other"
+   },
+   "drop": [
+    313
+   ],
+   "prop": 82
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    -3.3909,
+    4.2406,
+    3.8481
+   ],
+   "yaw": 330.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 83
+  },
+  {
+   "model": "models/props_junk/garbage_milkcarton002a.mdl",
+   "at": [
+    -3.3903,
+    4.2603,
+    3.7525
+   ],
+   "yaw": 30.0,
+   "scale": 1.0,
+   "size": 0.3331,
+   "stand_in": "lib/dm_milkcarton",
+   "phys": {
+    "kind": "crate",
+    "mass": 4.0,
+    "health": 10.0,
+    "material": "other"
+   },
+   "drop": [
+    314
+   ],
+   "prop": 84
+  },
+  {
+   "model": "models/props_junk/garbage_milkcarton002a.mdl",
+   "at": [
+    -3.4855,
+    4.2603,
+    3.562
+   ],
+   "yaw": 30.0,
+   "scale": 1.0,
+   "size": 0.3331,
+   "stand_in": "lib/dm_milkcarton",
+   "phys": {
+    "kind": "crate",
+    "mass": 4.0,
+    "health": 10.0,
+    "material": "other"
+   },
+   "drop": [
+    315
+   ],
+   "prop": 85
+  },
+  {
+   "model": "models/props_junk/garbage_milkcarton002a.mdl",
+   "at": [
+    0.4197,
+    4.2603,
+    3.0857
+   ],
+   "yaw": 30.0,
+   "scale": 1.0,
+   "size": 0.3331,
+   "stand_in": "lib/dm_milkcarton",
+   "phys": {
+    "kind": "crate",
+    "mass": 4.0,
+    "health": 10.0,
+    "material": "other"
+   },
+   "drop": [
+    316
+   ],
+   "prop": 86
+  },
+  {
+   "model": "models/props_junk/garbage_milkcarton002a.mdl",
+   "at": [
+    0.4388,
+    4.2603,
+    3.6382
+   ],
+   "yaw": 30.0,
+   "scale": 1.0,
+   "size": 0.3331,
+   "stand_in": "lib/dm_milkcarton",
+   "phys": {
+    "kind": "crate",
+    "mass": 4.0,
+    "health": 10.0,
+    "material": "other"
+   },
+   "drop": [
+    317
+   ],
+   "prop": 87
+  },
+  {
+   "model": "models/props_c17/metalpot001a.mdl",
+   "at": [
+    0.5484,
+    4.1762,
+    6.1729
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.3059,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_brass_pot_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 8.3,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    318
+   ],
+   "prop": 88
+  },
+  {
+   "model": "models/props_c17/metalpot002a.mdl",
+   "at": [
+    0.552,
+    4.3355,
+    5.619
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.4052,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_brass_pot_02",
+   "phys": {
+    "kind": "generic",
+    "mass": 2.3,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    319
+   ],
+   "prop": 89
+  },
+  {
+   "model": "models/props_c17/metalpot002a.mdl",
+   "at": [
+    0.2857,
+    4.3355,
+    5.8284
+   ],
+   "yaw": 150.0,
+   "scale": 1.0,
+   "size": 0.4052,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_brass_pot_02",
+   "phys": {
+    "kind": "generic",
+    "mass": 2.3,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    320
+   ],
+   "prop": 90
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    -3.5433,
+    3.8215,
+    3.8481
+   ],
+   "yaw": 330.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 91
+  },
+  {
+   "model": "models/props_c17/furniturecouch001a.mdl",
+   "at": [
+    -4.8366,
+    3.4883,
+    8.44
+   ],
+   "yaw": 266.5,
+   "scale": 1.0,
+   "size": 1.6506,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    321
+   ],
+   "prop": 92
+  },
+  {
+   "model": "models/props_c17/furniturecouch001a.mdl",
+   "at": [
+    6.4571,
+    3.4883,
+    10.4605
+   ],
+   "yaw": 176.5,
+   "scale": 1.0,
+   "size": 1.6506,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    322
+   ],
+   "prop": 93
+  },
+  {
+   "model": "models/props_junk/wood_pallet001a.mdl",
+   "at": [
+    1.6193,
+    3.3923,
+    19.9835
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.2093,
+   "stretch": 2.5,
+   "stand_in": "lib/kenney_retro-urban-kit_pallet",
+   "phys": {
+    "kind": "crate",
+    "mass": 18.0,
+    "health": 40.0,
+    "material": "wood"
+   },
+   "drop": [
+    323
+   ],
+   "prop": 94
+  },
+  {
+   "model": "models/props_junk/wood_crate002a.mdl",
+   "at": [
+    1.7145,
+    3.5608,
+    19.4706
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.5362,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_crate_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 60.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    324
+   ],
+   "prop": 95
+  },
+  {
+   "model": "models/props_junk/wood_crate002a.mdl",
+   "at": [
+    1.6749,
+    4.4371,
+    19.9073
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.5362,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_crate_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 60.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    325
+   ],
+   "prop": 96
+  },
+  {
+   "model": "models/props_junk/wood_crate002a.mdl",
+   "at": [
+    1.5812,
+    3.5608,
+    20.2898
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.5362,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_crate_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 60.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    326
+   ],
+   "prop": 97
+  },
+  {
+   "model": "models/props_junk/wood_crate002a.mdl",
+   "at": [
+    -1.1621,
+    3.5608,
+    25.8905
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.5362,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_crate_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 60.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    327
+   ],
+   "prop": 98
+  },
+  {
+   "model": "models/props_junk/wood_crate002a.mdl",
+   "at": [
+    -1.0287,
+    3.5608,
+    25.0713
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.5362,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_crate_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 60.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    328
+   ],
+   "prop": 99
+  },
+  {
+   "model": "models/props_interiors/furniture_shelf01a.mdl",
+   "at": [
+    0.0572,
+    3.3979,
+    26.3101
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.5013,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 67.1,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    329
+   ],
+   "prop": 100
+  },
+  {
+   "model": "models/props_wasteland/controlroom_filecabinet002a.mdl",
+   "at": [
+    2.0837,
+    3.375,
+    24.2308
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.2507,
+   "stretch": 2.5,
+   "stand_in": "lib/fxfilecabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    330
+   ],
+   "prop": 101
+  },
+  {
+   "model": "models/props_wasteland/controlroom_filecabinet002a.mdl",
+   "at": [
+    2.0647,
+    3.375,
+    24.8213
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.2507,
+   "stretch": 2.5,
+   "stand_in": "lib/fxfilecabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    331
+   ],
+   "prop": 102
+  },
+  {
+   "model": "models/props_interiors/furniture_shelf01a.mdl",
+   "at": [
+    1.1049,
+    3.3979,
+    26.3291
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.5013,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 67.1,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    332
+   ],
+   "prop": 103
+  },
+  {
+   "model": "models/props_c17/bench01a.mdl",
+   "at": [
+    5.7903,
+    0.6899,
+    20.4182
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.1504,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    333,
+    334,
+    335,
+    336,
+    337,
+    338,
+    339,
+    340,
+    341,
+    342,
+    343,
+    344,
+    345,
+    346,
+    347,
+    348,
+    349,
+    350,
+    351
+   ],
+   "prop": 104
+  },
+  {
+   "model": "models/props_c17/bench01a.mdl",
+   "at": [
+    6.709,
+    0.6899,
+    16.1535
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.1504,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    352,
+    353,
+    354,
+    355,
+    356,
+    357,
+    358,
+    359,
+    360,
+    361,
+    362,
+    363,
+    364,
+    365,
+    366,
+    367,
+    368,
+    369,
+    370
+   ],
+   "prop": 105
+  },
+  {
+   "model": "models/props_c17/bench01a.mdl",
+   "at": [
+    -3.197,
+    0.6899,
+    8.6859
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.1504,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    371,
+    372,
+    373,
+    374,
+    375,
+    376,
+    377,
+    378,
+    379,
+    380,
+    381,
+    382,
+    383,
+    384,
+    385,
+    386,
+    387,
+    388,
+    389
+   ],
+   "prop": 106
+  },
+  {
+   "model": "models/props_c17/furnituretable002a.mdl",
+   "at": [
+    0.762,
+    3.3687,
+    8.382
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.2244,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_gallinera_table",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    390
+   ],
+   "prop": 107
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    0.6096,
+    4.1834,
+    8.382
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "skin": 1,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 108
+  },
+  {
+   "model": "models/props_c17/furnituretable002a.mdl",
+   "at": [
+    6.5532,
+    0.778,
+    18.8595
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.2244,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_gallinera_table",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    391
+   ],
+   "prop": 109
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    6.5532,
+    1.5927,
+    18.7071
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "skin": 1,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 110
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    6.6104,
+    1.5927,
+    18.8976
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "skin": 1,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 111
+  },
+  {
+   "model": "models/props_interiors/vendingmachinesoda01a.mdl",
+   "at": [
+    6.6127,
+    0.7566,
+    17.6019
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.8842,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    392
+   ],
+   "prop": 112
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    2.5908,
+    1.5927,
+    10.4585
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "skin": 1,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 113
+  },
+  {
+   "model": "models/props_c17/furnituretable002a.mdl",
+   "at": [
+    2.5527,
+    0.778,
+    10.5156
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.2244,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_gallinera_table",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    393
+   ],
+   "prop": 114
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    2.4003,
+    1.5927,
+    10.5156
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "skin": 1,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 115
+  },
+  {
+   "model": "models/props_interiors/vendingmachinesoda01a.mdl",
+   "at": [
+    1.2951,
+    0.7566,
+    10.4562
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.8842,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    394
+   ],
+   "prop": 116
+  },
+  {
+   "model": "models/props_c17/bench01a.mdl",
+   "at": [
+    1.6773,
+    0.6899,
+    14.0242
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.1504,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    395,
+    396,
+    397,
+    398,
+    399,
+    400,
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408,
+    409,
+    410,
+    411,
+    412,
+    413
+   ],
+   "prop": 117
+  },
+  {
+   "model": "models/props_wasteland/kitchen_shelf001a.mdl",
+   "at": [
+    3.6566,
+    3.3914,
+    25.907
+   ],
+   "yaw": 165.0,
+   "scale": 1.0,
+   "size": 2.0124,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 161.7,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    414
+   ],
+   "prop": 118
+  },
+  {
+   "model": "models/props_wasteland/laundry_cart002.mdl",
+   "at": [
+    6.2484,
+    3.401,
+    25.7556
+   ],
+   "yaw": 300.0,
+   "scale": 1.0,
+   "size": 1.0518,
+   "stand_in": "lib/ph_tool_cart",
+   "phys": {
+    "kind": "furniture",
+    "mass": 25.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    415,
+    416,
+    417,
+    418,
+    419,
+    420,
+    421,
+    422,
+    423,
+    424,
+    425,
+    426,
+    427,
+    428,
+    429,
+    430,
+    431,
+    432,
+    433,
+    434,
+    435,
+    436,
+    437,
+    438,
+    439,
+    440,
+    441,
+    442,
+    443,
+    444,
+    445,
+    446
+   ],
+   "prop": 119
+  },
+  {
+   "model": "models/props_wasteland/laundry_cart002.mdl",
+   "at": [
+    6.2484,
+    3.401,
+    24.384
+   ],
+   "yaw": 255.0,
+   "scale": 1.0,
+   "size": 1.0518,
+   "stand_in": "lib/ph_tool_cart",
+   "phys": {
+    "kind": "furniture",
+    "mass": 25.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    447,
+    448,
+    449,
+    450,
+    451,
+    452,
+    453,
+    454,
+    455,
+    456,
+    457,
+    458,
+    459,
+    460,
+    461,
+    462,
+    463,
+    464,
+    465,
+    466,
+    467,
+    468,
+    469,
+    470,
+    471,
+    472,
+    473,
+    474,
+    475,
+    476,
+    477,
+    478
+   ],
+   "prop": 120
+  },
+  {
+   "model": "models/props_wasteland/laundry_cart001.mdl",
+   "at": [
+    6.096,
+    3.81,
+    22.86
+   ],
+   "yaw": 210.0,
+   "scale": 1.0,
+   "size": 1.2615,
+   "stand_in": "lib/ph_tool_cart",
+   "phys": {
+    "kind": "furniture",
+    "mass": 25.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    479,
+    480,
+    481,
+    482,
+    483,
+    484,
+    485,
+    486,
+    487,
+    488,
+    489,
+    490,
+    491,
+    492,
+    493,
+    494,
+    495,
+    496,
+    497,
+    498,
+    499,
+    500,
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    507,
+    508,
+    509,
+    510
+   ],
+   "prop": 121
+  },
+  {
+   "model": "models/props_c17/furniturewashingmachine001a.mdl",
+   "at": [
+    5.0291,
+    3.387,
+    26.2137
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.8158,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_electric_stove",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    511
+   ],
+   "prop": 122
+  },
+  {
+   "model": "models/props_wasteland/kitchen_shelf001a.mdl",
+   "at": [
+    -1.4104,
+    3.3914,
+    20.3847
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.0124,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 161.7,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    512
+   ],
+   "prop": 123
+  },
+  {
+   "model": "models/props_wasteland/kitchen_shelf001a.mdl",
+   "at": [
+    3.7709,
+    0.6863,
+    25.907
+   ],
+   "yaw": 165.0,
+   "scale": 1.0,
+   "size": 2.0124,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 161.7,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    513
+   ],
+   "prop": 124
+  },
+  {
+   "model": "models/props_wasteland/laundry_cart002.mdl",
+   "at": [
+    5.0102,
+    0.6959,
+    25.6413
+   ],
+   "yaw": 300.0,
+   "scale": 1.0,
+   "size": 1.0518,
+   "stand_in": "lib/ph_tool_cart",
+   "phys": {
+    "kind": "furniture",
+    "mass": 25.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    514,
+    515,
+    516,
+    517,
+    518,
+    519,
+    520,
+    521,
+    522,
+    523,
+    524,
+    525,
+    526,
+    527,
+    528,
+    529,
+    530,
+    531,
+    532,
+    533,
+    534,
+    535,
+    536,
+    537,
+    538,
+    539,
+    540,
+    541,
+    542,
+    543,
+    544,
+    545
+   ],
+   "prop": 125
+  },
+  {
+   "model": "models/props_c17/bench01a.mdl",
+   "at": [
+    0.361,
+    0.6899,
+    22.2089
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.1504,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    546,
+    547,
+    548,
+    549,
+    550,
+    551,
+    552,
+    553,
+    554,
+    555,
+    556,
+    557,
+    558,
+    559,
+    560,
+    561,
+    562,
+    563,
+    564
+   ],
+   "prop": 126
+  },
+  {
+   "model": "models/props_c17/furnituretable002a.mdl",
+   "at": [
+    -4.7054,
+    0.778,
+    22.46
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.2244,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_gallinera_table",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    565
+   ],
+   "prop": 127
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    -4.8578,
+    1.5927,
+    22.46
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "skin": 1,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 128
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    -4.6673,
+    1.5927,
+    22.4028
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "skin": 1,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 129
+  },
+  {
+   "model": "models/props_interiors/vendingmachinesoda01a.mdl",
+   "at": [
+    -5.963,
+    0.7566,
+    22.4005
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.8842,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    566
+   ],
+   "prop": 130
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    -4.7435,
+    1.5927,
+    22.5552
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "skin": 1,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 131
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    -4.3243,
+    1.5927,
+    22.4219
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "skin": 1,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 132
+  },
+  {
+   "model": "models/props_junk/popcan01a.mdl",
+   "at": [
+    -4.8959,
+    1.5927,
+    22.2695
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.1559,
+   "skin": 1,
+   "stand_in": "lib/ph_leather_cleaner_can",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 133
+  },
+  {
+   "model": "models/props_wasteland/kitchen_shelf001a.mdl",
+   "at": [
+    -13.2214,
+    0.6863,
+    21.8897
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.0124,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 161.7,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    567
+   ],
+   "prop": 134
+  },
+  {
+   "model": "models/props_wasteland/kitchen_shelf001a.mdl",
+   "at": [
+    -13.1833,
+    0.6863,
+    25.2615
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.0124,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 161.7,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    568
+   ],
+   "prop": 135
+  },
+  {
+   "model": "models/props_c17/chair02a.mdl",
+   "at": [
+    -12.0564,
+    0.6113,
+    18.686
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.8093,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_gallinera_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    569,
+    570,
+    571,
+    572,
+    573,
+    574,
+    575,
+    576,
+    577,
+    578,
+    579,
+    580,
+    581,
+    582,
+    583,
+    584,
+    585
+   ],
+   "prop": 136
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    -10.7061,
+    0.6549,
+    16.3754
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    586,
+    587,
+    588,
+    589,
+    590,
+    591,
+    592,
+    593,
+    594,
+    595,
+    596,
+    597,
+    598
+   ],
+   "prop": 137
+  },
+  {
+   "model": "models/props_junk/garbage_coffeemug001a.mdl",
+   "at": [
+    -10.3657,
+    1.3199,
+    16.5718
+   ],
+   "yaw": 236.0,
+   "scale": 1.0,
+   "size": 0.1234,
+   "stretch": 1.35,
+   "stand_in": "lib/dm_coffeemug",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 138
+  },
+  {
+   "model": "models/props_junk/garbage_coffeemug001a.mdl",
+   "at": [
+    -10.0995,
+    1.3199,
+    16.2116
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.1234,
+   "stretch": 1.35,
+   "stand_in": "lib/dm_coffeemug",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 139
+  },
+  {
+   "model": "models/props_c17/chair02a.mdl",
+   "at": [
+    -11.2944,
+    0.6113,
+    18.686
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.8093,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_gallinera_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    600,
+    601,
+    602,
+    603,
+    604,
+    605,
+    606,
+    607,
+    608,
+    609,
+    610,
+    611,
+    612,
+    613,
+    614,
+    615,
+    616
+   ],
+   "prop": 141
+  },
+  {
+   "model": "models/props_c17/chair02a.mdl",
+   "at": [
+    -10.2657,
+    0.6113,
+    18.686
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.8093,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_gallinera_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    617,
+    618,
+    619,
+    620,
+    621,
+    622,
+    623,
+    624,
+    625,
+    626,
+    627,
+    628,
+    629,
+    630,
+    631,
+    632,
+    633
+   ],
+   "prop": 142
+  },
+  {
+   "model": "models/props_c17/chair02a.mdl",
+   "at": [
+    -9.1608,
+    0.6113,
+    18.705
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.8093,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_gallinera_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    634,
+    635,
+    636,
+    637,
+    638,
+    639,
+    640,
+    641,
+    642,
+    643,
+    644,
+    645,
+    646,
+    647,
+    648,
+    649,
+    650
+   ],
+   "prop": 143
+  },
+  {
+   "model": "models/props_c17/chair02a.mdl",
+   "at": [
+    -9.0274,
+    0.6113,
+    17.6382
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.8093,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_gallinera_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    651,
+    652,
+    653,
+    654,
+    655,
+    656,
+    657,
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667
+   ],
+   "prop": 144
+  },
+  {
+   "model": "models/props_c17/chair02a.mdl",
+   "at": [
+    -11.1611,
+    0.6113,
+    17.6192
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.8093,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_gallinera_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    668,
+    669,
+    670,
+    671,
+    672,
+    673,
+    674,
+    675,
+    676,
+    677,
+    678,
+    679,
+    680,
+    681,
+    682,
+    683,
+    684
+   ],
+   "prop": 145
+  },
+  {
+   "model": "models/props_c17/chair02a.mdl",
+   "at": [
+    -10.1324,
+    0.6113,
+    17.6192
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.8093,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_gallinera_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    685,
+    686,
+    687,
+    688,
+    689,
+    690,
+    691,
+    692,
+    693,
+    694,
+    695,
+    696,
+    697,
+    698,
+    699,
+    700,
+    701
+   ],
+   "prop": 146
+  },
+  {
+   "model": "models/props_c17/chair02a.mdl",
+   "at": [
+    -11.923,
+    0.6113,
+    17.6192
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.8093,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_gallinera_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    702,
+    703,
+    704,
+    705,
+    706,
+    707,
+    708,
+    709,
+    710,
+    711,
+    712,
+    713,
+    714,
+    715,
+    716,
+    717,
+    718
+   ],
+   "prop": 147
+  },
+  {
+   "model": "models/props_c17/tools_wrench01a.mdl",
+   "at": [
+    -9.2493,
+    1.3721,
+    12.2115
+   ],
+   "yaw": 307.0,
+   "scale": 1.0,
+   "size": 0.39,
+   "stand_in": "lib/own_set_39x2x7_7a6a58_toolswrench01ace73ac",
+   "phys": {
+    "kind": "generic",
+    "mass": 1.0,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    719
+   ],
+   "prop": 148
+  },
+  {
+   "model": "models/props_c17/tools_pliers01a.mdl",
+   "at": [
+    -9.7605,
+    1.3768,
+    12.3418
+   ],
+   "yaw": 307.0,
+   "scale": 1.0,
+   "size": 0.416,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_bolt_action_rifle_7_62",
+   "phys": {
+    "kind": "generic",
+    "mass": 1.0,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    720
+   ],
+   "prop": 149
+  },
+  {
+   "model": "models/props_c17/tools_pliers01a.mdl",
+   "at": [
+    -9.8144,
+    1.3768,
+    11.8568
+   ],
+   "yaw": 247.0,
+   "scale": 1.0,
+   "size": 0.416,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_bolt_action_rifle_7_62",
+   "phys": {
+    "kind": "generic",
+    "mass": 1.0,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    721
+   ],
+   "prop": 150
+  },
+  {
+   "model": "models/props_c17/furnituretable002a.mdl",
+   "at": [
+    -9.6258,
+    0.6117,
+    12.0454
+   ],
+   "yaw": 247.0,
+   "scale": 1.0,
+   "size": 1.2244,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_gallinera_table",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    722
+   ],
+   "prop": 151
+  },
+  {
+   "model": "models/props_wasteland/cafeteria_table001a.mdl",
+   "at": [
+    -13.1445,
+    0.66,
+    6.6104
+   ],
+   "yaw": 7.0,
+   "scale": 1.0,
+   "size": 2.1331,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    724,
+    725,
+    726,
+    727,
+    728,
+    729,
+    730,
+    731,
+    732,
+    733,
+    734,
+    735,
+    736
+   ],
+   "prop": 153
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    -13.2474,
+    0.6549,
+    10.287
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    741,
+    742,
+    743,
+    744,
+    745,
+    746,
+    747,
+    748,
+    749,
+    750,
+    751,
+    752,
+    753
+   ],
+   "prop": 158
+  },
+  {
+   "model": "models/props_junk/garbage_coffeemug001a.mdl",
+   "at": [
+    -13.0509,
+    1.3199,
+    9.9466
+   ],
+   "yaw": 326.0,
+   "scale": 1.0,
+   "size": 0.1234,
+   "stretch": 1.35,
+   "stand_in": "lib/dm_coffeemug",
+   "phys": {
+    "kind": "debris",
+    "mass": 0.5,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [],
+   "prop": 159
+  },
+  {
+   "model": "models/props_c17/chair02a.mdl",
+   "at": [
+    -12.0036,
+    0.6113,
+    9.7133
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.8093,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_gallinera_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    754,
+    755,
+    756,
+    757,
+    758,
+    759,
+    760,
+    761,
+    762,
+    763,
+    764,
+    765,
+    766,
+    767,
+    768,
+    769,
+    770
+   ],
+   "prop": 160
+  },
+  {
+   "model": "models/props_wasteland/kitchen_shelf001a.mdl",
+   "at": [
+    -7.6764,
+    0.6863,
+    10.0393
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.0124,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 161.7,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    771
+   ],
+   "prop": 161
+  },
+  {
+   "model": "models/props_wasteland/kitchen_shelf001a.mdl",
+   "at": [
+    -7.6383,
+    0.6863,
+    12.8956
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.0124,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 161.7,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    772
+   ],
+   "prop": 162
+  },
+  {
+   "model": "models/props_wasteland/kitchen_shelf001a.mdl",
+   "at": [
+    -8.0594,
+    0.7625,
+    3.0473
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.0124,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 161.7,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    773
+   ],
+   "prop": 163
+  },
+  {
+   "model": "models/props_c17/furniturecouch001a.mdl",
+   "at": [
+    -9.58,
+    0.6499,
+    3.2011
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.6506,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    774
+   ],
+   "prop": 164
+  },
+  {
+   "model": "models/props_junk/wood_crate002a.mdl",
+   "at": [
+    -12.7635,
+    0.6271,
+    3.2019
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.5362,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_crate_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 60.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    775
+   ],
+   "prop": 165
+  },
+  {
+   "model": "models/props_junk/wood_crate002a.mdl",
+   "at": [
+    -12.8969,
+    0.6271,
+    4.0211
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.5362,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_crate_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 60.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    776
+   ],
+   "prop": 166
+  },
+  {
+   "model": "models/props_junk/wood_crate002a.mdl",
+   "at": [
+    -12.9554,
+    1.4462,
+    3.6572
+   ],
+   "yaw": 165.0,
+   "scale": 1.0,
+   "size": 1.5362,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_crate_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 60.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    777
+   ],
+   "prop": 167
+  },
+  {
+   "model": "models/props_wasteland/cafeteria_bench001a.mdl",
+   "at": [
+    -12.5128,
+    0.767,
+    6.4766
+   ],
+   "yaw": 97.0,
+   "scale": 1.0,
+   "size": 1.5196,
+   "stretch": 2.5,
+   "stand_in": "lib/kenney_fantasy-town-kit_stall-bench",
+   "phys": {
+    "kind": "furniture",
+    "mass": 35.0,
+    "health": 100.0,
+    "material": "wood"
+   },
+   "drop": [
+    778
+   ],
+   "prop": 168
+  },
+  {
+   "model": "models/props_c17/cashregister01a.mdl",
+   "at": [
+    0.8573,
+    1.3996,
+    7.6266
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.4466,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_CashRegister_01",
+   "phys": {
+    "kind": "debris",
+    "mass": 4.0,
+    "health": 0.0,
+    "material": "plastic"
+   },
+   "drop": [
+    779
+   ],
+   "prop": 169
+  },
+  {
+   "model": "models/props_c17/cashregister01a.mdl",
+   "at": [
+    -0.7811,
+    1.3996,
+    7.601
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.4466,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_CashRegister_01",
+   "phys": {
+    "kind": "debris",
+    "mass": 4.0,
+    "health": 0.0,
+    "material": "plastic"
+   },
+   "drop": [
+    780
+   ],
+   "prop": 170
+  },
+  {
+   "model": "models/props_junk/cardboard_box002a.mdl",
+   "at": [
+    1.4478,
+    0.8521,
+    9.2393
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.7609,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_cardboard_box_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 4.0,
+    "health": 10.0,
+    "material": "other"
+   },
+   "drop": [
+    781
+   ],
+   "prop": 171
+  },
+  {
+   "model": "models/props_junk/cardboard_box002a.mdl",
+   "at": [
+    0.7429,
+    0.8521,
+    9.2583
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.7609,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_cardboard_box_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 4.0,
+    "health": 10.0,
+    "material": "other"
+   },
+   "drop": [
+    782
+   ],
+   "prop": 172
+  },
+  {
+   "model": "models/props_junk/cardboard_box002a.mdl",
+   "at": [
+    1.2002,
+    1.3475,
+    9.2964
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.7609,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_cardboard_box_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 4.0,
+    "health": 10.0,
+    "material": "other"
+   },
+   "drop": [
+    783
+   ],
+   "prop": 173
+  },
+  {
+   "model": "models/props_junk/garbage_newspaper001a.mdl",
+   "at": [
+    1.9835,
+    1.5151,
+    8.5207
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.5439,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_clipboard",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    784
+   ],
+   "prop": 174
+  },
+  {
+   "model": "models/props_junk/garbage_newspaper001a.mdl",
+   "at": [
+    1.9997,
+    1.5151,
+    9.2776
+   ],
+   "yaw": 30.0,
+   "scale": 1.0,
+   "size": 0.5439,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_clipboard",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    785
+   ],
+   "prop": 175
+  },
+  {
+   "model": "models/props_junk/garbage_newspaper001a.mdl",
+   "at": [
+    8.229,
+    1.5151,
+    5.4674
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.5439,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_clipboard",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    786
+   ],
+   "prop": 176
+  },
+  {
+   "model": "models/props_junk/garbage_newspaper001a.mdl",
+   "at": [
+    10.1531,
+    1.5151,
+    5.5626
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.5439,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_clipboard",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    787
+   ],
+   "prop": 177
+  },
+  {
+   "model": "models/props_lab/filecabinet02.mdl",
+   "at": [
+    7.7915,
+    0.4929,
+    9.3917
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.614,
+   "stretch": 2.5,
+   "stand_in": "lib/dm_filecabinetlow",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    788
+   ],
+   "prop": 178
+  },
+  {
+   "model": "models/props_wasteland/kitchen_shelf001a.mdl",
+   "at": [
+    1.409,
+    0.6863,
+    16.5938
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.0124,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 161.7,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    790
+   ],
+   "prop": 180
+  },
+  {
+   "model": "models/props_wasteland/kitchen_shelf001a.mdl",
+   "at": [
+    1.4471,
+    0.6863,
+    19.9656
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.0124,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "generic",
+    "mass": 161.7,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    791
+   ],
+   "prop": 181
+  },
+  {
+   "model": "models/props_wasteland/laundry_cart002.mdl",
+   "at": [
+    -0.7811,
+    0.6959,
+    20.9169
+   ],
+   "yaw": 300.0,
+   "scale": 1.0,
+   "size": 1.0518,
+   "stand_in": "lib/ph_tool_cart",
+   "phys": {
+    "kind": "furniture",
+    "mass": 25.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    792,
+    793,
+    794,
+    795,
+    796,
+    797,
+    798,
+    799,
+    800,
+    801,
+    802,
+    803,
+    804,
+    805,
+    806,
+    807,
+    808,
+    809,
+    810,
+    811,
+    812,
+    813,
+    814,
+    815,
+    816,
+    817,
+    818,
+    819,
+    820,
+    821,
+    822,
+    823
+   ],
+   "prop": 182
+  },
+  {
+   "model": "models/props_c17/furniturecouch001a.mdl",
+   "at": [
+    -3.7549,
+    0.6118,
+    21.278
+   ],
+   "yaw": 86.5,
+   "scale": 1.0,
+   "size": 1.6506,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    824
+   ],
+   "prop": 183
+  },
+  {
+   "model": "models/props_wasteland/kitchen_stove001a.mdl",
+   "at": [
+    0.4658,
+    3.3909,
+    5.9644
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.201,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_electric_stove",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    996
+   ],
+   "prop": 236
+  },
+  {
+   "model": "models/props_wasteland/kitchen_stove002a.mdl",
+   "at": [
+    0.4572,
+    3.3909,
+    7.0104
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.9928,
+   "stand_in": "lib/ph_electric_stove",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    997
+   ],
+   "prop": 237
+  },
+  {
+   "model": "models/props_wasteland/kitchen_fridge001a.mdl",
+   "at": [
+    -1.676,
+    3.3909,
+    7.1578
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.3314,
+   "stretch": 1.35,
+   "stand_in": "lib/fxfridge",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    998
+   ],
+   "prop": 238
+  }
+ ],
  "lights": [
   {
    "at": [

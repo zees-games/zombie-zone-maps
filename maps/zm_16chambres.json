@@ -32589,6 +32589,3251 @@
    -90.0
   ]
  ],
+ "phys_props": [
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    4.9149,
+    4.2672,
+    -4.4707
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    0
+   ],
+   "prop": 0
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    3.9243,
+    4.2672,
+    -4.4707
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1
+   ],
+   "prop": 1
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -7.6581,
+    5.1816,
+    4.4707
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    2
+   ],
+   "prop": 2
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -6.7247,
+    2.4384,
+    4.4707
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3
+   ],
+   "prop": 3
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -9.5761,
+    0.0058,
+    4.3053
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4
+   ],
+   "prop": 4
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -9.5761,
+    0.0058,
+    3.2957
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    5
+   ],
+   "prop": 5
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -4.4577,
+    0.0,
+    4.4707
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    6
+   ],
+   "prop": 6
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -3.5243,
+    0.0,
+    4.4707
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    7
+   ],
+   "prop": 7
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    4.2672,
+    0.0,
+    7.7404
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    8
+   ],
+   "prop": 8
+  },
+  {
+   "model": "models/props/cs_militia/dryer.mdl",
+   "at": [
+    5.9436,
+    0.0015,
+    16.764
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.7797,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_barrel_stove",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    9
+   ],
+   "prop": 9
+  },
+  {
+   "model": "models/props/cs_office/file_cabinet1_group.mdl",
+   "at": [
+    12.4988,
+    -0.0054,
+    16.2696
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.1565,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    10
+   ],
+   "prop": 10
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    8.6864,
+    -0.0054,
+    14.0238
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    11
+   ],
+   "prop": 11
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    12.3764,
+    0.0,
+    9.7536
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    13
+   ],
+   "prop": 13
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    12.3764,
+    0.0,
+    8.2296
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    14
+   ],
+   "prop": 14
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    12.3764,
+    2.7432,
+    10.1346
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    15
+   ],
+   "prop": 15
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    3.4732,
+    2.7432,
+    9.5631
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    16
+   ],
+   "prop": 16
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    3.6953,
+    2.7378,
+    7.623
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    17
+   ],
+   "prop": 17
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    6.2804,
+    2.7432,
+    13.4112
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    19
+   ],
+   "prop": 19
+  },
+  {
+   "model": "models/props/cs_militia/dryer.mdl",
+   "at": [
+    3.3528,
+    2.7447,
+    12.8397
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.7797,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_barrel_stove",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    20
+   ],
+   "prop": 20
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    8.382,
+    2.7432,
+    16.6436
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    21
+   ],
+   "prop": 21
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    12.1535,
+    2.7378,
+    16.767
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    22
+   ],
+   "prop": 22
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    12.1535,
+    2.7378,
+    14.0238
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    23
+   ],
+   "prop": 23
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    10.5537,
+    2.7432,
+    16.6436
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    24
+   ],
+   "prop": 24
+  },
+  {
+   "model": "models/props/cs_havana/bookcase_small.mdl",
+   "at": [
+    11.3924,
+    2.7432,
+    7.4679
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.4287,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    25
+   ],
+   "prop": 25
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    6.6675,
+    5.4864,
+    16.6436
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    27
+   ],
+   "prop": 27
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    5.0292,
+    5.4864,
+    16.6436
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    28
+   ],
+   "prop": 28
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    8.2296,
+    5.4864,
+    16.6436
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    29
+   ],
+   "prop": 29
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    3.5814,
+    5.4864,
+    9.938
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    31
+   ],
+   "prop": 31
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    3.4732,
+    5.4864,
+    8.8392
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    32
+   ],
+   "prop": 32
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    3.4542,
+    8.2296,
+    12.0396
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    33
+   ],
+   "prop": 33
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -8.6868,
+    7.3152,
+    16.6436
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    34
+   ],
+   "prop": 34
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -10.9728,
+    7.3152,
+    9.0236
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    35
+   ],
+   "prop": 35
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -10.7884,
+    7.3152,
+    7.8486
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    36
+   ],
+   "prop": 36
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -10.2108,
+    7.3152,
+    16.6436
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    37
+   ],
+   "prop": 37
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -17.494,
+    5.334,
+    -15.24
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    38
+   ],
+   "prop": 38
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -19.8882,
+    5.334,
+    -15.0556
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    39
+   ],
+   "prop": 39
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -22.9804,
+    5.334,
+    -12.7254
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    40
+   ],
+   "prop": 40
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -21.1074,
+    5.334,
+    -15.0556
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    41
+   ],
+   "prop": 41
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -21.8252,
+    0.0,
+    -10.7442
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    42
+   ],
+   "prop": 42
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    -21.9426,
+    -0.0054,
+    -13.4108
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    43
+   ],
+   "prop": 43
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -20.3896,
+    0.0,
+    -13.7922
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    44
+   ],
+   "prop": 44
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -15.6652,
+    3.2004,
+    -7.8105
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    45
+   ],
+   "prop": 45
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -21.8252,
+    2.4384,
+    -10.5537
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    46
+   ],
+   "prop": 46
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    -18.6313,
+    4.8714,
+    -29.8674
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    47
+   ],
+   "prop": 47
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -16.6878,
+    2.4384,
+    -29.75
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    48
+   ],
+   "prop": 48
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -15.7353,
+    2.4384,
+    -29.75
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    49
+   ],
+   "prop": 49
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -24.4983,
+    2.4384,
+    -29.75
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    50
+   ],
+   "prop": 50
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -23.5458,
+    2.4384,
+    -29.75
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    51
+   ],
+   "prop": 51
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    -21.7174,
+    4.8714,
+    -29.8674
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    52
+   ],
+   "prop": 52
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -21.2979,
+    4.8768,
+    -27.5524
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    53
+   ],
+   "prop": 53
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -20.5359,
+    4.8768,
+    -23.59
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    54
+   ],
+   "prop": 54
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    -24.6918,
+    4.8714,
+    -26.1751
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    55
+   ],
+   "prop": 55
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    -21.6438,
+    4.8714,
+    -24.0034
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    56
+   ],
+   "prop": 56
+  },
+  {
+   "model": "models/props/cs_militia/dryer.mdl",
+   "at": [
+    -19.3167,
+    7.3167,
+    -23.4315
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.7797,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_barrel_stove",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    58
+   ],
+   "prop": 58
+  },
+  {
+   "model": "models/props/cs_office/file_cabinet1_group.mdl",
+   "at": [
+    -15.5047,
+    7.3098,
+    -23.8497
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.1565,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_cabinet",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    59
+   ],
+   "prop": 59
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -21.336,
+    7.3152,
+    -26.3332
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    60
+   ],
+   "prop": 60
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -22.8695,
+    7.3152,
+    -26.3332
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    61
+   ],
+   "prop": 61
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -24.3789,
+    7.3152,
+    -26.3332
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    62
+   ],
+   "prop": 62
+  },
+  {
+   "model": "models/props/cs_havana/bookcase_small.mdl",
+   "at": [
+    -21.7556,
+    9.7536,
+    -29.7945
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.4287,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    63
+   ],
+   "prop": 63
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -24.5684,
+    9.7536,
+    -30.4038
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    64
+   ],
+   "prop": 64
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -24.5684,
+    9.7536,
+    -32.1945
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    65
+   ],
+   "prop": 65
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    -22.863,
+    9.7482,
+    -26.9752
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    66
+   ],
+   "prop": 66
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -23.052,
+    9.7536,
+    -23.59
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    67
+   ],
+   "prop": 67
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    -22.863,
+    9.7482,
+    -28.423
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    68
+   ],
+   "prop": 68
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -22.1742,
+    5.334,
+    -15.0556
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    69
+   ],
+   "prop": 69
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -27.8572,
+    6.7056,
+    -15.621
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    70
+   ],
+   "prop": 70
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -30.0038,
+    6.7056,
+    -7.7214
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    71
+   ],
+   "prop": 71
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -27.8572,
+    6.7114,
+    -16.5925
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    72
+   ],
+   "prop": 72
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    -27.7148,
+    4.2672,
+    -16.135
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    73
+   ],
+   "prop": 73
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -27.8763,
+    6.7056,
+    -14.6494
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    74
+   ],
+   "prop": 74
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -29.4322,
+    4.2672,
+    -16.6626
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    75
+   ],
+   "prop": 75
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -36.7094,
+    9.144,
+    -16.6626
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    76
+   ],
+   "prop": 76
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -35.6806,
+    9.144,
+    -16.6626
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    77
+   ],
+   "prop": 77
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -3.9624,
+    5.6388,
+    -56.801
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    78
+   ],
+   "prop": 78
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -3.4732,
+    3.2004,
+    -56.769
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    79
+   ],
+   "prop": 79
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -3.4732,
+    3.2004,
+    -48.0822
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    80
+   ],
+   "prop": 80
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    -4.575,
+    3.195,
+    -53.95
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    81
+   ],
+   "prop": 81
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    -4.575,
+    3.195,
+    -50.902
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    82
+   ],
+   "prop": 82
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -5.715,
+    3.2004,
+    -49.562
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    83
+   ],
+   "prop": 83
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -5.715,
+    3.2004,
+    -55.2892
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    84
+   ],
+   "prop": 84
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    16.9484,
+    1.0668,
+    -25.3365
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    85
+   ],
+   "prop": 85
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    16.9484,
+    1.0668,
+    -24.0411
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    86
+   ],
+   "prop": 86
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    16.8402,
+    1.0668,
+    -32.4932
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    87
+   ],
+   "prop": 87
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    15.7734,
+    1.0668,
+    -32.4932
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    88
+   ],
+   "prop": 88
+  },
+  {
+   "model": "models/props/cs_havana/bookcase_small.mdl",
+   "at": [
+    15.3927,
+    1.0668,
+    -31.0901
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.4287,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    89
+   ],
+   "prop": 89
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -12.3764,
+    0.0,
+    -56.8071
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    90
+   ],
+   "prop": 90
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -9.5692,
+    0.0,
+    -54.2925
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    91
+   ],
+   "prop": 91
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -12.2682,
+    0.0,
+    -47.974
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    92
+   ],
+   "prop": 92
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -9.6774,
+    0.0,
+    -50.6288
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    93
+   ],
+   "prop": 93
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    -5.4894,
+    -0.0054,
+    -51.7402
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    94
+   ],
+   "prop": 94
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    -5.4894,
+    -0.0054,
+    -53.1118
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    95
+   ],
+   "prop": 95
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -7.0424,
+    0.0,
+    -50.1777
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    96
+   ],
+   "prop": 96
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -7.0424,
+    0.0,
+    -54.6735
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    97
+   ],
+   "prop": 97
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -3.4732,
+    0.0,
+    -43.8912
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    98
+   ],
+   "prop": 98
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -10.668,
+    0.0,
+    -50.6288
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    99
+   ],
+   "prop": 99
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -12.2682,
+    0.0,
+    -44.6852
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    100
+   ],
+   "prop": 100
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    10.9728,
+    1.3716,
+    -47.974
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    101
+   ],
+   "prop": 101
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    18.1676,
+    -2.4384,
+    -24.3078
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    102
+   ],
+   "prop": 102
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    18.285,
+    -2.4438,
+    -27.3562
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    103
+   ],
+   "prop": 103
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    16.6112,
+    -2.4438,
+    -32.6106
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    104
+   ],
+   "prop": 104
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    15.6652,
+    -2.4384,
+    -29.1846
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    105
+   ],
+   "prop": 105
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    24.5684,
+    -2.4384,
+    -27.2034
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    106
+   ],
+   "prop": 106
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    22.066,
+    -2.4384,
+    -24.6126
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    107
+   ],
+   "prop": 107
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -27.8572,
+    0.0,
+    -8.9154
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    109
+   ],
+   "prop": 109
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -27.8572,
+    0.0058,
+    -7.8486
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    110
+   ],
+   "prop": 110
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    -34.4454,
+    -0.0054,
+    -8.0014
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    111
+   ],
+   "prop": 111
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -36.6522,
+    0.0,
+    -9.0236
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    112
+   ],
+   "prop": 112
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    12.4938,
+    1.3662,
+    -56.3884
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    113
+   ],
+   "prop": 113
+  },
+  {
+   "model": "models/props/cs_havana/bookcase_small.mdl",
+   "at": [
+    23.0127,
+    1.0668,
+    -26.8229
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.4287,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    114
+   ],
+   "prop": 114
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    24.5684,
+    1.0668,
+    -24.384
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    115
+   ],
+   "prop": 115
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    24.5684,
+    1.0668,
+    -25.6032
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    116
+   ],
+   "prop": 116
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    24.5684,
+    1.0668,
+    -31.9278
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    117
+   ],
+   "prop": 117
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    15.6652,
+    3.5052,
+    -24.6888
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    118
+   ],
+   "prop": 118
+  },
+  {
+   "model": "models/props/cs_havana/bookcase_small.mdl",
+   "at": [
+    24.8409,
+    3.5052,
+    -27.7363
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.4287,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    119
+   ],
+   "prop": 119
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    24.4602,
+    3.5052,
+    -23.59
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    120
+   ],
+   "prop": 120
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -17.2212,
+    -4.8768,
+    -32.1884
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    121
+   ],
+   "prop": 121
+  },
+  {
+   "model": "models/props/cs_office/bookshelf1.mdl",
+   "at": [
+    -6.5532,
+    -5.0287,
+    -36.957
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.8983,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_Shelf_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    122
+   ],
+   "prop": 122
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -6.2804,
+    -5.0292,
+    -35.8902
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    123
+   ],
+   "prop": 123
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -3.4732,
+    -5.0292,
+    -36.957
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    124
+   ],
+   "prop": 124
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -8.3058,
+    -5.0292,
+    -35.7698
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    125
+   ],
+   "prop": 125
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -8.3058,
+    -5.0292,
+    -36.608
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    126
+   ],
+   "prop": 126
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -9.6774,
+    -5.0292,
+    -43.402
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    127
+   ],
+   "prop": 127
+  },
+  {
+   "model": "models/props/cs_havana/bookcase_small.mdl",
+   "at": [
+    -7.9243,
+    -5.0292,
+    -44.9577
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.4287,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    129
+   ],
+   "prop": 129
+  },
+  {
+   "model": "models/props/cs_militia/dryer.mdl",
+   "at": [
+    -8.5344,
+    -5.0277,
+    -43.5102
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.7797,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_barrel_stove",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    130
+   ],
+   "prop": 130
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    30.5562,
+    -1.9812,
+    -30.3596
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    131
+   ],
+   "prop": 131
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    28.4988,
+    -1.9812,
+    -25.7236
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    132
+   ],
+   "prop": 132
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    30.7818,
+    -1.9866,
+    -27.661
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    133
+   ],
+   "prop": 133
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    36.6903,
+    0.0,
+    -32.4932
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    134
+   ],
+   "prop": 134
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    35.1533,
+    0.0,
+    -30.7848
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    135
+   ],
+   "prop": 135
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -29.1084,
+    0.0,
+    -32.4932
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    136
+   ],
+   "prop": 136
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -28.1178,
+    0.0,
+    -32.4932
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    137
+   ],
+   "prop": 137
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -28.2702,
+    0.0,
+    -28.543
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    138
+   ],
+   "prop": 138
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -30.099,
+    0.0,
+    -32.4932
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    139
+   ],
+   "prop": 139
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    -27.7398,
+    -0.0054,
+    -30.8614
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    140
+   ],
+   "prop": 140
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -35.2486,
+    3.9624,
+    -31.0134
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    141
+   ],
+   "prop": 141
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -36.7604,
+    0.0,
+    -23.7744
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    142
+   ],
+   "prop": 142
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -36.7604,
+    0.0,
+    -31.3944
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    143
+   ],
+   "prop": 143
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -36.7604,
+    0.0,
+    -32.385
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    144
+   ],
+   "prop": 144
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    -29.1842,
+    -0.0054,
+    -23.4726
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    145
+   ],
+   "prop": 145
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -27.9654,
+    0.0,
+    -23.59
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    146
+   ],
+   "prop": 146
+  },
+  {
+   "model": "models/props/cs_office/shelves_metal.mdl",
+   "at": [
+    15.9262,
+    3.4998,
+    -23.4726
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7644,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_bookshelf_worn",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    147
+   ],
+   "prop": 147
+  }
+ ],
  "lights": [
   {
    "at": [

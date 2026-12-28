@@ -81,9 +81,9 @@ game-zombie-zone's `examples/headless_maps.tscn` builds each map the way a serve
 
 **An invisible box says what it is** (`kind` on a box with `"visible": false`, written by `import_bsp.py`'s `hidden_kind`): `clip` (player or monster clip), `nodraw` (tool textures only) or `sky` (the world's skybox). The game puts `clip` and `nodraw` on its `clip` physics layer (movers stop, shots and sight pass) and lets `sky` collide with nothing; a box with no `kind` (a document converted before 2026-10-24) is judged by height, a slab 30 m above the playable region being sky. Re-converting a map adds the word; nothing needs it.
 
-## Toys
+## Toys and physics props
 
-Maps carry no toys, loose props or supports (owner 2026-11-08: physics props belong to Playlot, prop hunt, murder mystery and hide n seek only); the builder writes none and `solid_props.sh` removes any a document still has.
+**The builder places no toys, and a map's own movable props have physics** (owner 2026-12-27; the 2026-11-08 rule against hand-placed `toys` and `supports` stands, and `solid_props.sh` removes any a document still has). A converted map's barrels, crates and furniture are `phys_props` in its document: `solid_props.sh` ends with gs-map-convert's `tools/bake_collision.sh`, which marks them in the world (`phys`) and lists them here. Each names its own rows of `solid_props` in `drop`: a game that runs the bodies leaves those rows out, an older one keeps them as walls. The order of `phys_props` is the network id, so never sort or edit it by hand; the model table is gs-map-convert's `gsbsp/phys_models.tsv`, and a per-prop choice made in the editor is `phys_edit` on the world's prop, which a regen keeps.
 
 ## Weapons the maps name from the second pack
 

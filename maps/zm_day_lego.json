@@ -41224,6 +41224,3646 @@
    90.0
   ]
  ],
+ "phys_props": [
+  {
+   "model": "models/props/cs_office/sofa_chair.mdl",
+   "at": [
+    19.4691,
+    6.7056,
+    7.0295
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.0892,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_ArmChair_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+   ],
+   "prop": 6
+  },
+  {
+   "model": "models/props/cs_office/sofa_chair.mdl",
+   "at": [
+    21.2979,
+    6.7056,
+    7.0295
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.0892,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_ArmChair_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+   ],
+   "prop": 7
+  },
+  {
+   "model": "models/props/cs_office/sofa_chair.mdl",
+   "at": [
+    21.2979,
+    6.7056,
+    5.8102
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.0892,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_ArmChair_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56
+   ],
+   "prop": 8
+  },
+  {
+   "model": "models/props/cs_office/sofa_chair.mdl",
+   "at": [
+    19.4691,
+    6.7056,
+    5.8102
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.0892,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_ArmChair_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73
+   ],
+   "prop": 9
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    25.5308,
+    6.7056,
+    10.6592
+   ],
+   "yaw": 321.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    75
+   ],
+   "prop": 11
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    24.6164,
+    6.7056,
+    11.5736
+   ],
+   "yaw": 321.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    76
+   ],
+   "prop": 12
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    15.2365,
+    6.7056,
+    2.1802
+   ],
+   "yaw": 141.5,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    78
+   ],
+   "prop": 14
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    16.1509,
+    6.7056,
+    1.2658
+   ],
+   "yaw": 141.5,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    79
+   ],
+   "prop": 15
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    17.3355,
+    3.9624,
+    6.4199
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    80
+   ],
+   "prop": 16
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    23.4315,
+    3.9624,
+    6.4199
+   ],
+   "yaw": 180.5,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    81
+   ],
+   "prop": 17
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    6.8647,
+    9.2641,
+    -6.0639
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    82
+   ],
+   "prop": 18
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    7.0003,
+    9.2641,
+    -7.2809
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    83
+   ],
+   "prop": 19
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    9.777,
+    9.2641,
+    -9.1758
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    84
+   ],
+   "prop": 20
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    12.2929,
+    9.2641,
+    -4.8639
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    85
+   ],
+   "prop": 21
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    12.2373,
+    9.2641,
+    -6.0463
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    86
+   ],
+   "prop": 22
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    32.366,
+    1.2192,
+    22.9171
+   ],
+   "yaw": 269.5,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    87
+   ],
+   "prop": 23
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    42.2339,
+    1.2383,
+    24.2888
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    88
+   ],
+   "prop": 24
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -15.5082,
+    1.225,
+    12.1669
+   ],
+   "yaw": 272.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    89
+   ],
+   "prop": 25
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -14.4986,
+    1.225,
+    12.1859
+   ],
+   "yaw": 272.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    90
+   ],
+   "prop": 26
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -5.0391,
+    1.225,
+    11.2703
+   ],
+   "yaw": 350.5,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    91
+   ],
+   "prop": 27
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -9.611,
+    1.225,
+    10.2547
+   ],
+   "yaw": 83.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    92
+   ],
+   "prop": 28
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -13.026,
+    1.225,
+    10.1051
+   ],
+   "yaw": 83.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    93
+   ],
+   "prop": 29
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -14.6402,
+    1.225,
+    10.0451
+   ],
+   "yaw": 83.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    94
+   ],
+   "prop": 30
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    34.4104,
+    1.225,
+    -5.6007
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    95
+   ],
+   "prop": 31
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    34.3913,
+    1.225,
+    -3.41
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    96
+   ],
+   "prop": 32
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -7.5399,
+    8.884,
+    -9.2192
+   ],
+   "yaw": 271.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    97
+   ],
+   "prop": 33
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -6.1958,
+    8.884,
+    -8.0151
+   ],
+   "yaw": 271.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    98
+   ],
+   "prop": 34
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -9.171,
+    8.884,
+    -8.0203
+   ],
+   "yaw": 271.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    99
+   ],
+   "prop": 35
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -6.0213,
+    8.884,
+    -12.5479
+   ],
+   "yaw": 88.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    100
+   ],
+   "prop": 36
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -7.6776,
+    8.884,
+    -11.6246
+   ],
+   "yaw": 88.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    101
+   ],
+   "prop": 37
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -9.2217,
+    8.884,
+    -12.7765
+   ],
+   "yaw": 88.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    102
+   ],
+   "prop": 38
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -9.8274,
+    6.3494,
+    -4.8851
+   ],
+   "yaw": 265.5,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    103
+   ],
+   "prop": 39
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -4.7548,
+    1.2902,
+    -5.1395
+   ],
+   "yaw": 265.5,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    104
+   ],
+   "prop": 40
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -9.5596,
+    1.2902,
+    -5.1854
+   ],
+   "yaw": 271.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    105
+   ],
+   "prop": 41
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -10.7193,
+    1.2902,
+    -10.8154
+   ],
+   "yaw": 173.5,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    106
+   ],
+   "prop": 42
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -3.7017,
+    6.3494,
+    -13.8719
+   ],
+   "yaw": 355.5,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    107
+   ],
+   "prop": 43
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    37.7925,
+    9.7536,
+    15.5925
+   ],
+   "yaw": 90.0,
+   "angles": [
+    0.67,
+    90.0,
+    90.0
+   ],
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    108
+   ],
+   "prop": 44
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    31.1026,
+    1.225,
+    -16.9553
+   ],
+   "yaw": 359.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    109
+   ],
+   "prop": 45
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    17.9553,
+    1.225,
+    22.4432
+   ],
+   "yaw": 83.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    110
+   ],
+   "prop": 46
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    22.2892,
+    1.225,
+    22.4202
+   ],
+   "yaw": 83.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    111
+   ],
+   "prop": 47
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    20.3073,
+    1.224,
+    24.8603
+   ],
+   "yaw": 269.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    112
+   ],
+   "prop": 48
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    11.4431,
+    1.225,
+    27.1618
+   ],
+   "yaw": 355.5,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    113
+   ],
+   "prop": 49
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    11.3669,
+    1.225,
+    29.6764
+   ],
+   "yaw": 355.5,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    114
+   ],
+   "prop": 50
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    10.5537,
+    1.224,
+    28.2702
+   ],
+   "yaw": 179.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    115
+   ],
+   "prop": 51
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    3.9053,
+    1.224,
+    20.955
+   ],
+   "yaw": 269.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    116
+   ],
+   "prop": 52
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    8.6487,
+    1.2192,
+    21.1265
+   ],
+   "yaw": 269.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    117
+   ],
+   "prop": 53
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    26.6883,
+    4.7492,
+    31.2481
+   ],
+   "yaw": 89.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    118
+   ],
+   "prop": 54
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    20.8952,
+    4.7492,
+    31.248
+   ],
+   "yaw": 86.5,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    119
+   ],
+   "prop": 55
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -17.384,
+    7.8163,
+    14.2442
+   ],
+   "yaw": 356.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    120
+   ],
+   "prop": 56
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -17.4346,
+    7.8163,
+    20.0372
+   ],
+   "yaw": 358.5,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    121
+   ],
+   "prop": 57
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    15.446,
+    3.7967,
+    2.4659
+   ],
+   "yaw": 141.5,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    122
+   ],
+   "prop": 58
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    25.5785,
+    3.7967,
+    10.0646
+   ],
+   "yaw": 8.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    123
+   ],
+   "prop": 59
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    6.2742,
+    1.224,
+    22.6005
+   ],
+   "yaw": 269.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    124
+   ],
+   "prop": 60
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    0.9733,
+    1.4536,
+    -16.7267
+   ],
+   "yaw": 181.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    125
+   ],
+   "prop": 61
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    1.9018,
+    1.225,
+    -18.689
+   ],
+   "yaw": 271.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    126
+   ],
+   "prop": 62
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    4.1874,
+    1.225,
+    -18.729
+   ],
+   "yaw": 271.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    127
+   ],
+   "prop": 63
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    6.1549,
+    1.225,
+    -19.0218
+   ],
+   "yaw": 181.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    128
+   ],
+   "prop": 64
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    8.5757,
+    1.225,
+    -18.8033
+   ],
+   "yaw": 271.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    129
+   ],
+   "prop": 65
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    10.8614,
+    1.225,
+    -18.8433
+   ],
+   "yaw": 271.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    130
+   ],
+   "prop": 66
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    20.5216,
+    4.0386,
+    -17.0009
+   ],
+   "yaw": 179.5,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    131
+   ],
+   "prop": 67
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    23.0469,
+    4.0386,
+    -18.3957
+   ],
+   "yaw": 269.5,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    132
+   ],
+   "prop": 68
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    16.5653,
+    1.224,
+    -16.7798
+   ],
+   "yaw": 269.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    133
+   ],
+   "prop": 69
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    5.5236,
+    1.225,
+    21.1254
+   ],
+   "yaw": 83.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    134
+   ],
+   "prop": 70
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    6.9167,
+    1.225,
+    21.1897
+   ],
+   "yaw": 92.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    135
+   ],
+   "prop": 71
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    20.3888,
+    1.225,
+    23.174
+   ],
+   "yaw": 83.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    136
+   ],
+   "prop": 72
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -7.5068,
+    1.225,
+    -5.9704
+   ],
+   "yaw": 265.5,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    137
+   ],
+   "prop": 73
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    -7.6772,
+    8.883,
+    -7.4486
+   ],
+   "yaw": 271.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    138
+   ],
+   "prop": 74
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    -7.4676,
+    8.883,
+    -13.5636
+   ],
+   "yaw": 88.5,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    139
+   ],
+   "prop": 75
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    15.602,
+    3.7957,
+    4.8006
+   ],
+   "yaw": 331.5,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    140
+   ],
+   "prop": 76
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    25.6223,
+    3.7957,
+    7.6581
+   ],
+   "yaw": 180.5,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    141
+   ],
+   "prop": 77
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    16.8542,
+    9.2773,
+    1.6682
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    142
+   ],
+   "prop": 78
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    15.5739,
+    9.2773,
+    1.5791
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    143
+   ],
+   "prop": 79
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    14.6799,
+    9.2773,
+    2.996
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    144
+   ],
+   "prop": 80
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    14.6176,
+    9.2773,
+    4.4559
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    145
+   ],
+   "prop": 81
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    18.2825,
+    9.2773,
+    1.4019
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    146
+   ],
+   "prop": 82
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    19.961,
+    9.2773,
+    1.2841
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    149
+   ],
+   "prop": 85
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    22.7322,
+    9.2773,
+    1.1049
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    150
+   ],
+   "prop": 86
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    21.3375,
+    9.2773,
+    1.0826
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    151
+   ],
+   "prop": 87
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    34.0027,
+    1.225,
+    22.9042
+   ],
+   "yaw": 88.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    152
+   ],
+   "prop": 88
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    35.3821,
+    1.225,
+    22.819
+   ],
+   "yaw": 88.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    153
+   ],
+   "prop": 89
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    43.9281,
+    1.225,
+    22.7609
+   ],
+   "yaw": 88.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    154
+   ],
+   "prop": 90
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    40.6733,
+    1.225,
+    23.0432
+   ],
+   "yaw": 88.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    155
+   ],
+   "prop": 91
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    -10.7823,
+    1.224,
+    -8.9535
+   ],
+   "yaw": 359.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    156
+   ],
+   "prop": 92
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    20.6121,
+    1.4244,
+    -18.6119
+   ],
+   "yaw": 269.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    157
+   ],
+   "prop": 93
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    21.7888,
+    1.225,
+    -15.6878
+   ],
+   "yaw": 272.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    158
+   ],
+   "prop": 94
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    25.0889,
+    1.2383,
+    -17.7548
+   ],
+   "yaw": 269.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    159
+   ],
+   "prop": 95
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    25.4376,
+    1.225,
+    -15.7355
+   ],
+   "yaw": 272.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    160
+   ],
+   "prop": 96
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -8.4926,
+    1.244,
+    -12.902
+   ],
+   "yaw": 271.32,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    161
+   ],
+   "prop": 97
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -5.3508,
+    1.244,
+    -12.8949
+   ],
+   "yaw": 271.32,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    162
+   ],
+   "prop": 98
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    9.7727,
+    -1.8431,
+    -12.7064
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    163
+   ],
+   "prop": 99
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    13.924,
+    -1.8421,
+    -12.5791
+   ],
+   "yaw": 272.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    164
+   ],
+   "prop": 100
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    35.3377,
+    1.224,
+    -4.4577
+   ],
+   "yaw": 359.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    165
+   ],
+   "prop": 101
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    26.4258,
+    11.7464,
+    7.4165
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    166
+   ],
+   "prop": 102
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    9.7155,
+    1.225,
+    -16.351
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    167
+   ],
+   "prop": 103
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    8.0963,
+    1.225,
+    -16.351
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    168
+   ],
+   "prop": 104
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    -17.4879,
+    7.8153,
+    17.3164
+   ],
+   "yaw": 177.14,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    169
+   ],
+   "prop": 105
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -16.1774,
+    7.7914,
+    17.0308
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    170
+   ],
+   "prop": 106
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    -16.2359,
+    7.7914,
+    18.069
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    171
+   ],
+   "prop": 107
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    8.8453,
+    -1.855,
+    -15.9254
+   ],
+   "yaw": 179.5,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    172
+   ],
+   "prop": 108
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    11.9581,
+    -1.8479,
+    26.7582
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    173
+   ],
+   "prop": 109
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    11.8253,
+    -1.8479,
+    20.919
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    174
+   ],
+   "prop": 110
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    11.9471,
+    -1.8479,
+    17.0138
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    175
+   ],
+   "prop": 111
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    12.3849,
+    -1.8479,
+    12.2283
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    176
+   ],
+   "prop": 112
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    12.0877,
+    -1.8479,
+    8.8567
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    177
+   ],
+   "prop": 113
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    12.1874,
+    -1.8479,
+    2.4227
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    178
+   ],
+   "prop": 114
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    12.1693,
+    -1.8479,
+    5.6357
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    179
+   ],
+   "prop": 115
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    11.9756,
+    -1.8479,
+    -3.2035
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    180
+   ],
+   "prop": 116
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    12.125,
+    -1.8479,
+    -6.6411
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    181
+   ],
+   "prop": 117
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    11.8588,
+    -1.8479,
+    24.369
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    182
+   ],
+   "prop": 118
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    23.7934,
+    4.7482,
+    31.223
+   ],
+   "yaw": 269.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    183
+   ],
+   "prop": 119
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    25.1037,
+    9.2773,
+    1.3006
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    184
+   ],
+   "prop": 120
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    41.0147,
+    3.7005,
+    23.4505
+   ],
+   "yaw": 0.5,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    185
+   ],
+   "prop": 121
+  },
+  {
+   "model": "models/props/cs_office/sofa_chair.mdl",
+   "at": [
+    41.9481,
+    3.7005,
+    23.9078
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.0892,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_ArmChair_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202
+   ],
+   "prop": 122
+  },
+  {
+   "model": "models/props/cs_office/sofa_chair.mdl",
+   "at": [
+    38.4048,
+    3.7005,
+    25.3556
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.0892,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_ArmChair_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219
+   ],
+   "prop": 123
+  },
+  {
+   "model": "models/props/cs_office/sofa_chair.mdl",
+   "at": [
+    38.462,
+    3.7005,
+    22.9552
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.0892,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_ArmChair_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236
+   ],
+   "prop": 124
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    31.9493,
+    1.225,
+    24.6692
+   ],
+   "yaw": 88.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    237
+   ],
+   "prop": 125
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    -5.8573,
+    1.224,
+    -14.6487
+   ],
+   "yaw": 90.14,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    238
+   ],
+   "prop": 126
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -12.0318,
+    1.225,
+    12.4294
+   ],
+   "yaw": 272.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    240
+   ],
+   "prop": 128
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    13.2017,
+    12.6111,
+    -2.4194
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    241
+   ],
+   "prop": 129
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    11.7538,
+    12.6111,
+    -0.8382
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    242
+   ],
+   "prop": 130
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    6.784,
+    12.6111,
+    -2.0645
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    243
+   ],
+   "prop": 131
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    6.8524,
+    12.6111,
+    -4.095
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    244
+   ],
+   "prop": 132
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    6.6592,
+    12.6111,
+    -6.0579
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    245
+   ],
+   "prop": 133
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    8.3709,
+    12.6111,
+    -6.5485
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    246
+   ],
+   "prop": 134
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    9.5657,
+    12.6111,
+    -7.7845
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    247
+   ],
+   "prop": 135
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    10.1312,
+    12.6111,
+    -9.1458
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    248
+   ],
+   "prop": 136
+  },
+  {
+   "model": "models/props_c17/oildrum001_explosive.mdl",
+   "at": [
+    8.0114,
+    12.6111,
+    -3.1134
+   ],
+   "yaw": 357.0,
+   "scale": 1.0,
+   "size": 0.865,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 45.0,
+    "health": 25.0,
+    "material": "metal",
+    "explode": {
+     "damage": 200.0,
+     "radius": 6.0,
+     "force": 12.0
+    }
+   },
+   "drop": [
+    249
+   ],
+   "prop": 137
+  },
+  {
+   "model": "models/props/de_nuke/crate_extrasmall.mdl",
+   "at": [
+    -14.0968,
+    2.4704,
+    20.6118
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.9368,
+   "stand_in": "lib/dm_milcrate",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    262
+   ],
+   "prop": 150
+  },
+  {
+   "model": "models/props/de_nuke/crate_small.mdl",
+   "at": [
+    -13.9443,
+    1.2261,
+    20.6112
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.2808,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    263
+   ],
+   "prop": 151
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    15.9752,
+    1.5663,
+    22.5465
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282
+   ],
+   "prop": 152
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    14.6191,
+    1.5663,
+    29.7881
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    283,
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    290,
+    291,
+    292,
+    293,
+    294,
+    295,
+    296,
+    297,
+    298,
+    299,
+    300,
+    301
+   ],
+   "prop": 153
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    17.4385,
+    1.5663,
+    29.7881
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311,
+    312,
+    313,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320
+   ],
+   "prop": 154
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    20.5493,
+    1.5663,
+    29.7881
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    327,
+    328,
+    329,
+    330,
+    331,
+    332,
+    333,
+    334,
+    335,
+    336,
+    337,
+    338,
+    339
+   ],
+   "prop": 155
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    23.3687,
+    1.5663,
+    29.7881
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    340,
+    341,
+    342,
+    343,
+    344,
+    345,
+    346,
+    347,
+    348,
+    349,
+    350,
+    351,
+    352,
+    353,
+    354,
+    355,
+    356,
+    357,
+    358
+   ],
+   "prop": 156
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    15.9763,
+    1.2385,
+    22.5478
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    359,
+    360,
+    361,
+    362,
+    363,
+    364,
+    365,
+    366,
+    367,
+    368,
+    369,
+    370,
+    371,
+    372,
+    373,
+    374,
+    375,
+    376,
+    377
+   ],
+   "prop": 157
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    14.618,
+    1.2385,
+    29.7868
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    378,
+    379,
+    380,
+    381,
+    382,
+    383,
+    384,
+    385,
+    386,
+    387,
+    388,
+    389,
+    390,
+    391,
+    392,
+    393,
+    394,
+    395,
+    396
+   ],
+   "prop": 158
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    17.4374,
+    1.2385,
+    29.7868
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    397,
+    398,
+    399,
+    400,
+    401,
+    402,
+    403,
+    404,
+    405,
+    406,
+    407,
+    408,
+    409,
+    410,
+    411,
+    412,
+    413,
+    414,
+    415
+   ],
+   "prop": 159
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    20.5482,
+    1.2385,
+    29.7868
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    416,
+    417,
+    418,
+    419,
+    420,
+    421,
+    422,
+    423,
+    424,
+    425,
+    426,
+    427,
+    428,
+    429,
+    430,
+    431,
+    432,
+    433,
+    434
+   ],
+   "prop": 160
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    23.3676,
+    1.2385,
+    29.7868
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    435,
+    436,
+    437,
+    438,
+    439,
+    440,
+    441,
+    442,
+    443,
+    444,
+    445,
+    446,
+    447,
+    448,
+    449,
+    450,
+    451,
+    452,
+    453
+   ],
+   "prop": 161
+  },
+  {
+   "model": "models/props/de_dust/du_crate_64x64.mdl",
+   "at": [
+    25.3365,
+    3.7338,
+    -18.7328
+   ],
+   "yaw": 131.5,
+   "scale": 1.0,
+   "size": 1.2545,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "kind": "crate",
+    "mass": 60.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    457
+   ],
+   "prop": 165
+  }
+ ],
  "lights": [
   {
    "at": [

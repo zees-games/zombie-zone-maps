@@ -415662,6 +415662,385 @@
    -90.0
   ]
  ],
+ "phys_props": [
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    20.9835,
+    27.3145,
+    122.9245
+   ],
+   "yaw": 240.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    60
+   ],
+   "prop": 86
+  },
+  {
+   "model": "models/props/cs_italy/it_mkt_table2.mdl",
+   "at": [
+    21.0381,
+    27.3417,
+    126.6876
+   ],
+   "yaw": 120.0,
+   "scale": 1.0,
+   "size": 1.8754,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_table",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86
+   ],
+   "prop": 88
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    18.531,
+    26.8891,
+    115.3902
+   ],
+   "yaw": 255.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    87
+   ],
+   "prop": 89
+  },
+  {
+   "model": "models/props/cs_italy/it_mkt_table2.mdl",
+   "at": [
+    19.5577,
+    26.9163,
+    119.0111
+   ],
+   "yaw": 135.0,
+   "scale": 1.0,
+   "size": 1.8754,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_table",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113
+   ],
+   "prop": 91
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    23.5134,
+    26.4001,
+    59.0281
+   ],
+   "yaw": 195.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    114
+   ],
+   "prop": 92
+  },
+  {
+   "model": "models/props/cs_italy/it_mkt_table2.mdl",
+   "at": [
+    20.955,
+    26.4273,
+    61.4934
+   ],
+   "yaw": 75.0,
+   "scale": 1.0,
+   "size": 1.8754,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_table",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140
+   ],
+   "prop": 94
+  },
+  {
+   "model": "models/props/cs_italy/it_lantern2.mdl",
+   "at": [
+    271.1253,
+    -20.3803,
+    -125.336
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.5138,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_lantern_chandelier_01",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    312,
+    313,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    327,
+    328,
+    329,
+    330,
+    331,
+    332,
+    333,
+    334
+   ],
+   "prop": 111
+  },
+  {
+   "model": "models/props/cs_italy/it_lantern2.mdl",
+   "at": [
+    268.725,
+    -20.3803,
+    -125.336
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.5138,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_lantern_chandelier_01",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    335,
+    336,
+    337,
+    338,
+    339,
+    340,
+    341,
+    342,
+    343,
+    344,
+    345,
+    346,
+    347,
+    348,
+    349,
+    350,
+    351,
+    352,
+    353,
+    354,
+    355,
+    356,
+    357
+   ],
+   "prop": 112
+  },
+  {
+   "model": "models/props/cs_italy/it_lantern2.mdl",
+   "at": [
+    266.2466,
+    -20.3803,
+    -125.336
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.5138,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_lantern_chandelier_01",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    358,
+    359,
+    360,
+    361,
+    362,
+    363,
+    364,
+    365,
+    366,
+    367,
+    368,
+    369,
+    370,
+    371,
+    372,
+    373,
+    374,
+    375,
+    376,
+    377,
+    378,
+    379,
+    380
+   ],
+   "prop": 113
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    23.7613,
+    27.5922,
+    137.0005
+   ],
+   "yaw": 161.5,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1777
+   ],
+   "prop": 219
+  },
+  {
+   "model": "models/props/de_dust/du_crate_64x64_stone.mdl",
+   "at": [
+    -77.6497,
+    20.8734,
+    -32.1926
+   ],
+   "yaw": 330.0,
+   "scale": 1.0,
+   "size": 1.2545,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "kind": "crate",
+    "mass": 60.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    2972
+   ],
+   "prop": 296
+  },
+  {
+   "model": "models/props/de_dust/du_crate_64x64_stone.mdl",
+   "at": [
+    -77.7621,
+    22.1033,
+    -32.0421
+   ],
+   "yaw": 45.0,
+   "scale": 1.0,
+   "size": 1.2545,
+   "skin": 1,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "kind": "crate",
+    "mass": 60.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    2973
+   ],
+   "prop": 297
+  }
+ ],
  "lights": [
   {
    "at": [

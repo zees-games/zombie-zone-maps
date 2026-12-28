@@ -129505,6 +129505,412 @@
    54.0
   ]
  ],
+ "phys_props": [
+  {
+   "model": "models/props/cs_havana/bookcase_small.mdl",
+   "at": [
+    7.3817,
+    -14.9162,
+    -39.5507
+   ],
+   "yaw": 249.0,
+   "scale": 1.0,
+   "size": 1.4287,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_wooden_display_shelves_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    0
+   ],
+   "prop": 0
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    -116.0157,
+    -18.4904,
+    8.0109
+   ],
+   "yaw": 49.0,
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "prop": 1
+  },
+  {
+   "model": "models/props_wasteland/controlroom_chair001a.mdl",
+   "at": [
+    -115.5915,
+    -18.5502,
+    6.9762
+   ],
+   "yaw": 153.0,
+   "scale": 1.0,
+   "size": 0.8098,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_SchoolChair_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ],
+   "prop": 2
+  },
+  {
+   "model": "models/props/cs_assault/handtruck.mdl",
+   "at": [
+    -92.4892,
+    -23.7008,
+    168.1045
+   ],
+   "yaw": 316.5,
+   "scale": 1.0,
+   "size": 1.532,
+   "stretch": 1.15,
+   "stand_in": "lib/dm_handtruck",
+   "phys": {
+    "kind": "furniture",
+    "mass": 25.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+   ],
+   "prop": 4
+  },
+  {
+   "model": "models/props_junk/garbage_newspaper001a.mdl",
+   "at": [
+    -89.4958,
+    -23.0403,
+    163.2505
+   ],
+   "yaw": 162.5,
+   "scale": 1.0,
+   "size": 0.5439,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_clipboard",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    52
+   ],
+   "prop": 5
+  },
+  {
+   "model": "models/props/de_nuke/crate_small.mdl",
+   "at": [
+    3.7531,
+    -15.2341,
+    70.0269
+   ],
+   "yaw": 5.5,
+   "scale": 1.0,
+   "size": 1.2808,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    425
+   ],
+   "prop": 135
+  },
+  {
+   "model": "models/props/de_nuke/crate_small.mdl",
+   "at": [
+    -107.0984,
+    -23.698,
+    155.1807
+   ],
+   "yaw": 327.0,
+   "scale": 1.0,
+   "size": 1.2808,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    542
+   ],
+   "prop": 167
+  },
+  {
+   "model": "models/props/de_nuke/crate_small.mdl",
+   "at": [
+    -103.8413,
+    -23.698,
+    159.5429
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.2808,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    543
+   ],
+   "prop": 168
+  },
+  {
+   "model": "models/props/de_nuke/crate_small.mdl",
+   "at": [
+    -106.7594,
+    -34.626,
+    151.9649
+   ],
+   "yaw": 286.5,
+   "scale": 1.0,
+   "size": 1.2808,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    544
+   ],
+   "prop": 169
+  },
+  {
+   "model": "models/props/de_nuke/crate_small.mdl",
+   "at": [
+    -107.1788,
+    -33.3878,
+    152.2132
+   ],
+   "yaw": 245.5,
+   "scale": 1.0,
+   "size": 1.2808,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    545
+   ],
+   "prop": 170
+  },
+  {
+   "model": "models/props/de_nuke/crate_small.mdl",
+   "at": [
+    -107.293,
+    -32.1495,
+    152.4988
+   ],
+   "yaw": 255.5,
+   "scale": 1.0,
+   "size": 1.2808,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    546
+   ],
+   "prop": 171
+  },
+  {
+   "model": "models/props/de_nuke/crate_small.mdl",
+   "at": [
+    -105.1556,
+    -37.033,
+    150.0196
+   ],
+   "yaw": 220.5,
+   "scale": 1.0,
+   "size": 1.2808,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    553
+   ],
+   "prop": 178
+  },
+  {
+   "model": "models/props/de_nuke/crate_small.mdl",
+   "at": [
+    -107.1184,
+    -39.2428,
+    143.1426
+   ],
+   "yaw": 182.0,
+   "scale": 1.0,
+   "size": 1.2808,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    554
+   ],
+   "prop": 179
+  },
+  {
+   "model": "models/props/de_nuke/crate_small.mdl",
+   "at": [
+    -107.271,
+    -38.0236,
+    142.9139
+   ],
+   "yaw": 168.0,
+   "scale": 1.0,
+   "size": 1.2808,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    555
+   ],
+   "prop": 180
+  },
+  {
+   "model": "models/props/de_nuke/crate_small.mdl",
+   "at": [
+    -90.2068,
+    -38.0236,
+    143.4795
+   ],
+   "yaw": 168.0,
+   "scale": 1.0,
+   "size": 1.2808,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    556
+   ],
+   "prop": 181
+  },
+  {
+   "model": "models/props/de_nuke/crate_small.mdl",
+   "at": [
+    -90.0542,
+    -39.2428,
+    143.7082
+   ],
+   "yaw": 182.0,
+   "scale": 1.0,
+   "size": 1.2808,
+   "stand_in": "lib/dm_wood_crate_cube",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    557
+   ],
+   "prop": 182
+  }
+ ],
  "lights": [
   {
    "at": [

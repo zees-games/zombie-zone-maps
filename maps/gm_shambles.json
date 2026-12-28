@@ -332597,6 +332597,1609 @@
    -152.5
   ]
  ],
+ "phys_props": [
+  {
+   "model": "models/props_junk/trafficcone001a.mdl",
+   "at": [
+    135.9408,
+    -29.3726,
+    125.1204
+   ],
+   "yaw": 11.5,
+   "scale": 1.0,
+   "size": 0.5616,
+   "stand_in": "lib/dm_trafficcone",
+   "phys": {
+    "kind": "debris",
+    "mass": 3.0,
+    "health": 0.0,
+    "material": "plastic"
+   },
+   "drop": [
+    136
+   ],
+   "prop": 68
+  },
+  {
+   "model": "models/props_wasteland/barricade001a.mdl",
+   "at": [
+    138.684,
+    -29.3754,
+    124.206
+   ],
+   "yaw": 265.5,
+   "scale": 1.0,
+   "size": 0.804,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_modular_chainlink_fence",
+   "phys": {
+    "kind": "generic",
+    "mass": 45.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154
+   ],
+   "prop": 69
+  },
+  {
+   "model": "models/props_wasteland/barricade001a.mdl",
+   "at": [
+    137.8458,
+    -29.3754,
+    120.396
+   ],
+   "yaw": 173.0,
+   "scale": 1.0,
+   "size": 0.804,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_modular_chainlink_fence",
+   "phys": {
+    "kind": "generic",
+    "mass": 45.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172
+   ],
+   "prop": 70
+  },
+  {
+   "model": "models/props_wasteland/barricade001a.mdl",
+   "at": [
+    136.779,
+    -29.3754,
+    120.396
+   ],
+   "yaw": 184.0,
+   "scale": 1.0,
+   "size": 0.804,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_modular_chainlink_fence",
+   "phys": {
+    "kind": "generic",
+    "mass": 45.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190
+   ],
+   "prop": 71
+  },
+  {
+   "model": "models/props_wasteland/barricade001a.mdl",
+   "at": [
+    138.684,
+    -29.3754,
+    122.8344
+   ],
+   "yaw": 273.5,
+   "scale": 1.0,
+   "size": 0.804,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_modular_chainlink_fence",
+   "phys": {
+    "kind": "generic",
+    "mass": 45.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208
+   ],
+   "prop": 72
+  },
+  {
+   "model": "models/props_wasteland/barricade001a.mdl",
+   "at": [
+    138.665,
+    -29.3754,
+    121.4628
+   ],
+   "yaw": 273.0,
+   "scale": 1.0,
+   "size": 0.804,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_modular_chainlink_fence",
+   "phys": {
+    "kind": "generic",
+    "mass": 45.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226
+   ],
+   "prop": 73
+  },
+  {
+   "model": "models/props_junk/trafficcone001a.mdl",
+   "at": [
+    136.398,
+    -29.3726,
+    118.5672
+   ],
+   "yaw": 3.5,
+   "scale": 1.0,
+   "size": 0.5616,
+   "stand_in": "lib/dm_trafficcone",
+   "phys": {
+    "kind": "debris",
+    "mass": 3.0,
+    "health": 0.0,
+    "material": "plastic"
+   },
+   "drop": [
+    227
+   ],
+   "prop": 74
+  },
+  {
+   "model": "models/props_junk/trafficcone001a.mdl",
+   "at": [
+    137.0076,
+    -29.3726,
+    116.586
+   ],
+   "yaw": 334.0,
+   "scale": 1.0,
+   "size": 0.5616,
+   "stand_in": "lib/dm_trafficcone",
+   "phys": {
+    "kind": "debris",
+    "mass": 3.0,
+    "health": 0.0,
+    "material": "plastic"
+   },
+   "drop": [
+    228
+   ],
+   "prop": 75
+  },
+  {
+   "model": "models/props_junk/trafficcone001a.mdl",
+   "at": [
+    137.922,
+    -29.3726,
+    114.6048
+   ],
+   "yaw": 345.0,
+   "scale": 1.0,
+   "size": 0.5616,
+   "stand_in": "lib/dm_trafficcone",
+   "phys": {
+    "kind": "debris",
+    "mass": 3.0,
+    "health": 0.0,
+    "material": "plastic"
+   },
+   "drop": [
+    229
+   ],
+   "prop": 76
+  },
+  {
+   "model": "models/props_junk/trafficcone001a.mdl",
+   "at": [
+    135.9408,
+    -29.3726,
+    120.5484
+   ],
+   "yaw": 347.5,
+   "scale": 1.0,
+   "size": 0.5616,
+   "stand_in": "lib/dm_trafficcone",
+   "phys": {
+    "kind": "debris",
+    "mass": 3.0,
+    "health": 0.0,
+    "material": "plastic"
+   },
+   "drop": [
+    230
+   ],
+   "prop": 77
+  },
+  {
+   "model": "models/props_junk/trafficcone001a.mdl",
+   "at": [
+    136.398,
+    -29.3726,
+    127.1016
+   ],
+   "yaw": 8.0,
+   "scale": 1.0,
+   "size": 0.5616,
+   "stand_in": "lib/dm_trafficcone",
+   "phys": {
+    "kind": "debris",
+    "mass": 3.0,
+    "health": 0.0,
+    "material": "plastic"
+   },
+   "drop": [
+    231
+   ],
+   "prop": 78
+  },
+  {
+   "model": "models/props_wasteland/barricade001a.mdl",
+   "at": [
+    136.779,
+    -29.3754,
+    125.2728
+   ],
+   "yaw": 176.0,
+   "scale": 1.0,
+   "size": 0.804,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_modular_chainlink_fence",
+   "phys": {
+    "kind": "generic",
+    "mass": 45.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249
+   ],
+   "prop": 79
+  },
+  {
+   "model": "models/props_wasteland/barricade001a.mdl",
+   "at": [
+    137.8458,
+    -29.3754,
+    125.2728
+   ],
+   "yaw": 187.0,
+   "scale": 1.0,
+   "size": 0.804,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_modular_chainlink_fence",
+   "phys": {
+    "kind": "generic",
+    "mass": 45.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267
+   ],
+   "prop": 80
+  },
+  {
+   "model": "models/props_junk/trafficcone001a.mdl",
+   "at": [
+    137.0076,
+    -29.3726,
+    129.0828
+   ],
+   "yaw": 352.5,
+   "scale": 1.0,
+   "size": 0.5616,
+   "stand_in": "lib/dm_trafficcone",
+   "phys": {
+    "kind": "debris",
+    "mass": 3.0,
+    "health": 0.0,
+    "material": "plastic"
+   },
+   "drop": [
+    268
+   ],
+   "prop": 81
+  },
+  {
+   "model": "models/props_junk/trafficcone001a.mdl",
+   "at": [
+    137.922,
+    -29.3726,
+    131.064
+   ],
+   "yaw": 12.5,
+   "scale": 1.0,
+   "size": 0.5616,
+   "stand_in": "lib/dm_trafficcone",
+   "phys": {
+    "kind": "debris",
+    "mass": 3.0,
+    "health": 0.0,
+    "material": "plastic"
+   },
+   "drop": [
+    269
+   ],
+   "prop": 82
+  },
+  {
+   "model": "models/props_junk/trafficcone001a.mdl",
+   "at": [
+    138.9888,
+    -29.3726,
+    133.0452
+   ],
+   "yaw": 8.5,
+   "scale": 1.0,
+   "size": 0.5616,
+   "stand_in": "lib/dm_trafficcone",
+   "phys": {
+    "kind": "debris",
+    "mass": 3.0,
+    "health": 0.0,
+    "material": "plastic"
+   },
+   "drop": [
+    270
+   ],
+   "prop": 83
+  },
+  {
+   "model": "models/props_wasteland/barricade001a.mdl",
+   "at": [
+    135.9408,
+    -29.3754,
+    121.4628
+   ],
+   "yaw": 85.5,
+   "scale": 1.0,
+   "size": 0.804,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_modular_chainlink_fence",
+   "phys": {
+    "kind": "generic",
+    "mass": 45.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    283,
+    284,
+    285,
+    286,
+    287,
+    288
+   ],
+   "prop": 84
+  },
+  {
+   "model": "models/props_wasteland/barricade001a.mdl",
+   "at": [
+    135.9408,
+    -29.3754,
+    122.8344
+   ],
+   "yaw": 93.5,
+   "scale": 1.0,
+   "size": 0.804,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_modular_chainlink_fence",
+   "phys": {
+    "kind": "generic",
+    "mass": 45.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    289,
+    290,
+    291,
+    292,
+    293,
+    294,
+    295,
+    296,
+    297,
+    298,
+    299,
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306
+   ],
+   "prop": 85
+  },
+  {
+   "model": "models/props_wasteland/barricade001a.mdl",
+   "at": [
+    135.9599,
+    -29.3754,
+    124.206
+   ],
+   "yaw": 93.0,
+   "scale": 1.0,
+   "size": 0.804,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_modular_chainlink_fence",
+   "phys": {
+    "kind": "generic",
+    "mass": 45.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    307,
+    308,
+    309,
+    310,
+    311,
+    312,
+    313,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324
+   ],
+   "prop": 86
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    28.2512,
+    -29.2608,
+    5.7721
+   ],
+   "yaw": 116.0,
+   "angles": [
+    0.0,
+    116.0,
+    90.0
+   ],
+   "scale": 1.0,
+   "size": 0.8614,
+   "skin": 4,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 40.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    410
+   ],
+   "prop": 178
+  },
+  {
+   "model": "models/props_c17/oildrum001.mdl",
+   "at": [
+    28.4607,
+    -29.5275,
+    6.2865
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.8614,
+   "stand_in": "lib/ph_Barrel_01",
+   "phys": {
+    "kind": "barrel",
+    "mass": 40.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    411
+   ],
+   "prop": 179
+  },
+  {
+   "model": "models/props_interiors/refrigerator01a.mdl",
+   "at": [
+    -49.3658,
+    -19.1968,
+    64.6367
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.3967,
+   "stretch": 1.35,
+   "stand_in": "lib/fxfridge",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    437
+   ],
+   "prop": 184
+  },
+  {
+   "model": "models/props_interiors/refrigerator01a.mdl",
+   "at": [
+    -88.4111,
+    -16.4536,
+    25.3102
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.3967,
+   "stretch": 1.35,
+   "stand_in": "lib/fxfridge",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    457
+   ],
+   "prop": 213
+  },
+  {
+   "model": "models/props_interiors/refrigerator01a.mdl",
+   "at": [
+    -8.2105,
+    -21.9399,
+    26.8342
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.3967,
+   "stretch": 1.35,
+   "stand_in": "lib/fxfridge",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    466
+   ],
+   "prop": 225
+  },
+  {
+   "model": "models/props_interiors/refrigerator01a.mdl",
+   "at": [
+    9.7654,
+    -23.7687,
+    64.6367
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.3967,
+   "stretch": 1.35,
+   "stand_in": "lib/fxfridge",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    470
+   ],
+   "prop": 229
+  },
+  {
+   "model": "models/props_interiors/refrigerator01a.mdl",
+   "at": [
+    44.8056,
+    -25.5975,
+    22.86
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.3967,
+   "stretch": 1.35,
+   "stand_in": "lib/fxfridge",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    483
+   ],
+   "prop": 249
+  },
+  {
+   "model": "models/props_interiors/refrigerator01a.mdl",
+   "at": [
+    87.4967,
+    -28.3407,
+    26.8342
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.3967,
+   "stretch": 1.35,
+   "stand_in": "lib/fxfridge",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    488
+   ],
+   "prop": 254
+  },
+  {
+   "model": "models/props_interiors/refrigerator01a.mdl",
+   "at": [
+    65.8486,
+    -26.5119,
+    64.6367
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.3967,
+   "stretch": 1.35,
+   "stand_in": "lib/fxfridge",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    499
+   ],
+   "prop": 271
+  },
+  {
+   "model": "models/props_interiors/refrigerator01a.mdl",
+   "at": [
+    28.3655,
+    -19.8063,
+    111.5378
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.3967,
+   "stretch": 1.35,
+   "stand_in": "lib/fxfridge",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    528
+   ],
+   "prop": 278
+  },
+  {
+   "model": "models/props_interiors/refrigerator01a.mdl",
+   "at": [
+    -7.9057,
+    -18.8921,
+    154.217
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.3967,
+   "stretch": 1.35,
+   "stand_in": "lib/fxfridge",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    544
+   ],
+   "prop": 300
+  },
+  {
+   "model": "models/props_interiors/refrigerator01a.mdl",
+   "at": [
+    4.2499,
+    -18.8921,
+    154.217
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.3967,
+   "stretch": 1.35,
+   "stand_in": "lib/fxfridge",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    547
+   ],
+   "prop": 303
+  },
+  {
+   "model": "models/props_interiors/refrigerator01a.mdl",
+   "at": [
+    -28.937,
+    -17.0632,
+    107.9183
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.3967,
+   "stretch": 1.35,
+   "stand_in": "lib/fxfridge",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    574
+   ],
+   "prop": 309
+  },
+  {
+   "model": "models/props_forest/bunkbed2.mdl",
+   "at": [
+    -86.9429,
+    -11.3253,
+    142.1245
+   ],
+   "yaw": 90.0,
+   "angles": [
+    5.0,
+    90.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "size": 1.882,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    656,
+    657,
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    665,
+    666,
+    667,
+    668,
+    669,
+    670,
+    671,
+    672,
+    673,
+    674
+   ],
+   "prop": 353
+  },
+  {
+   "model": "models/props_forest/bunkbed.mdl",
+   "at": [
+    -86.9505,
+    -11.6464,
+    142.1399
+   ],
+   "yaw": 90.0,
+   "angles": [
+    5.0,
+    90.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "size": 2.1418,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    675,
+    676,
+    677,
+    678,
+    679,
+    680,
+    681,
+    682,
+    683,
+    684,
+    685,
+    686,
+    687,
+    688,
+    689,
+    690,
+    691,
+    692,
+    693
+   ],
+   "prop": 354
+  },
+  {
+   "model": "models/props_wasteland/kitchen_stove001a.mdl",
+   "at": [
+    -86.3832,
+    -11.7459,
+    141.0255
+   ],
+   "yaw": 270.0,
+   "angles": [
+    0.0,
+    270.0,
+    5.0
+   ],
+   "scale": 1.0,
+   "size": 1.201,
+   "stand_in": "lib/ph_electric_stove",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    694
+   ],
+   "prop": 355
+  },
+  {
+   "model": "models/props_forest/shelves_wood.mdl",
+   "at": [
+    -53.2642,
+    -19.2072,
+    64.8459
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.4554,
+   "stand_in": "lib/dm_woodshelves",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    985
+   ],
+   "prop": 418
+  },
+  {
+   "model": "models/props_wasteland/kitchen_stove001a.mdl",
+   "at": [
+    -46.3781,
+    -19.2024,
+    67.3435
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.201,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_electric_stove",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1049
+   ],
+   "prop": 428
+  },
+  {
+   "model": "models/props_forest/shelves_wood.mdl",
+   "at": [
+    -96.241,
+    -16.464,
+    26.2887
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.4554,
+   "stand_in": "lib/dm_woodshelves",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1156
+   ],
+   "prop": 438
+  },
+  {
+   "model": "models/props_forest/shelves_wood.mdl",
+   "at": [
+    -96.241,
+    -16.464,
+    28.9557
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.4554,
+   "stand_in": "lib/dm_woodshelves",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1157
+   ],
+   "prop": 439
+  },
+  {
+   "model": "models/props_forest/shelves_wood.mdl",
+   "at": [
+    -91.5158,
+    -16.464,
+    26.2893
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.4554,
+   "stand_in": "lib/dm_woodshelves",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1158
+   ],
+   "prop": 440
+  },
+  {
+   "model": "models/props_wasteland/kitchen_stove001a.mdl",
+   "at": [
+    -90.4771,
+    -16.4591,
+    26.2301
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.201,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_electric_stove",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1160
+   ],
+   "prop": 442
+  },
+  {
+   "model": "models/props_forest/shelves_wood.mdl",
+   "at": [
+    -14.2491,
+    -21.9504,
+    20.8022
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.4554,
+   "stand_in": "lib/dm_woodshelves",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1338
+   ],
+   "prop": 463
+  },
+  {
+   "model": "models/props_wasteland/kitchen_stove001a.mdl",
+   "at": [
+    -7.9075,
+    -21.9456,
+    29.8219
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.201,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_electric_stove",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1339
+   ],
+   "prop": 464
+  },
+  {
+   "model": "models/props_wasteland/kitchen_stove001a.mdl",
+   "at": [
+    14.3048,
+    -23.7744,
+    68.2267
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.201,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_electric_stove",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1354
+   ],
+   "prop": 469
+  },
+  {
+   "model": "models/props_forest/shelves_wood.mdl",
+   "at": [
+    5.8678,
+    -23.7792,
+    64.8459
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.4554,
+   "stand_in": "lib/dm_woodshelves",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1427
+   ],
+   "prop": 476
+  },
+  {
+   "model": "models/props_forest/shelves_wood.mdl",
+   "at": [
+    40.0053,
+    -25.608,
+    22.9358
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.4554,
+   "stand_in": "lib/dm_woodshelves",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1527
+   ],
+   "prop": 492
+  },
+  {
+   "model": "models/props_wasteland/kitchen_stove001a.mdl",
+   "at": [
+    43.2989,
+    -25.6032,
+    25.7071
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.201,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_electric_stove",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1528
+   ],
+   "prop": 493
+  },
+  {
+   "model": "models/props_wasteland/kitchen_stove001a.mdl",
+   "at": [
+    89.8952,
+    -28.3464,
+    29.8219
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.201,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_electric_stove",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1601
+   ],
+   "prop": 512
+  },
+  {
+   "model": "models/props_forest/shelves_wood.mdl",
+   "at": [
+    81.1533,
+    -28.3512,
+    18.3638
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.4554,
+   "stand_in": "lib/dm_woodshelves",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1628
+   ],
+   "prop": 519
+  },
+  {
+   "model": "models/props_forest/shelves_wood.mdl",
+   "at": [
+    61.9502,
+    -26.5224,
+    64.8459
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.4554,
+   "stand_in": "lib/dm_woodshelves",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1629
+   ],
+   "prop": 524
+  },
+  {
+   "model": "models/props_wasteland/kitchen_stove001a.mdl",
+   "at": [
+    68.8363,
+    -26.5176,
+    67.3435
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.201,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_electric_stove",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1631
+   ],
+   "prop": 526
+  },
+  {
+   "model": "models/props_forest/shelves_wood.mdl",
+   "at": [
+    61.9502,
+    -26.5224,
+    62.1789
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.4554,
+   "stand_in": "lib/dm_woodshelves",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1632
+   ],
+   "prop": 527
+  },
+  {
+   "model": "models/props_forest/shelves_wood.mdl",
+   "at": [
+    24.4598,
+    -19.8168,
+    111.6327
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.4554,
+   "stand_in": "lib/dm_woodshelves",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1727
+   ],
+   "prop": 553
+  },
+  {
+   "model": "models/props_wasteland/kitchen_stove001a.mdl",
+   "at": [
+    31.0411,
+    -19.812,
+    110.6251
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.201,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_electric_stove",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1814
+   ],
+   "prop": 564
+  },
+  {
+   "model": "models/props_forest/shelves_wood.mdl",
+   "at": [
+    6.1719,
+    -18.9024,
+    149.581
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.4554,
+   "stand_in": "lib/dm_woodshelves",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1815
+   ],
+   "prop": 565
+  },
+  {
+   "model": "models/props_forest/shelves_wood.mdl",
+   "at": [
+    -9.8301,
+    -18.9024,
+    149.581
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.4554,
+   "stand_in": "lib/dm_woodshelves",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1816
+   ],
+   "prop": 566
+  },
+  {
+   "model": "models/props_wasteland/kitchen_stove001a.mdl",
+   "at": [
+    -5.2301,
+    -18.8976,
+    150.8968
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.201,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_electric_stove",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1843
+   ],
+   "prop": 573
+  },
+  {
+   "model": "models/props_wasteland/kitchen_stove001a.mdl",
+   "at": [
+    1.5743,
+    -18.8976,
+    150.8552
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.201,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_electric_stove",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    1846
+   ],
+   "prop": 576
+  },
+  {
+   "model": "models/props_wasteland/kitchen_stove001a.mdl",
+   "at": [
+    -26.2614,
+    -17.0687,
+    108.2248
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.201,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_electric_stove",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    2209
+   ],
+   "prop": 601
+  },
+  {
+   "model": "models/props_forest/shelves_wood.mdl",
+   "at": [
+    -22.3262,
+    -17.0736,
+    106.4517
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.4554,
+   "stand_in": "lib/dm_woodshelves",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    2210
+   ],
+   "prop": 602
+  },
+  {
+   "model": "models/props_forest/shelves_wood.mdl",
+   "at": [
+    19.4123,
+    -23.7744,
+    70.6942
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.4554,
+   "stand_in": "lib/dm_woodshelves",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    2293
+   ],
+   "prop": 640
+  }
+ ],
  "lights": [
   {
    "at": [

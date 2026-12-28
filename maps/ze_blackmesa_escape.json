@@ -31522,6 +31522,400 @@
    0.0
   ]
  ],
+ "phys_props": [
+  {
+   "model": "models/props_lab/desklamp01.mdl",
+   "at": [
+    -109.9616,
+    2.1339,
+    87.7634
+   ],
+   "yaw": 0.0,
+   "angles": [
+    0.0,
+    0.0,
+    88.5
+   ],
+   "scale": 1.0,
+   "size": 0.3722,
+   "stand_in": "lib/ph_industrial_pipe_lamp",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    1
+   ],
+   "prop": 1
+  },
+  {
+   "model": "models/props_c17/chair02a.mdl",
+   "at": [
+    -133.7099,
+    1.2192,
+    76.3261
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8093,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_gallinera_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "prop": 4
+  },
+  {
+   "model": "models/props_c17/chair02a.mdl",
+   "at": [
+    -132.7808,
+    1.2192,
+    77.2361
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 0.8093,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_gallinera_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+   ],
+   "prop": 5
+  },
+  {
+   "model": "models/props_c17/chair02a.mdl",
+   "at": [
+    -131.8471,
+    1.2192,
+    76.3025
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.8093,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_gallinera_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54
+   ],
+   "prop": 6
+  },
+  {
+   "model": "models/props_c17/chair02a.mdl",
+   "at": [
+    -132.7762,
+    1.2192,
+    75.3925
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.8093,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_gallinera_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71
+   ],
+   "prop": 7
+  },
+  {
+   "model": "models/props_c17/chair02a.mdl",
+   "at": [
+    -137.9197,
+    1.2192,
+    66.9057
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.8093,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_gallinera_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88
+   ],
+   "prop": 8
+  },
+  {
+   "model": "models/props_c17/chair02a.mdl",
+   "at": [
+    -137.3291,
+    1.2192,
+    72.7922
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.8093,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_gallinera_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105
+   ],
+   "prop": 9
+  },
+  {
+   "model": "models/props_c17/chair02a.mdl",
+   "at": [
+    -138.2628,
+    1.2192,
+    73.7258
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8093,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_gallinera_chair",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122
+   ],
+   "prop": 10
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -130.7211,
+    1.2383,
+    71.66
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    309
+   ],
+   "prop": 65
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -129.7495,
+    1.2383,
+    71.66
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    310
+   ],
+   "prop": 66
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -128.8112,
+    1.2383,
+    71.6554
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    311
+   ],
+   "prop": 67
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -127.8396,
+    1.2383,
+    71.6554
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    312
+   ],
+   "prop": 68
+  }
+ ],
  "lights": [
   {
    "at": [

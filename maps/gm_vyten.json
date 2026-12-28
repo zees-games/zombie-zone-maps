@@ -391368,6 +391368,4650 @@
    -145.5
   ]
  ],
+ "phys_props": [
+  {
+   "model": "models/props/props_custom_zacko/electronics/russian_radio.mdl",
+   "at": [
+    29.6066,
+    28.8114,
+    132.8901
+   ],
+   "yaw": 186.5,
+   "angles": [
+    -90.0,
+    186.5,
+    0.0
+   ],
+   "scale": 1.0,
+   "stretch": 1.35,
+   "stand_in": "radio",
+   "phys": {
+    "kind": "debris",
+    "mass": 10.0,
+    "health": 15.0,
+    "material": "glass"
+   },
+   "drop": [
+    2741
+   ],
+   "prop": 784
+  },
+  {
+   "model": "models/props_c17/chair_office01a.mdl",
+   "at": [
+    -135.1556,
+    6.5223,
+    -123.2759
+   ],
+   "yaw": 315.0,
+   "scale": 1.0,
+   "size": 0.7647,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_bar_chair_round_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    2866
+   ],
+   "prop": 881
+  },
+  {
+   "model": "models/props_c17/chair_office01a.mdl",
+   "at": [
+    -136.128,
+    6.5223,
+    -121.8384
+   ],
+   "yaw": 75.0,
+   "scale": 1.0,
+   "size": 0.7647,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_bar_chair_round_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    2867
+   ],
+   "prop": 882
+  },
+  {
+   "model": "models/props_c17/chair_office01a.mdl",
+   "at": [
+    -136.2566,
+    6.5223,
+    -126.3254
+   ],
+   "yaw": 255.0,
+   "scale": 1.0,
+   "size": 0.7647,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_bar_chair_round_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    2868
+   ],
+   "prop": 883
+  },
+  {
+   "model": "models/props_lab/clipboard.mdl",
+   "at": [
+    29.7376,
+    28.7923,
+    132.4778
+   ],
+   "yaw": 128.5,
+   "scale": 1.0,
+   "size": 0.2492,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_wooden_cutting_board",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [],
+   "prop": 884
+  },
+  {
+   "model": "models/props_lab/citizenradio.mdl",
+   "at": [
+    31.7383,
+    28.7733,
+    132.5396
+   ],
+   "yaw": 266.5,
+   "scale": 1.0,
+   "size": 0.4526,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_classic_laptop",
+   "phys": {
+    "kind": "debris",
+    "mass": 10.0,
+    "health": 15.0,
+    "material": "glass"
+   },
+   "drop": [
+    2869
+   ],
+   "prop": 885
+  },
+  {
+   "model": "models/props_c17/chair_office01a.mdl",
+   "at": [
+    152.5634,
+    -14.4765,
+    -261.8374
+   ],
+   "yaw": 75.0,
+   "scale": 1.0,
+   "size": 0.7647,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_bar_chair_round_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    2871
+   ],
+   "prop": 887
+  },
+  {
+   "model": "models/props_c17/chair_office01a.mdl",
+   "at": [
+    150.0997,
+    -14.4765,
+    -262.7267
+   ],
+   "yaw": 240.0,
+   "scale": 1.0,
+   "size": 0.7647,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_bar_chair_round_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    2872
+   ],
+   "prop": 888
+  },
+  {
+   "model": "models/props_c17/tv_monitor01.mdl",
+   "at": [
+    27.7086,
+    28.7867,
+    132.6833
+   ],
+   "yaw": 405.0,
+   "scale": 1.0,
+   "size": 0.385,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_Television_01",
+   "phys": {
+    "kind": "debris",
+    "mass": 10.0,
+    "health": 15.0,
+    "material": "glass"
+   },
+   "drop": [
+    2873
+   ],
+   "prop": 889
+  },
+  {
+   "model": "models/props_c17/chair_office01a.mdl",
+   "at": [
+    28.5166,
+    28.1631,
+    133.6715
+   ],
+   "yaw": 30.0,
+   "scale": 1.0,
+   "size": 0.7647,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_bar_chair_round_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 12.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    2881
+   ],
+   "prop": 897
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    -179.0529,
+    0.311,
+    -268.8301
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3106,
+    3107,
+    3108,
+    3109,
+    3110,
+    3111,
+    3112,
+    3113,
+    3114,
+    3115,
+    3116,
+    3117,
+    3118,
+    3119,
+    3120,
+    3121,
+    3122,
+    3123,
+    3124
+   ],
+   "prop": 996
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    -179.0542,
+    -0.0168,
+    -268.829
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3125,
+    3126,
+    3127,
+    3128,
+    3129,
+    3130,
+    3131,
+    3132,
+    3133,
+    3134,
+    3135,
+    3136,
+    3137,
+    3138,
+    3139,
+    3140,
+    3141,
+    3142,
+    3143
+   ],
+   "prop": 997
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    -183.8115,
+    0.311,
+    -268.839
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3144,
+    3145,
+    3146,
+    3147,
+    3148,
+    3149,
+    3150,
+    3151,
+    3152,
+    3153,
+    3154,
+    3155,
+    3156,
+    3157,
+    3158,
+    3159,
+    3160,
+    3161,
+    3162
+   ],
+   "prop": 998
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    -183.8102,
+    -0.0168,
+    -268.8401
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3163,
+    3164,
+    3165,
+    3166,
+    3167,
+    3168,
+    3169,
+    3170,
+    3171,
+    3172,
+    3173,
+    3174,
+    3175,
+    3176,
+    3177,
+    3178,
+    3179,
+    3180,
+    3181
+   ],
+   "prop": 999
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    -179.0529,
+    0.311,
+    -271.2685
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3182,
+    3183,
+    3184,
+    3185,
+    3186,
+    3187,
+    3188,
+    3189,
+    3190,
+    3191,
+    3192,
+    3193,
+    3194,
+    3195,
+    3196,
+    3197,
+    3198,
+    3199,
+    3200
+   ],
+   "prop": 1000
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    -179.0542,
+    -0.0168,
+    -271.2674
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3201,
+    3202,
+    3203,
+    3204,
+    3205,
+    3206,
+    3207,
+    3208,
+    3209,
+    3210,
+    3211,
+    3212,
+    3213,
+    3214,
+    3215,
+    3216,
+    3217,
+    3218,
+    3219
+   ],
+   "prop": 1001
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    -183.8115,
+    0.311,
+    -271.2774
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3220,
+    3221,
+    3222,
+    3223,
+    3224,
+    3225,
+    3226,
+    3227,
+    3228,
+    3229,
+    3230,
+    3231,
+    3232,
+    3233,
+    3234,
+    3235,
+    3236,
+    3237,
+    3238
+   ],
+   "prop": 1002
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    -183.8102,
+    -0.0168,
+    -271.2785
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3239,
+    3240,
+    3241,
+    3242,
+    3243,
+    3244,
+    3245,
+    3246,
+    3247,
+    3248,
+    3249,
+    3250,
+    3251,
+    3252,
+    3253,
+    3254,
+    3255,
+    3256,
+    3257
+   ],
+   "prop": 1003
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    -179.0529,
+    0.311,
+    -273.7069
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3258,
+    3259,
+    3260,
+    3261,
+    3262,
+    3263,
+    3264,
+    3265,
+    3266,
+    3267,
+    3268,
+    3269,
+    3270,
+    3271,
+    3272,
+    3273,
+    3274,
+    3275,
+    3276
+   ],
+   "prop": 1004
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    -179.0542,
+    -0.0168,
+    -273.7058
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3277,
+    3278,
+    3279,
+    3280,
+    3281,
+    3282,
+    3283,
+    3284,
+    3285,
+    3286,
+    3287,
+    3288,
+    3289,
+    3290,
+    3291,
+    3292,
+    3293,
+    3294,
+    3295
+   ],
+   "prop": 1005
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    -179.0529,
+    0.311,
+    -266.3917
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3296,
+    3297,
+    3298,
+    3299,
+    3300,
+    3301,
+    3302,
+    3303,
+    3304,
+    3305,
+    3306,
+    3307,
+    3308,
+    3309,
+    3310,
+    3311,
+    3312,
+    3313,
+    3314
+   ],
+   "prop": 1006
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    -179.0542,
+    -0.0168,
+    -266.3906
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3315,
+    3316,
+    3317,
+    3318,
+    3319,
+    3320,
+    3321,
+    3322,
+    3323,
+    3324,
+    3325,
+    3326,
+    3327,
+    3328,
+    3329,
+    3330,
+    3331,
+    3332,
+    3333
+   ],
+   "prop": 1007
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    -183.8115,
+    0.311,
+    -266.4006
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3334,
+    3335,
+    3336,
+    3337,
+    3338,
+    3339,
+    3340,
+    3341,
+    3342,
+    3343,
+    3344,
+    3345,
+    3346,
+    3347,
+    3348,
+    3349,
+    3350,
+    3351,
+    3352
+   ],
+   "prop": 1008
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    -183.8102,
+    -0.0168,
+    -266.4017
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3353,
+    3354,
+    3355,
+    3356,
+    3357,
+    3358,
+    3359,
+    3360,
+    3361,
+    3362,
+    3363,
+    3364,
+    3365,
+    3366,
+    3367,
+    3368,
+    3369,
+    3370,
+    3371
+   ],
+   "prop": 1009
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    -183.8115,
+    0.311,
+    -263.9622
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3372,
+    3373,
+    3374,
+    3375,
+    3376,
+    3377,
+    3378,
+    3379,
+    3380,
+    3381,
+    3382,
+    3383,
+    3384,
+    3385,
+    3386,
+    3387,
+    3388,
+    3389,
+    3390
+   ],
+   "prop": 1010
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    -183.8102,
+    -0.0168,
+    -263.9633
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3391,
+    3392,
+    3393,
+    3394,
+    3395,
+    3396,
+    3397,
+    3398,
+    3399,
+    3400,
+    3401,
+    3402,
+    3403,
+    3404,
+    3405,
+    3406,
+    3407,
+    3408,
+    3409
+   ],
+   "prop": 1011
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    -169.2993,
+    0.311,
+    -268.8301
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3410,
+    3411,
+    3412,
+    3413,
+    3414,
+    3415,
+    3416,
+    3417,
+    3418,
+    3419,
+    3420,
+    3421,
+    3422,
+    3423,
+    3424,
+    3425,
+    3426,
+    3427,
+    3428
+   ],
+   "prop": 1016
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    -169.3006,
+    -0.0168,
+    -268.829
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3429,
+    3430,
+    3431,
+    3432,
+    3433,
+    3434,
+    3435,
+    3436,
+    3437,
+    3438,
+    3439,
+    3440,
+    3441,
+    3442,
+    3443,
+    3444,
+    3445,
+    3446,
+    3447
+   ],
+   "prop": 1017
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    -174.0579,
+    0.311,
+    -268.839
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3448,
+    3449,
+    3450,
+    3451,
+    3452,
+    3453,
+    3454,
+    3455,
+    3456,
+    3457,
+    3458,
+    3459,
+    3460,
+    3461,
+    3462,
+    3463,
+    3464,
+    3465,
+    3466
+   ],
+   "prop": 1018
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    -174.0566,
+    -0.0168,
+    -268.8401
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3467,
+    3468,
+    3469,
+    3470,
+    3471,
+    3472,
+    3473,
+    3474,
+    3475,
+    3476,
+    3477,
+    3478,
+    3479,
+    3480,
+    3481,
+    3482,
+    3483,
+    3484,
+    3485
+   ],
+   "prop": 1019
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    -169.2993,
+    0.311,
+    -271.2685
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3486,
+    3487,
+    3488,
+    3489,
+    3490,
+    3491,
+    3492,
+    3493,
+    3494,
+    3495,
+    3496,
+    3497,
+    3498,
+    3499,
+    3500,
+    3501,
+    3502,
+    3503,
+    3504
+   ],
+   "prop": 1020
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    -169.3006,
+    -0.0168,
+    -271.2674
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3505,
+    3506,
+    3507,
+    3508,
+    3509,
+    3510,
+    3511,
+    3512,
+    3513,
+    3514,
+    3515,
+    3516,
+    3517,
+    3518,
+    3519,
+    3520,
+    3521,
+    3522,
+    3523
+   ],
+   "prop": 1021
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    -174.0579,
+    0.311,
+    -271.2774
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3524,
+    3525,
+    3526,
+    3527,
+    3528,
+    3529,
+    3530,
+    3531,
+    3532,
+    3533,
+    3534,
+    3535,
+    3536,
+    3537,
+    3538,
+    3539,
+    3540,
+    3541,
+    3542
+   ],
+   "prop": 1022
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    -174.0566,
+    -0.0168,
+    -271.2785
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3543,
+    3544,
+    3545,
+    3546,
+    3547,
+    3548,
+    3549,
+    3550,
+    3551,
+    3552,
+    3553,
+    3554,
+    3555,
+    3556,
+    3557,
+    3558,
+    3559,
+    3560,
+    3561
+   ],
+   "prop": 1023
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    -169.2993,
+    0.311,
+    -273.7069
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3562,
+    3563,
+    3564,
+    3565,
+    3566,
+    3567,
+    3568,
+    3569,
+    3570,
+    3571,
+    3572,
+    3573,
+    3574,
+    3575,
+    3576,
+    3577,
+    3578,
+    3579,
+    3580
+   ],
+   "prop": 1024
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    -169.3006,
+    -0.0168,
+    -273.7058
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3581,
+    3582,
+    3583,
+    3584,
+    3585,
+    3586,
+    3587,
+    3588,
+    3589,
+    3590,
+    3591,
+    3592,
+    3593,
+    3594,
+    3595,
+    3596,
+    3597,
+    3598,
+    3599
+   ],
+   "prop": 1025
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    -169.2993,
+    0.311,
+    -266.3917
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3600,
+    3601,
+    3602,
+    3603,
+    3604,
+    3605,
+    3606,
+    3607,
+    3608,
+    3609,
+    3610,
+    3611,
+    3612,
+    3613,
+    3614,
+    3615,
+    3616,
+    3617,
+    3618
+   ],
+   "prop": 1026
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    -169.3006,
+    -0.0168,
+    -266.3906
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3619,
+    3620,
+    3621,
+    3622,
+    3623,
+    3624,
+    3625,
+    3626,
+    3627,
+    3628,
+    3629,
+    3630,
+    3631,
+    3632,
+    3633,
+    3634,
+    3635,
+    3636,
+    3637
+   ],
+   "prop": 1027
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    -174.0579,
+    0.311,
+    -266.4006
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3638,
+    3639,
+    3640,
+    3641,
+    3642,
+    3643,
+    3644,
+    3645,
+    3646,
+    3647,
+    3648,
+    3649,
+    3650,
+    3651,
+    3652,
+    3653,
+    3654,
+    3655,
+    3656
+   ],
+   "prop": 1028
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    -174.0566,
+    -0.0168,
+    -266.4017
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3657,
+    3658,
+    3659,
+    3660,
+    3661,
+    3662,
+    3663,
+    3664,
+    3665,
+    3666,
+    3667,
+    3668,
+    3669,
+    3670,
+    3671,
+    3672,
+    3673,
+    3674,
+    3675
+   ],
+   "prop": 1029
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    -174.0579,
+    0.311,
+    -263.9622
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3676,
+    3677,
+    3678,
+    3679,
+    3680,
+    3681,
+    3682,
+    3683,
+    3684,
+    3685,
+    3686,
+    3687,
+    3688,
+    3689,
+    3690,
+    3691,
+    3692,
+    3693,
+    3694
+   ],
+   "prop": 1030
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    -174.0566,
+    -0.0168,
+    -263.9633
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3695,
+    3696,
+    3697,
+    3698,
+    3699,
+    3700,
+    3701,
+    3702,
+    3703,
+    3704,
+    3705,
+    3706,
+    3707,
+    3708,
+    3709,
+    3710,
+    3711,
+    3712,
+    3713
+   ],
+   "prop": 1031
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    209.7571,
+    -0.4604,
+    181.511
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3826
+   ],
+   "prop": 1094
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    208.5994,
+    -0.4511,
+    181.5267
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3827,
+    3828,
+    3829,
+    3830,
+    3831,
+    3832,
+    3833,
+    3834,
+    3835,
+    3836,
+    3837,
+    3838,
+    3839,
+    3840,
+    3841,
+    3842,
+    3843,
+    3844,
+    3845
+   ],
+   "prop": 1095
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    208.5981,
+    -0.1271,
+    181.5278
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3846,
+    3847,
+    3848,
+    3849,
+    3850,
+    3851,
+    3852,
+    3853,
+    3854,
+    3855,
+    3856,
+    3857,
+    3858,
+    3859,
+    3860,
+    3861,
+    3862,
+    3863,
+    3864
+   ],
+   "prop": 1096
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    212.1089,
+    -0.4604,
+    181.5249
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3865
+   ],
+   "prop": 1097
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    213.2648,
+    -0.4511,
+    181.5283
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3866,
+    3867,
+    3868,
+    3869,
+    3870,
+    3871,
+    3872,
+    3873,
+    3874,
+    3875,
+    3876,
+    3877,
+    3878,
+    3879,
+    3880,
+    3881,
+    3882,
+    3883,
+    3884
+   ],
+   "prop": 1098
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    213.2661,
+    -0.1271,
+    181.5272
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3885,
+    3886,
+    3887,
+    3888,
+    3889,
+    3890,
+    3891,
+    3892,
+    3893,
+    3894,
+    3895,
+    3896,
+    3897,
+    3898,
+    3899,
+    3900,
+    3901,
+    3902,
+    3903
+   ],
+   "prop": 1099
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    209.7552,
+    -0.4604,
+    185.8544
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3904
+   ],
+   "prop": 1100
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    208.5975,
+    -0.4511,
+    185.8701
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3905,
+    3906,
+    3907,
+    3908,
+    3909,
+    3910,
+    3911,
+    3912,
+    3913,
+    3914,
+    3915,
+    3916,
+    3917,
+    3918,
+    3919,
+    3920,
+    3921,
+    3922,
+    3923
+   ],
+   "prop": 1101
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    208.5962,
+    -0.1271,
+    185.8712
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3924,
+    3925,
+    3926,
+    3927,
+    3928,
+    3929,
+    3930,
+    3931,
+    3932,
+    3933,
+    3934,
+    3935,
+    3936,
+    3937,
+    3938,
+    3939,
+    3940,
+    3941,
+    3942
+   ],
+   "prop": 1102
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    213.2629,
+    -0.4511,
+    185.8717
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3943,
+    3944,
+    3945,
+    3946,
+    3947,
+    3948,
+    3949,
+    3950,
+    3951,
+    3952,
+    3953,
+    3954,
+    3955,
+    3956,
+    3957,
+    3958,
+    3959,
+    3960,
+    3961
+   ],
+   "prop": 1103
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    213.2642,
+    -0.1271,
+    185.8706
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3962,
+    3963,
+    3964,
+    3965,
+    3966,
+    3967,
+    3968,
+    3969,
+    3970,
+    3971,
+    3972,
+    3973,
+    3974,
+    3975,
+    3976,
+    3977,
+    3978,
+    3979,
+    3980
+   ],
+   "prop": 1104
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_open.mdl",
+   "at": [
+    212.02,
+    -0.4605,
+    185.8709
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.0917,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_cabinet",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3981
+   ],
+   "prop": 1105
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    208.5981,
+    -0.1271,
+    183.6995
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    3982,
+    3983,
+    3984,
+    3985,
+    3986,
+    3987,
+    3988,
+    3989,
+    3990,
+    3991,
+    3992,
+    3993,
+    3994,
+    3995,
+    3996,
+    3997,
+    3998,
+    3999,
+    4000
+   ],
+   "prop": 1106
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    208.5994,
+    -0.4511,
+    183.6984
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4001,
+    4002,
+    4003,
+    4004,
+    4005,
+    4006,
+    4007,
+    4008,
+    4009,
+    4010,
+    4011,
+    4012,
+    4013,
+    4014,
+    4015,
+    4016,
+    4017,
+    4018,
+    4019
+   ],
+   "prop": 1107
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_open.mdl",
+   "at": [
+    209.8442,
+    -0.4605,
+    183.6801
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.0917,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_cabinet",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4020
+   ],
+   "prop": 1108
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    213.2648,
+    -0.4511,
+    183.7
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4021,
+    4022,
+    4023,
+    4024,
+    4025,
+    4026,
+    4027,
+    4028,
+    4029,
+    4030,
+    4031,
+    4032,
+    4033,
+    4034,
+    4035,
+    4036,
+    4037,
+    4038,
+    4039
+   ],
+   "prop": 1109
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    213.2661,
+    -0.1271,
+    183.6988
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4040,
+    4041,
+    4042,
+    4043,
+    4044,
+    4045,
+    4046,
+    4047,
+    4048,
+    4049,
+    4050,
+    4051,
+    4052,
+    4053,
+    4054,
+    4055,
+    4056,
+    4057,
+    4058
+   ],
+   "prop": 1110
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    212.1089,
+    -0.4604,
+    183.6966
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4059
+   ],
+   "prop": 1111
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    200.0035,
+    -0.4604,
+    181.511
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4060
+   ],
+   "prop": 1112
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    198.8458,
+    -0.4511,
+    181.5267
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4061,
+    4062,
+    4063,
+    4064,
+    4065,
+    4066,
+    4067,
+    4068,
+    4069,
+    4070,
+    4071,
+    4072,
+    4073,
+    4074,
+    4075,
+    4076,
+    4077,
+    4078,
+    4079
+   ],
+   "prop": 1113
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    198.8445,
+    -0.1271,
+    181.5278
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4080,
+    4081,
+    4082,
+    4083,
+    4084,
+    4085,
+    4086,
+    4087,
+    4088,
+    4089,
+    4090,
+    4091,
+    4092,
+    4093,
+    4094,
+    4095,
+    4096,
+    4097,
+    4098
+   ],
+   "prop": 1114
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_open.mdl",
+   "at": [
+    202.2682,
+    -0.4605,
+    181.5275
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.0917,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_cabinet",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4099
+   ],
+   "prop": 1115
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    203.5112,
+    -0.4511,
+    181.5283
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4100,
+    4101,
+    4102,
+    4103,
+    4104,
+    4105,
+    4106,
+    4107,
+    4108,
+    4109,
+    4110,
+    4111,
+    4112,
+    4113,
+    4114,
+    4115,
+    4116,
+    4117,
+    4118
+   ],
+   "prop": 1116
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    203.5125,
+    -0.1271,
+    181.5272
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4119,
+    4120,
+    4121,
+    4122,
+    4123,
+    4124,
+    4125,
+    4126,
+    4127,
+    4128,
+    4129,
+    4130,
+    4131,
+    4132,
+    4133,
+    4134,
+    4135,
+    4136,
+    4137
+   ],
+   "prop": 1117
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_open.mdl",
+   "at": [
+    200.0887,
+    -0.4605,
+    185.8518
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.0917,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_cabinet",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4138
+   ],
+   "prop": 1118
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    198.8439,
+    -0.4511,
+    185.8701
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4139,
+    4140,
+    4141,
+    4142,
+    4143,
+    4144,
+    4145,
+    4146,
+    4147,
+    4148,
+    4149,
+    4150,
+    4151,
+    4152,
+    4153,
+    4154,
+    4155,
+    4156,
+    4157
+   ],
+   "prop": 1119
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    198.8426,
+    -0.1271,
+    185.8712
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4158,
+    4159,
+    4160,
+    4161,
+    4162,
+    4163,
+    4164,
+    4165,
+    4166,
+    4167,
+    4168,
+    4169,
+    4170,
+    4171,
+    4172,
+    4173,
+    4174,
+    4175,
+    4176
+   ],
+   "prop": 1120
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    203.5093,
+    -0.4511,
+    185.8717
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4177,
+    4178,
+    4179,
+    4180,
+    4181,
+    4182,
+    4183,
+    4184,
+    4185,
+    4186,
+    4187,
+    4188,
+    4189,
+    4190,
+    4191,
+    4192,
+    4193,
+    4194,
+    4195
+   ],
+   "prop": 1121
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    203.5106,
+    -0.1271,
+    185.8706
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4196,
+    4197,
+    4198,
+    4199,
+    4200,
+    4201,
+    4202,
+    4203,
+    4204,
+    4205,
+    4206,
+    4207,
+    4208,
+    4209,
+    4210,
+    4211,
+    4212,
+    4213,
+    4214
+   ],
+   "prop": 1122
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    202.3535,
+    -0.4604,
+    185.8683
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4215
+   ],
+   "prop": 1123
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    198.8445,
+    -0.1271,
+    183.6995
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4216,
+    4217,
+    4218,
+    4219,
+    4220,
+    4221,
+    4222,
+    4223,
+    4224,
+    4225,
+    4226,
+    4227,
+    4228,
+    4229,
+    4230,
+    4231,
+    4232,
+    4233,
+    4234
+   ],
+   "prop": 1124
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    198.8458,
+    -0.4511,
+    183.6984
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4235,
+    4236,
+    4237,
+    4238,
+    4239,
+    4240,
+    4241,
+    4242,
+    4243,
+    4244,
+    4245,
+    4246,
+    4247,
+    4248,
+    4249,
+    4250,
+    4251,
+    4252,
+    4253
+   ],
+   "prop": 1125
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_open.mdl",
+   "at": [
+    200.0906,
+    -0.4605,
+    183.6801
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.0917,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_cabinet",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4254
+   ],
+   "prop": 1126
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    203.5112,
+    -0.4511,
+    183.7
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4255,
+    4256,
+    4257,
+    4258,
+    4259,
+    4260,
+    4261,
+    4262,
+    4263,
+    4264,
+    4265,
+    4266,
+    4267,
+    4268,
+    4269,
+    4270,
+    4271,
+    4272,
+    4273
+   ],
+   "prop": 1127
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    203.5125,
+    -0.1271,
+    183.6988
+   ],
+   "yaw": 90.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4274,
+    4275,
+    4276,
+    4277,
+    4278,
+    4279,
+    4280,
+    4281,
+    4282,
+    4283,
+    4284,
+    4285,
+    4286,
+    4287,
+    4288,
+    4289,
+    4290,
+    4291,
+    4292
+   ],
+   "prop": 1128
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    202.3553,
+    -0.4604,
+    183.6966
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4293
+   ],
+   "prop": 1129
+  },
+  {
+   "model": "models/props_wasteland/kitchen_stove001a.mdl",
+   "at": [
+    30.8056,
+    28.0818,
+    130.8268
+   ],
+   "yaw": 360.0,
+   "scale": 1.0,
+   "size": 1.201,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_electric_stove",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4795
+   ],
+   "prop": 1285
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed2.mdl",
+   "at": [
+    27.9609,
+    28.4708,
+    131.5383
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.882,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4796,
+    4797,
+    4798,
+    4799,
+    4800,
+    4801,
+    4802,
+    4803,
+    4804,
+    4805,
+    4806,
+    4807,
+    4808,
+    4809,
+    4810,
+    4811,
+    4812,
+    4813,
+    4814
+   ],
+   "prop": 1286
+  },
+  {
+   "model": "models/props/cs_militia/bunkbed.mdl",
+   "at": [
+    27.9598,
+    28.143,
+    131.537
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.1418,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_vintage_day_bed",
+   "phys": {
+    "kind": "furniture",
+    "mass": 45.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    4815,
+    4816,
+    4817,
+    4818,
+    4819,
+    4820,
+    4821,
+    4822,
+    4823,
+    4824,
+    4825,
+    4826,
+    4827,
+    4828,
+    4829,
+    4830,
+    4831,
+    4832,
+    4833
+   ],
+   "prop": 1287
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    -38.6338,
+    -5.1171,
+    25.0614
+   ],
+   "yaw": 270.45,
+   "angles": [
+    -0.46,
+    270.45,
+    0.0
+   ],
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    5933,
+    5934,
+    5935,
+    5936,
+    5937,
+    5938,
+    5939,
+    5940,
+    5941,
+    5942,
+    5943,
+    5944,
+    5945
+   ],
+   "prop": 1633
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    -40.8447,
+    -5.1171,
+    28.5858
+   ],
+   "yaw": 89.86,
+   "angles": [
+    -0.41,
+    89.86,
+    0.0
+   ],
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    5946,
+    5947,
+    5948,
+    5949,
+    5950,
+    5951,
+    5952,
+    5953,
+    5954,
+    5955,
+    5956,
+    5957,
+    5958
+   ],
+   "prop": 1634
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    -45.6585,
+    -5.8239,
+    52.2712
+   ],
+   "yaw": 0.41,
+   "angles": [
+    -0.42,
+    0.41,
+    0.0
+   ],
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    5959,
+    5960,
+    5961,
+    5962,
+    5963,
+    5964,
+    5965,
+    5966,
+    5967,
+    5968,
+    5969,
+    5970,
+    5971
+   ],
+   "prop": 1635
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    -42.131,
+    -5.8201,
+    54.9402
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    5972,
+    5973,
+    5974,
+    5975,
+    5976,
+    5977,
+    5978,
+    5979,
+    5980,
+    5981,
+    5982,
+    5983,
+    5984
+   ],
+   "prop": 1636
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    133.51,
+    -6.7535,
+    -100.0507
+   ],
+   "yaw": 180.5,
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    6012,
+    6013,
+    6014,
+    6015,
+    6016,
+    6017,
+    6018,
+    6019,
+    6020,
+    6021,
+    6022,
+    6023,
+    6024
+   ],
+   "prop": 1647
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    161.8564,
+    -7.2145,
+    -74.9809
+   ],
+   "yaw": 180.5,
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    6031,
+    6032,
+    6033,
+    6034,
+    6035,
+    6036,
+    6037,
+    6038,
+    6039,
+    6040,
+    6041,
+    6042,
+    6043
+   ],
+   "prop": 1649
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    154.6859,
+    -7.2145,
+    -73.1444
+   ],
+   "yaw": 89.5,
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    6044,
+    6045,
+    6046,
+    6047,
+    6048,
+    6049,
+    6050,
+    6051,
+    6052,
+    6053,
+    6054,
+    6055,
+    6056
+   ],
+   "prop": 1650
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_open.mdl",
+   "at": [
+    -180.2386,
+    -0.0414,
+    -268.8336
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.0917,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_cabinet",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    6211
+   ],
+   "prop": 1695
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    -182.5605,
+    -0.0413,
+    -268.831
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    6212
+   ],
+   "prop": 1696
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    -180.3039,
+    -0.0413,
+    -266.3978
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    6213
+   ],
+   "prop": 1697
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    -182.5605,
+    -0.0413,
+    -266.3926
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    6214
+   ],
+   "prop": 1698
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_open.mdl",
+   "at": [
+    -182.6258,
+    -0.0414,
+    -263.9568
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.0917,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_cabinet",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    6215
+   ],
+   "prop": 1699
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_open.mdl",
+   "at": [
+    -180.2386,
+    -0.0414,
+    -271.272
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.0917,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_cabinet",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    6216
+   ],
+   "prop": 1700
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    -182.5605,
+    -0.0413,
+    -271.2694
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    6217
+   ],
+   "prop": 1701
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    -180.3039,
+    -0.0413,
+    -273.713
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    6218
+   ],
+   "prop": 1702
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_open.mdl",
+   "at": [
+    -170.485,
+    -0.0414,
+    -268.8336
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.0917,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_cabinet",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    6279
+   ],
+   "prop": 1719
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    -172.8069,
+    -0.0413,
+    -268.831
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    6280
+   ],
+   "prop": 1720
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    -170.5503,
+    -0.0413,
+    -266.3978
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    6281
+   ],
+   "prop": 1721
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    -172.8069,
+    -0.0413,
+    -266.3926
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    6282
+   ],
+   "prop": 1722
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_open.mdl",
+   "at": [
+    -172.8722,
+    -0.0414,
+    -263.9568
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 1.0917,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_cabinet",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    6283
+   ],
+   "prop": 1723
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_open.mdl",
+   "at": [
+    -170.485,
+    -0.0414,
+    -271.272
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 1.0917,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_painted_wooden_cabinet",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    6284
+   ],
+   "prop": 1724
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    -172.8069,
+    -0.0413,
+    -271.2694
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    6285
+   ],
+   "prop": 1725
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    -170.5503,
+    -0.0413,
+    -273.713
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    6286
+   ],
+   "prop": 1726
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    -198.8058,
+    -0.0479,
+    158.717
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    6338,
+    6339,
+    6340,
+    6341,
+    6342,
+    6343,
+    6344,
+    6345,
+    6346,
+    6347,
+    6348,
+    6349,
+    6350
+   ],
+   "prop": 1734
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001a.mdl",
+   "at": [
+    -201.7776,
+    -0.0479,
+    162.9918
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.2403,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    6351,
+    6352,
+    6353,
+    6354,
+    6355,
+    6356,
+    6357,
+    6358,
+    6359,
+    6360,
+    6361,
+    6362,
+    6363
+   ],
+   "prop": 1735
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    -226.7711,
+    -0.4327,
+    167.6095
+   ],
+   "yaw": 91.0,
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    6364,
+    6365,
+    6366,
+    6367,
+    6368,
+    6369,
+    6370,
+    6371,
+    6372,
+    6373,
+    6374,
+    6375,
+    6376
+   ],
+   "prop": 1736
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    -228.5695,
+    -0.4327,
+    161.6964
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    6377,
+    6378,
+    6379,
+    6380,
+    6381,
+    6382,
+    6383,
+    6384,
+    6385,
+    6386,
+    6387,
+    6388,
+    6389
+   ],
+   "prop": 1737
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001a.mdl",
+   "at": [
+    -178.5747,
+    -0.0517,
+    176.2125
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.2403,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    6390,
+    6391,
+    6392,
+    6393,
+    6394,
+    6395,
+    6396,
+    6397,
+    6398,
+    6399,
+    6400,
+    6401,
+    6402
+   ],
+   "prop": 1738
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001a.mdl",
+   "at": [
+    -178.6128,
+    -0.0517,
+    179.7558
+   ],
+   "yaw": 178.5,
+   "scale": 1.0,
+   "size": 2.2403,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    6403,
+    6404,
+    6405,
+    6406,
+    6407,
+    6408,
+    6409,
+    6410,
+    6411,
+    6412,
+    6413,
+    6414,
+    6415
+   ],
+   "prop": 1739
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    -194.6147,
+    0.1007,
+    209.9386
+   ],
+   "yaw": 91.0,
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    6416,
+    6417,
+    6418,
+    6419,
+    6420,
+    6421,
+    6422,
+    6423,
+    6424,
+    6425,
+    6426,
+    6427,
+    6428
+   ],
+   "prop": 1740
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    -201.1679,
+    -0.1279,
+    -254.1956
+   ],
+   "yaw": 91.0,
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    6429,
+    6430,
+    6431,
+    6432,
+    6433,
+    6434,
+    6435,
+    6436,
+    6437,
+    6438,
+    6439,
+    6440,
+    6441
+   ],
+   "prop": 1741
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001a.mdl",
+   "at": [
+    -196.9008,
+    -0.1279,
+    -256.1082
+   ],
+   "yaw": 179.0,
+   "scale": 1.0,
+   "size": 2.2403,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    6442,
+    6443,
+    6444,
+    6445,
+    6446,
+    6447,
+    6448,
+    6449,
+    6450,
+    6451,
+    6452,
+    6453,
+    6454
+   ],
+   "prop": 1742
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    -179.7634,
+    -0.1279,
+    -227.7615
+   ],
+   "yaw": 2.5,
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    6455,
+    6456,
+    6457,
+    6458,
+    6459,
+    6460,
+    6461,
+    6462,
+    6463,
+    6464,
+    6465,
+    6466,
+    6467
+   ],
+   "prop": 1743
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    -176.1668,
+    -0.1279,
+    -224.4091
+   ],
+   "yaw": 181.0,
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    6468,
+    6469,
+    6470,
+    6471,
+    6472,
+    6473,
+    6474,
+    6475,
+    6476,
+    6477,
+    6478,
+    6479,
+    6480
+   ],
+   "prop": 1744
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    171.8996,
+    -0.3927,
+    181.337
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    6832,
+    6833,
+    6834,
+    6835,
+    6836,
+    6837,
+    6838,
+    6839,
+    6840,
+    6841,
+    6842,
+    6843,
+    6844
+   ],
+   "prop": 1839
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    168.2494,
+    -0.3927,
+    184.3544
+   ],
+   "yaw": 88.5,
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    6845,
+    6846,
+    6847,
+    6848,
+    6849,
+    6850,
+    6851,
+    6852,
+    6853,
+    6854,
+    6855,
+    6856,
+    6857
+   ],
+   "prop": 1840
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001a.mdl",
+   "at": [
+    233.3054,
+    -0.1279,
+    209.6453
+   ],
+   "yaw": 178.5,
+   "scale": 1.0,
+   "size": 2.2403,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    6858,
+    6859,
+    6860,
+    6861,
+    6862,
+    6863,
+    6864,
+    6865,
+    6866,
+    6867,
+    6868,
+    6869,
+    6870
+   ],
+   "prop": 1841
+  },
+  {
+   "model": "models/props_interiors/furniture_couch01a.mdl",
+   "at": [
+    -209.2452,
+    524.5272,
+    182.88
+   ],
+   "yaw": 135.0,
+   "scale": 1.0,
+   "size": 1.5807,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_Sofa_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    7129,
+    7130,
+    7131,
+    7132,
+    7133,
+    7134,
+    7135,
+    7136,
+    7137,
+    7138,
+    7139,
+    7140,
+    7141,
+    7142,
+    7143,
+    7144
+   ],
+   "prop": 1925
+  },
+  {
+   "model": "models/props_interiors/furniture_couch01a.mdl",
+   "at": [
+    -209.2452,
+    524.5272,
+    187.7568
+   ],
+   "yaw": 225.0,
+   "scale": 1.0,
+   "size": 1.5807,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_Sofa_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    7145,
+    7146,
+    7147,
+    7148,
+    7149,
+    7150,
+    7151,
+    7152,
+    7153,
+    7154,
+    7155,
+    7156,
+    7157,
+    7158,
+    7159,
+    7160
+   ],
+   "prop": 1926
+  },
+  {
+   "model": "models/props_interiors/furniture_couch01a.mdl",
+   "at": [
+    -209.2452,
+    524.5272,
+    184.404
+   ],
+   "yaw": 225.0,
+   "scale": 1.0,
+   "size": 1.5807,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_Sofa_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    7161,
+    7162,
+    7163,
+    7164,
+    7165,
+    7166,
+    7167,
+    7168,
+    7169,
+    7170,
+    7171,
+    7172,
+    7173,
+    7174,
+    7175,
+    7176
+   ],
+   "prop": 1927
+  },
+  {
+   "model": "models/props_interiors/furniture_couch01a.mdl",
+   "at": [
+    -209.2452,
+    524.5272,
+    186.2328
+   ],
+   "yaw": 135.0,
+   "scale": 1.0,
+   "size": 1.5807,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_Sofa_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    7177,
+    7178,
+    7179,
+    7180,
+    7181,
+    7182,
+    7183,
+    7184,
+    7185,
+    7186,
+    7187,
+    7188,
+    7189,
+    7190,
+    7191,
+    7192
+   ],
+   "prop": 1928
+  },
+  {
+   "model": "models/props_interiors/furniture_couch01a.mdl",
+   "at": [
+    -217.4748,
+    524.5272,
+    187.7568
+   ],
+   "yaw": 315.0,
+   "scale": 1.0,
+   "size": 1.5807,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_Sofa_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    7193,
+    7194,
+    7195,
+    7196,
+    7197,
+    7198,
+    7199,
+    7200,
+    7201,
+    7202,
+    7203,
+    7204,
+    7205,
+    7206,
+    7207,
+    7208
+   ],
+   "prop": 1929
+  },
+  {
+   "model": "models/props_interiors/furniture_couch01a.mdl",
+   "at": [
+    -217.4748,
+    524.5272,
+    186.2328
+   ],
+   "yaw": 45.0,
+   "scale": 1.0,
+   "size": 1.5807,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_Sofa_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    7209,
+    7210,
+    7211,
+    7212,
+    7213,
+    7214,
+    7215,
+    7216,
+    7217,
+    7218,
+    7219,
+    7220,
+    7221,
+    7222,
+    7223,
+    7224
+   ],
+   "prop": 1930
+  },
+  {
+   "model": "models/props_interiors/furniture_couch01a.mdl",
+   "at": [
+    -217.4748,
+    524.5272,
+    184.404
+   ],
+   "yaw": 315.0,
+   "scale": 1.0,
+   "size": 1.5807,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_Sofa_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    7225,
+    7226,
+    7227,
+    7228,
+    7229,
+    7230,
+    7231,
+    7232,
+    7233,
+    7234,
+    7235,
+    7236,
+    7237,
+    7238,
+    7239,
+    7240
+   ],
+   "prop": 1931
+  },
+  {
+   "model": "models/props_interiors/furniture_couch01a.mdl",
+   "at": [
+    -217.4748,
+    524.5272,
+    182.88
+   ],
+   "yaw": 45.0,
+   "scale": 1.0,
+   "size": 1.5807,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_Sofa_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    7241,
+    7242,
+    7243,
+    7244,
+    7245,
+    7246,
+    7247,
+    7248,
+    7249,
+    7250,
+    7251,
+    7252,
+    7253,
+    7254,
+    7255,
+    7256
+   ],
+   "prop": 1932
+  },
+  {
+   "model": "models/props_junk/metalbucket02a.mdl",
+   "at": [
+    28.9559,
+    28.1563,
+    130.7606
+   ],
+   "yaw": 84.0,
+   "scale": 1.0,
+   "size": 0.871,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_wooden_bucket_02",
+   "phys": {
+    "kind": "debris",
+    "mass": 3.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    7498
+   ],
+   "prop": 1976
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    30.0202,
+    28.1394,
+    133.46
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    7499
+   ],
+   "prop": 1977
+  },
+  {
+   "model": "models/props_c17/furniturefridge001a.mdl",
+   "at": [
+    29.8615,
+    28.1398,
+    130.7743
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 1.2288,
+   "stretch": 1.35,
+   "stand_in": "lib/fxfridge",
+   "phys": {
+    "kind": "furniture",
+    "mass": 80.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    7520
+   ],
+   "prop": 1986
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    151.7257,
+    -14.5164,
+    -262.1089
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    7561,
+    7562,
+    7563,
+    7564,
+    7565,
+    7566,
+    7567,
+    7568,
+    7569,
+    7570,
+    7571,
+    7572,
+    7573
+   ],
+   "prop": 2006
+  },
+  {
+   "model": "models/props_wasteland/controlroom_desk001b.mdl",
+   "at": [
+    150.9217,
+    -14.5164,
+    -262.1089
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 2.1158,
+   "stand_in": "lib/ph_WoodenTable_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 30.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    7574,
+    7575,
+    7576,
+    7577,
+    7578,
+    7579,
+    7580,
+    7581,
+    7582,
+    7583,
+    7584,
+    7585,
+    7586
+   ],
+   "prop": 2007
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    153.6045,
+    -14.5193,
+    -259.1588
+   ],
+   "yaw": 180.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    7658
+   ],
+   "prop": 2018
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    153.6047,
+    -14.5193,
+    -260.3788
+   ],
+   "yaw": 177.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    7659
+   ],
+   "prop": 2019
+  },
+  {
+   "model": "models/props/cs_militia/footlocker01_closed.mdl",
+   "at": [
+    146.6045,
+    -14.5193,
+    -261.4396
+   ],
+   "yaw": 0.0,
+   "scale": 1.0,
+   "size": 0.8324,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_vintage_wooden_drawer_01",
+   "phys": {
+    "kind": "crate",
+    "mass": 35.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    7792
+   ],
+   "prop": 2027
+  },
+  {
+   "model": "models/props_c17/computer01_keyboard.mdl",
+   "at": [
+    28.9513,
+    28.7791,
+    134.3572
+   ],
+   "yaw": 94.0,
+   "scale": 1.0,
+   "size": 0.4649,
+   "stretch": 2.5,
+   "stand_in": "lib/dm_keyboard",
+   "phys": {
+    "kind": "debris",
+    "mass": 4.0,
+    "health": 0.0,
+    "material": "plastic"
+   },
+   "drop": [
+    7793
+   ],
+   "prop": 2028
+  },
+  {
+   "model": "models/props_lab/harddrive02.mdl",
+   "at": [
+    29.3751,
+    28.1597,
+    134.4359
+   ],
+   "yaw": 90.5,
+   "scale": 1.0,
+   "size": 0.3842,
+   "stretch": 1.35,
+   "stand_in": "lib/dm_drivecase",
+   "phys": {
+    "kind": "debris",
+    "mass": 4.0,
+    "health": 0.0,
+    "material": "plastic"
+   },
+   "drop": [
+    7794
+   ],
+   "prop": 2029
+  },
+  {
+   "model": "models/props_lab/monitor02.mdl",
+   "at": [
+    29.2204,
+    28.7796,
+    134.7163
+   ],
+   "yaw": 94.0,
+   "scale": 1.0,
+   "size": 0.4835,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_television_02",
+   "phys": {
+    "kind": "debris",
+    "mass": 10.0,
+    "health": 15.0,
+    "material": "glass"
+   },
+   "drop": [
+    7795
+   ],
+   "prop": 2030
+  },
+  {
+   "model": "models/props_lab/monitor02.mdl",
+   "at": [
+    28.6688,
+    28.7796,
+    134.7213
+   ],
+   "yaw": 83.0,
+   "scale": 1.0,
+   "size": 0.4835,
+   "skin": 1,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_television_02",
+   "phys": {
+    "kind": "debris",
+    "mass": 10.0,
+    "health": 15.0,
+    "material": "glass"
+   },
+   "drop": [
+    7796
+   ],
+   "prop": 2031
+  },
+  {
+   "model": "models/props_lab/bindergreenlabel.mdl",
+   "at": [
+    27.948,
+    28.8066,
+    134.4571
+   ],
+   "yaw": 45.0,
+   "angles": [
+    0.0,
+    45.0,
+    -90.0
+   ],
+   "scale": 1.0,
+   "size": 0.223,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_book_encyclopedia_set_01",
+   "phys": {
+    "kind": "debris",
+    "mass": 1.5,
+    "health": 0.0,
+    "material": "other"
+   },
+   "drop": [
+    7798
+   ],
+   "prop": 2033
+  }
+ ],
  "lights": [
   {
    "at": [

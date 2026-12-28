@@ -67478,6 +67478,532 @@
    90.0
   ]
  ],
+ "phys_props": [
+  {
+   "model": "models/props/cs_militia/crate_extrasmallmill.mdl",
+   "at": [
+    11.2779,
+    53.9423,
+    69.1898
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.9368,
+   "stand_in": "lib/dm_milcrate",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    1
+   ],
+   "prop": 5
+  },
+  {
+   "model": "models/props/cs_militia/crate_extrasmallmill.mdl",
+   "at": [
+    10.0587,
+    53.9423,
+    69.1898
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.9368,
+   "stand_in": "lib/dm_milcrate",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    2
+   ],
+   "prop": 6
+  },
+  {
+   "model": "models/props/cs_militia/crate_extrasmallmill.mdl",
+   "at": [
+    20.2695,
+    -4.8079,
+    24.5366
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.9368,
+   "stand_in": "lib/dm_milcrate",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    3
+   ],
+   "prop": 7
+  },
+  {
+   "model": "models/props/cs_militia/crate_extrasmallmill.mdl",
+   "at": [
+    18.9741,
+    -4.8079,
+    24.5366
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.9368,
+   "stand_in": "lib/dm_milcrate",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    4
+   ],
+   "prop": 8
+  },
+  {
+   "model": "models/props/cs_office/bookshelf3.mdl",
+   "at": [
+    -1.2326,
+    -4.8821,
+    34.2004
+   ],
+   "yaw": 135.0,
+   "scale": 1.0,
+   "size": 1.9887,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_Shelf_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    5
+   ],
+   "prop": 9
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    -10.1586,
+    -2.1324,
+    31.6992
+   ],
+   "yaw": 315.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    6
+   ],
+   "prop": 10
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    -8.3298,
+    -2.1324,
+    29.8704
+   ],
+   "yaw": 315.0,
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    7
+   ],
+   "prop": 11
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    -10.1586,
+    -0.6175,
+    31.6992
+   ],
+   "yaw": 135.0,
+   "angles": [
+    0.0,
+    135.0,
+    -180.0
+   ],
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    8
+   ],
+   "prop": 12
+  },
+  {
+   "model": "models/props/cs_militia/crate_extrasmallmill.mdl",
+   "at": [
+    1.0522,
+    53.9514,
+    59.8831
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.9368,
+   "stand_in": "lib/dm_milcrate",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    9
+   ],
+   "prop": 13
+  },
+  {
+   "model": "models/props/cs_militia/crate_extrasmallmill.mdl",
+   "at": [
+    1.0522,
+    55.1615,
+    59.8831
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.9368,
+   "stand_in": "lib/dm_milcrate",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    10
+   ],
+   "prop": 14
+  },
+  {
+   "model": "models/props/cs_militia/crate_extrasmallmill.mdl",
+   "at": [
+    2.2714,
+    55.1615,
+    59.8831
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.9368,
+   "stand_in": "lib/dm_milcrate",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    11
+   ],
+   "prop": 15
+  },
+  {
+   "model": "models/props/cs_militia/crate_extrasmallmill.mdl",
+   "at": [
+    2.2714,
+    53.9514,
+    59.8831
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.9368,
+   "stand_in": "lib/dm_milcrate",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    12
+   ],
+   "prop": 16
+  },
+  {
+   "model": "models/props/cs_militia/crate_extrasmallmill.mdl",
+   "at": [
+    13.7163,
+    53.9423,
+    59.6261
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.9368,
+   "stand_in": "lib/dm_milcrate",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    13
+   ],
+   "prop": 17
+  },
+  {
+   "model": "models/props/cs_militia/crate_extrasmallmill.mdl",
+   "at": [
+    3.3531,
+    53.9423,
+    68.5802
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.9368,
+   "stand_in": "lib/dm_milcrate",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    14
+   ],
+   "prop": 18
+  },
+  {
+   "model": "models/props/cs_militia/crate_extrasmallmill.mdl",
+   "at": [
+    3.3531,
+    53.9423,
+    67.361
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.9368,
+   "stand_in": "lib/dm_milcrate",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    15
+   ],
+   "prop": 19
+  },
+  {
+   "model": "models/props/cs_militia/crate_extrasmallmill.mdl",
+   "at": [
+    3.3531,
+    53.9423,
+    66.1418
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.9368,
+   "stand_in": "lib/dm_milcrate",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    16
+   ],
+   "prop": 20
+  },
+  {
+   "model": "models/props/cs_militia/crate_extrasmallmill.mdl",
+   "at": [
+    8.8395,
+    53.9423,
+    69.1898
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.9368,
+   "stand_in": "lib/dm_milcrate",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    17
+   ],
+   "prop": 21
+  },
+  {
+   "model": "models/props/cs_office/bookshelf3.mdl",
+   "at": [
+    -2.0708,
+    -4.8821,
+    35.0386
+   ],
+   "yaw": 135.0,
+   "scale": 1.0,
+   "size": 1.9887,
+   "stretch": 2.5,
+   "stand_in": "lib/ph_Shelf_01",
+   "phys": {
+    "kind": "furniture",
+    "mass": 40.0,
+    "health": 80.0,
+    "material": "wood"
+   },
+   "drop": [
+    18
+   ],
+   "prop": 22
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -5.3653,
+    -4.8826,
+    37.8401
+   ],
+   "yaw": 315.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    19
+   ],
+   "prop": 23
+  },
+  {
+   "model": "models/props/cs_office/vending_machine.mdl",
+   "at": [
+    -4.5271,
+    -4.8826,
+    37.0019
+   ],
+   "yaw": 315.0,
+   "scale": 1.0,
+   "size": 1.7097,
+   "stretch": 1.35,
+   "stand_in": "lib/fxdrinksmachine",
+   "phys": {
+    "kind": "furniture",
+    "mass": 150.0,
+    "health": 0.0,
+    "material": "metal"
+   },
+   "drop": [
+    20
+   ],
+   "prop": 24
+  },
+  {
+   "model": "models/props/cs_office/sofa.mdl",
+   "at": [
+    -8.3298,
+    -0.6175,
+    29.8704
+   ],
+   "yaw": 135.0,
+   "angles": [
+    0.0,
+    135.0,
+    -180.0
+   ],
+   "scale": 1.0,
+   "size": 2.0214,
+   "stretch": 1.35,
+   "stand_in": "lib/ph_sofa_02",
+   "phys": {
+    "kind": "furniture",
+    "mass": 55.0,
+    "health": 120.0,
+    "material": "wood"
+   },
+   "drop": [
+    21
+   ],
+   "prop": 25
+  },
+  {
+   "model": "models/props/cs_militia/crate_extrasmallmill.mdl",
+   "at": [
+    -81.6861,
+    7.317,
+    28.3466
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.9368,
+   "stand_in": "lib/dm_milcrate",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    22
+   ],
+   "prop": 26
+  },
+  {
+   "model": "models/props/cs_militia/crate_extrasmallmill.mdl",
+   "at": [
+    -83.5149,
+    10.9746,
+    49.6826
+   ],
+   "yaw": 270.0,
+   "scale": 1.0,
+   "size": 0.9368,
+   "stand_in": "lib/dm_milcrate",
+   "phys": {
+    "kind": "crate",
+    "mass": 15.0,
+    "health": 30.0,
+    "material": "wood"
+   },
+   "drop": [
+    23
+   ],
+   "prop": 27
+  }
+ ],
  "lights": [
   {
    "at": [
