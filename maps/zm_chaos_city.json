@@ -43330,19 +43330,19 @@
  "terrain": {
   "format": 1,
   "origin": [
-   33.0,
-   -43.5
+   5.0,
+   -44.0
   ],
   "cell": 0.5,
   "size": [
-   16,
-   66
+   73,
+   117
   ],
-  "base": 0.0,
+  "base": -1.0935,
   "step": 0.05,
-  "bytes": 2244,
-  "data": "eNrtVEkOwzAIBDef6/9f07pmagzYWdQcUlW9GClRxLAMYxzg/3anadOmTfuNAfrmj3gBE5/gAsvmi/kviDOIKP3rmSfVJzueOi4rPNFjhaL2smj9Ml9uf1H2DjEzU3gEpeLSWbJXGvzgDAKzqIhQ/mqJRo91fsat8Sy1D61YsE+SsXQc2HYprXbqLKnnsusE95omcC3Is0MP44fNnHH2Yzrjk/pZWu2C0Eu8F2/2JrecUUNnL85Gaz2hjKSzT20WcTxV/VSjkZtRYNostFDB6LXfp+PWKc+hUpzyPoJ6TGzS8T7E/IKzewOc36zv8P3k1+wNbX9tCw==",
-  "walk": "eNpjYPjAD4E/+P/z/2eAwX8M/+kEvv8HAKtgdZk=",
+  "bytes": 5620,
+  "data": "eNrtV0tOwzAQHTuUShWorLpFYsshuAB34CjtjTgAm16EzwWQskKlSeYxtmcSV6ipAAkV5CelfXKen8fjmSbFnAQrAJeBkJCbSBhYRtLKUCQbIS6QWkgVyIuQaSBrIV8xejajJBGjJAlGiax0rWBUkRpNSY3mpEZprT9v1JrRxoxqM3oxo7UZrcyIRiOaHlmO+q39E7B1QWvFv7Hir634Q4MsrUFgDZJyBJvP1kVHbFSHOYs9mbijgoKCgoKC78LeIdyIpkO47w5onLq40Wf3uI+jRhSMxE1pz0xHPo7d41Y1vtdwpvHy/Z7dR+8ZmFfnBvYIHiJK8dkIoxMF9zE7dRvibeN9i33QDVltwXEdn/nmHiGOKsbcoev3bSeS5jY46RXA7lqd+D/gWnPDqnA0OEULWcNmpkxB80PqEnZeaaZTvNjZu9XKI66IkZ+o7888zX7CBb3Ccskaj8uqzdFEPps4l7NMQKNPnudybRFi5H5PPu6QVePpTK6t7K2JLiFLIVupFhmnMtJhIsznr+1arY6GinWfuiKdkcuqIj/3/I+A6Rj5CrsdNuTH6nR/N47dpyzP4zrgsE/e/7+DRfnBLYh4w+zHHjNxKZksKCg4fnwAB4kYVw==",
+  "walk": "eNpjYMABDthDGQ31MKH/MMY/RhiDGarmPztONX+gahh+wNR84IfZIQ9j/LeHGQSz7T/MpH//oSb9+Q816QfMtg//oSY9+C8/atDgNOgOzKBRMNQBANLSddQ=",
   "mat": "dirt"
  }
 }
