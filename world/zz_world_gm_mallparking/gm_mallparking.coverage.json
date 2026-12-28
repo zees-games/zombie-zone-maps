@@ -7,8 +7,9 @@
   "looked_up": 155,
   "drawn": 197,
   "by_tier": {
-   "addon": 96,
-   "default": 59
+   "addon": 89,
+   "default": 59,
+   "game": 7
   },
   "free_by_tier": {
    "addon": 179,
@@ -72,12 +73,15 @@
    "parking_lot/billboardoff",
    "parking_lot/ceilingtilea_light",
    "parking_lot/concrete_pillar_parking",
+   "parking_lot/concretefloor_parking",
+   "parking_lot/concretefloor_warehouse",
    "parking_lot/escallatorplate",
    "parking_lot/extingusher",
    "parking_lot/puddlefloor",
    "parking_lot/salebanner",
    "parking_lot/storebillboard2",
    "parking_lot/storechiller",
+   "parking_lot/storeguidance",
    "parking_lot/vending",
    "parking_lot/vending2",
    "parking_lot/warehousedoor",
@@ -92,6 +96,9 @@
    "props/metalpanel016b",
    "props/plasticexitsign001b",
    "storefront_template/storefront_template001b",
+   "tile/tilewall006b",
+   "tile/tilewall006c",
+   "tile/tilewall007e",
    "wood/wooddoor010a"
   ]
  },

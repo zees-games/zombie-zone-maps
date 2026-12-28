@@ -7,8 +7,9 @@
   "looked_up": 217,
   "drawn": 220,
   "by_tier": {
-   "addon": 170,
-   "default": 47
+   "addon": 163,
+   "default": 46,
+   "game": 8
   },
   "free_by_tier": {
    "addon": 189,
@@ -18,7 +19,6 @@
   "nearest_photo": [
    "blends/dirtcliff_wvt_patch",
    "concrete/concretefloor018a",
-   "concrete/concretewall009a",
    "concrete/concretewall013d",
    "concrete/concretewall028a",
    "concrete/concretewall053a",
@@ -33,7 +33,6 @@
    "nature/dirtfloor008a",
    "nature/gravelfloor001a",
    "nature/gravelfloor002a_lowfriction",
-   "nature/gravelfloor005a",
    "plaster/plasterwall044b",
    "plaster/wallpaper005a",
    "props/sign_obersvation",

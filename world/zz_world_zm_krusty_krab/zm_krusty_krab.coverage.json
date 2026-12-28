@@ -5,25 +5,51 @@
  "sha256": "22f57a3f245307165a4db90a0fe9cbb213abb710f6632cba9b5699d95c52ce18",
  "textures": {
   "looked_up": 76,
-  "drawn": 79,
+  "drawn": 102,
   "by_tier": {
-   "addon": 64,
-   "default": 12
+   "addon": 62,
+   "default": 12,
+   "game": 2
   },
   "free_by_tier": {
-   "addon": 61,
-   "default": 18
+   "addon": 71,
+   "default": 22
   },
   "nearest_photo": [
+   "models/firewavezzmodels/chair/cxbarrela",
+   "models/firewavezzmodels/jellyfish2/qualle",
+   "models/firewavezzmodels/jellyfish2/quallenhaut",
+   "models/firewavezzmodels/pattiescrate48_2/box",
+   "models/firewavezzmodels/pattiescrate48_2/box_patties",
+   "models/ill_hanger/props/dmpst1a",
+   "models/ill_hanger/props/dmpstr2b",
+   "models/player/zh/zombie_classic_sheet",
+   "models/props/nature/rd_jngl_lodsheet",
+   "models/props/nature/rd_palmleaves01",
+   "models/props/nature/rd_palmtrunk01a",
+   "models/shiroko/frondout4",
+   "models/shiroko/ot_stump02",
+   "models/spongebob/bun",
+   "models/spongebob/bun2",
+   "models/spongebob/cheese",
+   "models/spongebob/green",
+   "models/spongebob/lettuce",
+   "models/spongebob/meat_side",
+   "models/spongebob/red",
+   "models/spongebob/sign_post",
+   "models/spongebob/yellow",
    "nature/blendrocksand008d",
-   "spongebob/grass_sand_blend"
+   "spongebob/grass_sand_blend",
+   "spongebob/grass_sand_blend_wvt_patch"
   ]
  },
  "models": {
-  "looked_up": 92,
+  "looked_up": 96,
   "by_tier": {
-   "category": 2,
-   "default": 90
+   "category": 4,
+   "default": 90,
+   "detail": 1,
+   "dropped": 1
   }
  },
  "sounds": {
@@ -54,6 +80,27 @@
   "total": 188,
   "unresolved": 3
  },
+ "gameplay": {
+  "findings": {
+   "class_unsupported": 5,
+   "filter_dangling": 1,
+   "input_unimplemented": 1,
+   "player_input": 1,
+   "target_dangling": 3
+  },
+  "severity": {
+   "class_unsupported": "unsupported",
+   "filter_dangling": "source",
+   "input_unimplemented": "unsupported",
+   "player_input": "unsupported",
+   "target_dangling": "source"
+  },
+  "classes": {
+   "approximated": 5,
+   "ignored": 5,
+   "implemented": 46
+  }
+ },
  "lists": {
   "textures_unmapped": [],
   "textures_flat": [],
@@ -70,19 +117,16 @@
    "weapon_hegrenade.OnPlayerPickup->secret_happy_nade_trail_timer1"
   ],
   "inputs_unimplemented": [
-   "env_bubbles.Activate",
-   "point_servercommand.Command"
+   "env_bubbles.Activate"
   ],
   "surfaces_opaque": [],
   "gameplay_lost": [
    "class_unsupported:func_buyzone (ignored)",
    "class_unsupported:point_hurt (approximated)",
-   "class_unsupported:point_viewcontrol (ignored)",
    "class_unsupported:trigger_look (approximated)",
    "class_unsupported:weapon_hegrenade (approximated)",
    "class_unsupported:weapon_scout (approximated)",
    "input_unimplemented:env_bubbles.Activate",
-   "input_unimplemented:point_servercommand.Command",
    "player_input:addoutput targetname x7"
   ]
  },
@@ -94,29 +138,15 @@
   "classes_unmapped": 0,
   "keys_unmapped": 2,
   "links_unresolved": 3,
-  "inputs_unimplemented": 2,
+  "inputs_unimplemented": 1,
   "surfaces_opaque": 0,
-  "gameplay_lost": 9
+  "gameplay_lost": 7
  },
- "gameplay": {
-  "findings": {
-   "class_unsupported": 6,
-   "filter_dangling": 1,
-   "input_unimplemented": 2,
-   "player_input": 1,
-   "target_dangling": 3
-  },
-  "severity": {
-   "class_unsupported": "unsupported",
-   "filter_dangling": "source",
-   "input_unimplemented": "unsupported",
-   "player_input": "unsupported",
-   "target_dangling": "source"
-  },
-  "classes": {
-   "approximated": 8,
-   "ignored": 6,
-   "implemented": 42
-  }
+ "prop_fit": {
+  "rescaled": 438,
+  "unmeasured": 13,
+  "boxed": 47,
+  "fits": 560,
+  "fitted_in": 20
  }
 }

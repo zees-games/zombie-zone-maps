@@ -123,7 +123,7 @@
    "url": "https://ambientcg.com/view?id=Metal046B",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 19
+   "uses": 18
   },
   {
    "kind": "texture",
@@ -157,13 +157,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Metal001",
-   "author": "Lennart Demes and contributors",
+   "name": "pbr_gs_wall_band_steel",
+   "author": "TMC (generated for gs-map-convert)",
    "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Metal001",
-   "source": "ambientCG",
+   "url": "https://github.com/modcommunity/gs-map-convert/blob/main/tools/pattern_textures.py",
+   "source": "GameSpice",
    "attribution": false,
-   "uses": 11
+   "uses": 116
   },
   {
    "kind": "texture",
@@ -337,13 +337,13 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_worn_shutter",
-   "author": "Dimitrios Savva",
+   "name": "pbr_Metal041B",
+   "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/worn_shutter",
-   "source": "polyhaven",
+   "url": "https://ambientcg.com/view?id=Metal041B",
+   "source": "ambientCG",
    "attribution": false,
-   "uses": 10
+   "uses": 7
   },
   {
    "kind": "texture",
@@ -414,16 +414,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 7
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_Concrete043A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Concrete043A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 3
   },
   {
    "kind": "texture",
@@ -534,6 +524,16 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 4
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_worn_shutter",
+   "author": "Dimitrios Savva",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/worn_shutter",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "texture",
@@ -927,16 +927,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_Bricks078",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=Bricks078",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 55
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Bricks011",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -954,16 +944,6 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 10
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_ThatchedRoof002A",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=ThatchedRoof002A",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 32
   },
   {
    "kind": "texture",
@@ -1013,7 +993,7 @@
    "url": "https://ambientcg.com/view?id=PavingStones011",
    "source": "ambientCG",
    "attribution": false,
-   "uses": 14
+   "uses": 8
   },
   {
    "kind": "texture",
@@ -1164,16 +1144,6 @@
    "source": "polyhaven",
    "attribution": false,
    "uses": 15
-  },
-  {
-   "kind": "texture",
-   "name": "pbr_square_tiles",
-   "author": "Charlotte Baglioni",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/square_tiles",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 7
   },
   {
    "kind": "texture",
@@ -1617,16 +1587,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_white_plaster_02",
-   "author": "Rob Tuytel",
-   "licence": "CC0-1.0",
-   "url": "https://polyhaven.com/a/white_plaster_02",
-   "source": "polyhaven",
-   "attribution": false,
-   "uses": 7
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Concrete032",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -1947,6 +1907,16 @@
   },
   {
    "kind": "texture",
+   "name": "pbr_Bricks078",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=Bricks078",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "texture",
    "name": "pbr_whitewashed_brick",
    "author": "Charlotte Baglioni",
    "licence": "CC0-1.0",
@@ -1994,6 +1964,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 7
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_white_plaster_02",
+   "author": "Rob Tuytel",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/white_plaster_02",
+   "source": "polyhaven",
+   "attribution": false,
+   "uses": 5
   },
   {
    "kind": "texture",
@@ -2277,16 +2257,6 @@
   },
   {
    "kind": "texture",
-   "name": "pbr_PavingStones037",
-   "author": "Lennart Demes and contributors",
-   "licence": "CC0-1.0",
-   "url": "https://ambientcg.com/view?id=PavingStones037",
-   "source": "ambientCG",
-   "attribution": false,
-   "uses": 6
-  },
-  {
-   "kind": "texture",
    "name": "pbr_Wood004",
    "author": "Lennart Demes and contributors",
    "licence": "CC0-1.0",
@@ -2434,6 +2404,16 @@
    "source": "ambientCG",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "texture",
+   "name": "pbr_ThatchedRoof002A",
+   "author": "Lennart Demes and contributors",
+   "licence": "CC0-1.0",
+   "url": "https://ambientcg.com/view?id=ThatchedRoof002A",
+   "source": "ambientCG",
+   "attribution": false,
+   "uses": 3
   },
   {
    "kind": "texture",
