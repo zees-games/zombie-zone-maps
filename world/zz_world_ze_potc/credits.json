@@ -623,7 +623,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 7
+   "uses": 166
   },
   {
    "kind": "model",
@@ -737,6 +737,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_painted_wooden_table",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_table",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 7
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_rock_face_01",
    "author": "Dario Barresi",
    "licence": "CC0-1.0",
@@ -761,6 +771,16 @@
    "author": "Plat251",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/rubber_duck_toy",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_rusted_wheel_rim_01",
+   "author": "John Hutcheson",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/rusted_wheel_rim_01",
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
@@ -794,76 +814,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 33
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_japan_vending_machine_soft_drink_431394",
-   "author": "ditovirnantio",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-431394ee886141349e187fb8dcc2307a",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_leaf_tree_ps1_low_poly_d799c0",
-   "author": "Wersaus33",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d799c08100974e1ba352fcd646cb0694",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 44
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_oak_tree_6468dd",
-   "author": "evolveduk",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-6468dd4d3eb240ef902b9057d9913606",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 17
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_d45218",
-   "author": "evolveduk",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d45218a3fab349e5b1de040f29e7b6f9",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 3
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_ps1_low_poly_d71cee",
-   "author": "Wersaus33",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d71ceeb303644e649d09fe8038aa5e47",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 89
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_stylized_bush_9d9ce7",
-   "author": "Daniel",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-9d9ce79d3ae040619e96d5b22c7de1a6",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_wooden_table_0dc1c7",
-   "author": "FlukierJupiter",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-0dc1c7d6cbab4d74bef7c4f82abf2caf",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 7
   },
   {
    "kind": "sound",

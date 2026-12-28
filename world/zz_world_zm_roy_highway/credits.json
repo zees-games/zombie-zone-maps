@@ -697,6 +697,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_carsedan",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 9
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_chainlinkfence",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -833,7 +843,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 24
+   "uses": 42
   },
   {
    "kind": "model",
@@ -854,6 +864,16 @@
    "source": "Kenney Car Kit",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_fantasy-town-kit_stall-bench",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/fantasy-town-kit",
+   "source": "Kenney Fantasy Town Kit",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -887,6 +907,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/kenney_retro-urban-kit_pallet",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/retro-urban-kit",
+   "source": "Kenney Retro Urban Kit",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_ArmChair_01",
    "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
@@ -894,6 +924,26 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 5
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_Barrel_01",
+   "author": "Jorge Camacho",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/Barrel_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 15
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_SchoolChair_01",
+   "author": "Ethan Place",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/SchoolChair_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
   },
   {
    "kind": "model",
@@ -954,6 +1004,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_compost_bag_02",
+   "author": "Satyaki Mandal",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/compost_bag_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
   },
   {
    "kind": "model",
@@ -1157,6 +1217,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_tool_cart",
+   "author": "Savva Zakharov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/tool_cart",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_wooden_bookshelf_worn",
    "author": "Ulan Cabanilla",
    "licence": "CC0-1.0",
@@ -1184,136 +1254,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 3
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_1938_vairogs_v8_flatbed_truck_ford_based_198623",
-   "author": "Libau Media",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-1986239266ee44c788fd6effe4055704",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_classic_park_bench_low_poly_01a5b6",
-   "author": "Berk Gedik",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-01a5b64427984632bb44242da3813bb1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_destroyed_car_03_backrooms_car_gameready_efc4df",
-   "author": "Renafox",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-efc4dfe2c7284a64bc9281eb4f61d402",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_door_wood_afed97",
-   "author": "DiggenDigga",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-afed9756ba974d1395a336124ff326fd",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 8
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_file_cabinet_f07427",
-   "author": "Siberia",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-f0742791a0ea432db1f432c24de83867",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 5
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "author": "poala",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-c3fd982e932b4ac6951c58200d08f913",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_office_chair_af2f07",
-   "author": "AK STUDIO",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-af2f07d06f6349158c1d24d87f5ceb95",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_oil_drum_61b602",
-   "author": "kubassa",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 15
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_old_burlap_bag_photo_scan_d52b9c",
-   "author": "Teilor Andersen",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d52b9c947f994d528e872f71a1cabba1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_old_fridge_6b2862",
-   "author": "sergeilihandristov",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-6b2862c241754f5d81690e8664e41091",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pirozhok_scan_retopo_free_scan_07bc48",
-   "author": "Renafox",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-07bc48134b364d4f8a43d288b3a0282d",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_psx_shopping_cart_96534b",
-   "author": "Brainsick Games",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-96534b56f0d9487db08f00f1f9301fa1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_red_japanese_vending_machine_a8a687",
-   "author": "Watanuki_San",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-a8a6874f62da478f8572554959d3c62e",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 11
   },
   {
    "kind": "sound",

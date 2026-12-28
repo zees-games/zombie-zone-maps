@@ -773,7 +773,7 @@
    "url": "https://github.com/gamespice-platform/map/blob/main/tools/models/vehicles.py",
    "source": "Gamespice map Blender model",
    "attribution": false,
-   "uses": 3
+   "uses": 4
   },
   {
    "kind": "model",
@@ -883,7 +883,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 3
+   "uses": 9
   },
   {
    "kind": "model",
@@ -893,7 +893,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 2
+   "uses": 3
   },
   {
    "kind": "model",
@@ -1067,6 +1067,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_modern_arm_chair_01",
+   "author": "Vibrant Nordic",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/modern_arm_chair_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_outdoor_table_chair_set_01",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
@@ -1083,7 +1093,17 @@
    "url": "https://polyhaven.com/a/painted_wooden_cabinet",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 7
+   "uses": 8
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_painted_wooden_cabinet_02",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_cabinet_02",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -1187,6 +1207,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_vintage_microwave",
+   "author": "Adam Nekola",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/vintage_microwave",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_vintage_oil_lamp",
    "author": "Monsta3D",
    "licence": "CC0-1.0",
@@ -1234,106 +1264,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_desktop_computer_561abc",
-   "author": "Tytan",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-561abc2fc95941609fc7bc6f232895c2",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_door_wood_afed97",
-   "author": "DiggenDigga",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-afed9756ba974d1395a336124ff326fd",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_file_cabinet_f07427",
-   "author": "Siberia",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-f0742791a0ea432db1f432c24de83867",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_locker_ed00cf",
-   "author": "Lo\u00efc",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-ed00cf5ea92741eab1d9ce1371681618",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_microwave_oven_5af99d",
-   "author": "Fantom Matter",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-5af99db17fb645bba7e55ace9e7b6b34",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_office_chair_modern_675f34",
-   "author": "thethieme",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-675f34f7304e4d92812a41e9750539aa",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_old_fridge_6b2862",
-   "author": "sergeilihandristov",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-6b2862c241754f5d81690e8664e41091",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_old_radiator_8a1a2e",
-   "author": "thethieme",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-8a1a2e0263aa401591c1e87d824a79ef",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pirozhok_scan_retopo_free_scan_07bc48",
-   "author": "Renafox",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-07bc48134b364d4f8a43d288b3a0282d",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_red_japanese_vending_machine_a8a687",
-   "author": "Watanuki_San",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-a8a6874f62da478f8572554959d3c62e",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 3
   },
   {
    "kind": "sound",

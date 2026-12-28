@@ -1653,7 +1653,7 @@
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 113
+   "uses": 175
   },
   {
    "kind": "model",
@@ -1683,7 +1683,7 @@
    "url": "https://kenney.nl/assets/factory-kit",
    "source": "Kenney Factory Kit",
    "attribution": false,
-   "uses": 13
+   "uses": 14
   },
   {
    "kind": "model",
@@ -1703,7 +1703,7 @@
    "url": "https://kenney.nl/assets/furniture-kit",
    "source": "Kenney Furniture Kit",
    "attribution": false,
-   "uses": 5
+   "uses": 6
   },
   {
    "kind": "model",
@@ -1727,13 +1727,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/kenney_retro-urban-kit_pallet",
+   "name": "lib/kenney_retro-urban-kit_detail-dumpster-closed",
    "author": "Kenney",
    "licence": "CC0-1.0",
    "url": "https://kenney.nl/assets/retro-urban-kit",
    "source": "Kenney Retro Urban Kit",
    "attribution": false,
-   "uses": 1
+   "uses": 7
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_Barrel_01",
+   "author": "Jorge Camacho",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/Barrel_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 8
   },
   {
    "kind": "model",
@@ -1744,6 +1754,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_SchoolChair_01",
+   "author": "Ethan Place",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/SchoolChair_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 8
   },
   {
    "kind": "model",
@@ -2087,6 +2107,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_metal_toolbox",
+   "author": "Mateusz Sadek",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/metal_toolbox",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_modern_arm_chair_01",
+   "author": "Vibrant Nordic",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/modern_arm_chair_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_modular_airduct_circular_01",
    "author": "Riley Queen",
    "licence": "CC0-1.0",
@@ -2157,6 +2197,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_painted_wooden_bench",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_bench",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_painted_wooden_shelves",
    "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
@@ -2183,7 +2233,7 @@
    "url": "https://polyhaven.com/a/planter_pot_clay",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 3
+   "uses": 4
   },
   {
    "kind": "model",
@@ -2353,7 +2403,7 @@
    "url": "https://polyhaven.com/a/tool_cart",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 1
+   "uses": 3
   },
   {
    "kind": "model",
@@ -2497,253 +2547,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/sf_classic_park_bench_low_poly_01a5b6",
-   "author": "Berk Gedik",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-01a5b64427984632bb44242da3813bb1",
+   "name": "lib/sf_mediterranean_bush_51144a",
+   "author": "Stuffin3D.com",
+   "licence": "CC0-1.0",
+   "url": "https://sketchfab.com/3d-models/mediterranean-bush-51144ac03b6e47609e70dc84b8ea9738",
    "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_coffee_mug_6c9589",
-   "author": "The Lister",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-6c95897de04143aeb5c75b7630707d27",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_door_wood_afed97",
-   "author": "DiggenDigga",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-afed9756ba974d1395a336124ff326fd",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 24
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_dumpster_cyberpunk_game_assets_b0d030",
-   "author": "EXHALE",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-b0d0304c927b450d904163fa43978519",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_fallout_4_nuka_cola_bottle_17cd00",
-   "author": "Aike",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-17cd007c38824321b184c763b1eec4e2",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_file_cabinet_f07427",
-   "author": "Siberia",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-f0742791a0ea432db1f432c24de83867",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 16
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_free_pothos_potted_plant_money_plant_e9832f",
-   "author": "AllQuad",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-e9832f38484f4f85b3f9081b51fa3799",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "author": "poala",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-c3fd982e932b4ac6951c58200d08f913",
-   "source": "Sketchfab",
-   "attribution": true,
+   "attribution": false,
    "uses": 4
   },
   {
    "kind": "model",
-   "name": "lib/sf_grundig_radio_fr_250_free_am_fm_sw_a8d7fe",
-   "author": "Gherson",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-a8d7fe770fcf40ba8e257f5c73d2d55b",
+   "name": "lib/sf_retro_tube_radio_free_cc0_game_asset_7dcba2",
+   "author": "Stuffin3D.com",
+   "licence": "CC0-1.0",
+   "url": "https://sketchfab.com/3d-models/retro-tube-radio-free-cc0-game-asset-7dcba2827c2543ebb2fc8e6ec6b28b55",
    "source": "Sketchfab",
-   "attribution": true,
+   "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_japan_vending_machine_soft_drink_431394",
-   "author": "ditovirnantio",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-431394ee886141349e187fb8dcc2307a",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_leaf_tree_ps1_low_poly_d799c0",
-   "author": "Wersaus33",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d799c08100974e1ba352fcd646cb0694",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 13
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_locker_equipment_fae22e",
-   "author": "Siberia",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-fae22ece4d764979aafd614ebe09956d",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_oak_tree_6468dd",
-   "author": "evolveduk",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-6468dd4d3eb240ef902b9057d9913606",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 8
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_office_chair_af2f07",
-   "author": "AK STUDIO",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-af2f07d06f6349158c1d24d87f5ceb95",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 12
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_oil_drum_61b602",
-   "author": "kubassa",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 8
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_oil_spill_container_3b631c",
-   "author": "Avadhoot",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-3b631c600dd3454284958699bde08222",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 9
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_old_fridge_6b2862",
-   "author": "sergeilihandristov",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-6b2862c241754f5d81690e8664e41091",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_d45218",
-   "author": "evolveduk",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d45218a3fab349e5b1de040f29e7b6f9",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 16
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_pine_tree_ps1_low_poly_d71cee",
-   "author": "Wersaus33",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-d71ceeb303644e649d09fe8038aa5e47",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_psx_fire_extinguisher_e786b7",
-   "author": "Brainsick Games",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-e786b75a860c45c69590403504956a9a",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_psx_shopping_cart_96534b",
-   "author": "Brainsick Games",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-96534b56f0d9487db08f00f1f9301fa1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_rifle_box_low_poly_aaa6d5",
-   "author": "Berk Gedik",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-aaa6d521741944359a6b5a6b67a0bee7",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_stylized_bush_9d9ce7",
-   "author": "Daniel",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-9d9ce79d3ae040619e96d5b22c7de1a6",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_table_and_chairs_2aee19",
-   "author": "Vilson Pistori",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-2aee19db562b4b26a199a81e62760109",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_toilet_132a8e",
-   "author": "HippoStance",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-132a8ee2af3a40d39d270fbed3d3666c",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
   }
  ]
 }

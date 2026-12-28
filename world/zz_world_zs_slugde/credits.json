@@ -447,13 +447,43 @@
   },
   {
    "kind": "model",
-   "name": "lib/own_set_102x165x28_8a8c8a_gasmeter001ae34788",
-   "author": "Gamespice (generated for map)",
+   "name": "lib/fxbicycle",
+   "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
+   "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 5
+   "uses": 18
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_fantasy-town-kit_stall-bench",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/fantasy-town-kit",
+   "source": "Kenney Fantasy Town Kit",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
+   "name": "lib/kenney_retro-urban-kit_pallet",
+   "author": "Kenney",
+   "licence": "CC0-1.0",
+   "url": "https://kenney.nl/assets/retro-urban-kit",
+   "source": "Kenney Retro Urban Kit",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_Barrel_01",
+   "author": "Jorge Camacho",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/Barrel_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 19
   },
   {
    "kind": "model",
@@ -464,6 +494,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_SchoolChair_01",
+   "author": "Ethan Place",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/SchoolChair_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -607,6 +647,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_pull_chain_light_socket",
+   "author": "Josh Dean",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/pull_chain_light_socket",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 17
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_round_wooden_table_02",
    "author": "Ulan Cabanilla",
    "licence": "CC0-1.0",
@@ -637,6 +687,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_tool_cart",
+   "author": "Savva Zakharov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/tool_cart",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_wooden_crate_01",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
@@ -654,116 +714,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 15
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_classic_bicycle_lowpoly_game_ready_da6507",
-   "author": "by__Rx",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-da6507928c0c4a5c8776008cdb9f747e",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_classic_park_bench_low_poly_01a5b6",
-   "author": "Berk Gedik",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-01a5b64427984632bb44242da3813bb1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_door_wood_afed97",
-   "author": "DiggenDigga",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-afed9756ba974d1395a336124ff326fd",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 7
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_file_cabinet_f07427",
-   "author": "Siberia",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-f0742791a0ea432db1f432c24de83867",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 3
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "author": "poala",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-c3fd982e932b4ac6951c58200d08f913",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_light_ceiling_lamp_15mb_eaaab0",
-   "author": "Mehdi Shahsavan",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-eaaab08eac454e59840fa4818fc55ff3",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 17
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_locker_equipment_fae22e",
-   "author": "Siberia",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-fae22ece4d764979aafd614ebe09956d",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 5
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_office_chair_af2f07",
-   "author": "AK STUDIO",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-af2f07d06f6349158c1d24d87f5ceb95",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_oil_drum_61b602",
-   "author": "kubassa",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 19
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_psx_shopping_cart_96534b",
-   "author": "Brainsick Games",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-96534b56f0d9487db08f00f1f9301fa1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_red_japanese_vending_machine_a8a687",
-   "author": "Watanuki_San",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-a8a6874f62da478f8572554959d3c62e",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
   }
  ]
 }

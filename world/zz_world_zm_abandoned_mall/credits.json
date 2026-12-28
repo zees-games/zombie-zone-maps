@@ -1637,6 +1637,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/dm_grocerychiller",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
+   "source": "Gamespice map Blender model",
+   "attribution": false,
+   "uses": 104
+  },
+  {
+   "kind": "model",
    "name": "lib/dm_indoorbin",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
@@ -1684,16 +1694,6 @@
    "source": "Gamespice map Blender model",
    "attribution": false,
    "uses": 33
-  },
-  {
-   "kind": "model",
-   "name": "lib/dm_moneypallet",
-   "author": "Gamespice (modelled for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map-convert/blob/main/tools/models/debris_goods.py",
-   "source": "Gamespice map Blender model",
-   "attribution": false,
-   "uses": 100
   },
   {
    "kind": "model",
@@ -1747,13 +1747,23 @@
   },
   {
    "kind": "model",
-   "name": "lib/fxdomelight",
+   "name": "lib/dm_woodcart",
+   "author": "TMC (modelled for dot-map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/modcommunity/dot-map/blob/main/tools/models/vehicles.py",
+   "source": "dot-map Blender model",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
+   "name": "lib/fxbicycle",
    "author": "Gamespice (modelled for map)",
    "licence": "CC0-1.0",
    "url": "https://github.com/gamespice-platform/map",
    "source": "Modelled for Gamespice map",
    "attribution": false,
-   "uses": 12
+   "uses": 59
   },
   {
    "kind": "model",
@@ -1783,7 +1793,7 @@
    "url": "https://kenney.nl/assets/retro-urban-kit",
    "source": "Kenney Retro Urban Kit",
    "attribution": false,
-   "uses": 15
+   "uses": 16
   },
   {
    "kind": "model",
@@ -1813,7 +1823,7 @@
    "url": "https://polyhaven.com/a/Barrel_01",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 10
+   "uses": 14
   },
   {
    "kind": "model",
@@ -1834,6 +1844,16 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 6
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_SchoolChair_01",
+   "author": "Ethan Place",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/SchoolChair_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 2
   },
   {
    "kind": "model",
@@ -1973,7 +1993,7 @@
    "url": "https://polyhaven.com/a/clipboard",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 4
+   "uses": 21
   },
   {
    "kind": "model",
@@ -2097,6 +2117,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_modern_arm_chair_01",
+   "author": "Vibrant Nordic",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/modern_arm_chair_01",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 4
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_multi_cleaner_bottle",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
@@ -2107,13 +2137,23 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_painted_wooden_bench",
+   "author": "Kirill Sannikov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/painted_wooden_bench",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 50
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_painted_wooden_cabinet",
    "author": "Kirill Sannikov",
    "licence": "CC0-1.0",
    "url": "https://polyhaven.com/a/painted_wooden_cabinet",
    "source": "Poly Haven",
    "attribution": false,
-   "uses": 8
+   "uses": 10
   },
   {
    "kind": "model",
@@ -2217,6 +2257,26 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_tool_cart",
+   "author": "Savva Zakharov",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/tool_cart",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 18
+  },
+  {
+   "kind": "model",
+   "name": "lib/ph_vintage_microwave",
+   "author": "Adam Nekola",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/vintage_microwave",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 6
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_wicker_basket_01",
    "author": "Kuutti Siitonen",
    "licence": "CC0-1.0",
@@ -2297,153 +2357,13 @@
   },
   {
    "kind": "model",
-   "name": "lib/sf_classic_bicycle_lowpoly_game_ready_da6507",
-   "author": "by__Rx",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-da6507928c0c4a5c8776008cdb9f747e",
+   "name": "lib/sf_retro_tube_radio_free_cc0_game_asset_7dcba2",
+   "author": "Stuffin3D.com",
+   "licence": "CC0-1.0",
+   "url": "https://sketchfab.com/3d-models/retro-tube-radio-free-cc0-game-asset-7dcba2827c2543ebb2fc8e6ec6b28b55",
    "source": "Sketchfab",
-   "attribution": true,
-   "uses": 7
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_classic_park_bench_low_poly_01a5b6",
-   "author": "Berk Gedik",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-01a5b64427984632bb44242da3813bb1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 50
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_door_wood_afed97",
-   "author": "DiggenDigga",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-afed9756ba974d1395a336124ff326fd",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 9
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_file_cabinet_f07427",
-   "author": "Siberia",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-f0742791a0ea432db1f432c24de83867",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 7
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_game_ready_asset_wood_pallet_c3fd98",
-   "author": "poala",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-c3fd982e932b4ac6951c58200d08f913",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_grundig_radio_fr_250_free_am_fm_sw_a8d7fe",
-   "author": "Gherson",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-a8d7fe770fcf40ba8e257f5c73d2d55b",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 19
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_locker_ed00cf",
-   "author": "Lo\u00efc",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-ed00cf5ea92741eab1d9ce1371681618",
-   "source": "Sketchfab",
-   "attribution": true,
+   "attribution": false,
    "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_microwave_oven_5af99d",
-   "author": "Fantom Matter",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-5af99db17fb645bba7e55ace9e7b6b34",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 6
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_office_chair_af2f07",
-   "author": "AK STUDIO",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-af2f07d06f6349158c1d24d87f5ceb95",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 2
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_office_chair_modern_675f34",
-   "author": "thethieme",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-675f34f7304e4d92812a41e9750539aa",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_oil_drum_61b602",
-   "author": "kubassa",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-61b602b7e959408f9c6c5bf6392bc4b7",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_old_fridge_6b2862",
-   "author": "sergeilihandristov",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-6b2862c241754f5d81690e8664e41091",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 17
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_psx_shopping_cart_96534b",
-   "author": "Brainsick Games",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-96534b56f0d9487db08f00f1f9301fa1",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 19
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_red_japanese_vending_machine_a8a687",
-   "author": "Watanuki_San",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-a8a6874f62da478f8572554959d3c62e",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 15
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_soviet_fridge_zil_moskva_ea1ea4",
-   "author": "crazyshroomz",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-ea1ea4d5847b4550bc58ef4107df6f94",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 4
   },
   {
    "kind": "sound",

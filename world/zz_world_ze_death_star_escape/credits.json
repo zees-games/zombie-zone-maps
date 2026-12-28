@@ -767,6 +767,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/fxfridge",
+   "author": "Gamespice (modelled for map)",
+   "licence": "CC0-1.0",
+   "url": "https://github.com/gamespice-platform/map",
+   "source": "Modelled for Gamespice map",
+   "attribution": false,
+   "uses": 41
+  },
+  {
+   "kind": "model",
    "name": "lib/kenney_factory-kit_conveyor-bars-fence",
    "author": "Kenney",
    "licence": "CC0-1.0",
@@ -804,16 +814,6 @@
    "source": "Kenney Nature Kit",
    "attribution": false,
    "uses": 4
-  },
-  {
-   "kind": "model",
-   "name": "lib/own_box_25x52x20_8a8c8a",
-   "author": "Gamespice (generated for map)",
-   "licence": "CC0-1.0",
-   "url": "https://github.com/gamespice-platform/map",
-   "source": "Gamespice generated model",
-   "attribution": false,
-   "uses": 38
   },
   {
    "kind": "model",
@@ -927,6 +927,16 @@
   },
   {
    "kind": "model",
+   "name": "lib/ph_overhead_crane",
+   "author": "Timothy3D",
+   "licence": "CC0-1.0",
+   "url": "https://polyhaven.com/a/overhead_crane",
+   "source": "Poly Haven",
+   "attribution": false,
+   "uses": 1
+  },
+  {
+   "kind": "model",
    "name": "lib/ph_portable_generator",
    "author": "James Ray Cock",
    "licence": "CC0-1.0",
@@ -964,26 +974,6 @@
    "source": "Poly Haven",
    "attribution": false,
    "uses": 16
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_bus_station_8c984e",
-   "author": "turtlesomber",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-8c984e73fa274c49a444f9991444d542",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 1
-  },
-  {
-   "kind": "model",
-   "name": "lib/sf_old_fridge_6b2862",
-   "author": "sergeilihandristov",
-   "licence": "CC-BY-4.0",
-   "url": "https://sketchfab.com/3d-models/none-6b2862c241754f5d81690e8664e41091",
-   "source": "Sketchfab",
-   "attribution": true,
-   "uses": 3
   },
   {
    "kind": "sound",

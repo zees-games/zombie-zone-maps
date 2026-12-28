@@ -28,6 +28,8 @@ while IFS=$'\t' read -r id key; do
     r=$?; [ $r -ne 0 ] && rc=1
     echo "$id exit $r${y0:+ y0 $y0}"
 done < <(grep -v '^#' "$HERE/convert/ship.tsv")
+# The stores pack holds free works only (tools/build_stores_slice.py), so a CC BY pick is redrawn with a free model of its shape and size.
+python3 -P "$BSP/tools/swap_standins.py" --model-store "$STORES/model-library" "$OUT" || rc=1
 # SKIP_SOLID_PROPS=1 leaves the documents alone (a surface-only change needs no refresh; the nav check takes an hour on a big map).
 # The documents keep their solid_props (the server collides with them), so refresh them from the packs just written.
 [ "$OUT" = "$HERE/../world" ] && [ -z "$SKIP_SOLID_PROPS" ] && { "$HERE/solid_props.sh" $REGEN_IDS || rc=1; }
