@@ -58,9 +58,11 @@ Each keeps the author's layout. No texture or model of the original ships: mater
 | `gm_fork` (Fork) | Blueberry_pie | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=326332456) | none stated |
 | `gm_mallparking` (Mall Parking) | bean | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2619660952) | none stated |
 | `gm_shambles` (Shambles) | Fartomaticatron | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=151544081) | none stated |
+| `gm_valley` (Valley) | SuspiciouslyAwesome (Tim Richter) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=104483504) | none stated |
 | `gm_vyten` (Vyten) | Jake (Steam profile Jake2149) and Sir Zacko | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1449731878) | none stated |
 | `rp_asheville` (Asheville) | VanderAGSN | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2595136841) | none stated |
 | `rp_deadcity` (Dead City) | NuclearGhost (level recreated from GSC Game World's S.T.A.L.K.E.R. Oblivion Lost) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1864156937) | none stated |
+| `rp_southside` (Southside) | Fishke | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2010286798) | none stated |
 | `sunken_resort` (Sunken Resort) | Praisemantas | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3376822715) | none stated |
 | `ze_biohazard_manor` (Biohazard Manor) | aeris004 | [GameBanana](https://gamebanana.com/mods/130643) | CC BY-NC-ND 4.0 |
 | `ze_blackmesa_escape` (Black Mesa Escape) | Bill Smauz | [GameBanana](https://gamebanana.com/mods/130645) | CC BY-NC-ND 4.0 |
