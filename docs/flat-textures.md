@@ -1,3 +1,5 @@
+<p align="right"><a href="../README.md">← Back to README</a></p>
+
 # Textures the licence pass drew as a generated flat image
 
 Measured 2026-10-22 over the eleven rebuilt worlds. `gs-map-convert/gsbsp/free_textures.tsv` maps a generic id to a free photographic set; an id with no photographic row is drawn by `gsbsp/textures.py` in the original's average colour. Better sets are added in gs-map (CC0 from ambientCG or Poly Haven, with URL, author and licence per row), not here.
